@@ -1,0 +1,52 @@
+# Glossary + Mapping
+- Informace - obsah sdeleni mereny v bitech. Mapovani: souvisi s entropie.
+- Sprava informace - proces ziskani, ukladani a ochrany dat. Mapovani: souvisi s kodovani.
+- Entropie - prumerna informacni hodnota zdroje. Mapovani: ovlivnuje nejkratsi kod.
+- Redundance - nadbytecnost v datech. Mapovani: souvisi s bezpecnostni kod.
+- Kod - pravidlo pro mapovani symbolu na kodova slova. Mapovani: souvisi s kodove slovo.
+- Kodove slovo - bitova posloupnost reprezentujici symbol. Mapovani: souvisi s prefixovy kod.
+- Prefixovy kod - kod bez prefixu mezi slovy. Mapovani: souvisi s prefixova vlastnost.
+- Blokovy kod - kodovani bloku symbolu do bloku bitu. Mapovani: souvisi s linearni kod.
+- Nejkratsi kod - kod s minimalni prumernou delkou. Mapovani: souvisi s Huffmanovo kodovani.
+- Prumerna delka kodu - vaha delky kodovych slov podle pravdepodobnosti. Mapovani: souvisi s entropie.
+- Huffmanovo kodovani - optimalni prefixovy kod. Mapovani: souvisi s Huffman strom.
+- Shannon-Fanovo kodovani - jednodussi prefixovy kod. Mapovani: souvisi s nejkratsi kod.
+- Kraft-McMillan - nerovnost pro prefixove kody. Mapovani: souvisi s prefixovy kod.
+- Abeceda kodu - sada symbolu, ktere kodujeme. Mapovani: souvisi s symbol.
+- Symbol - jednotka informace ve zdroji. Mapovani: souvisi s pravdepodobnost symbolu.
+- Pravdepodobnost symbolu - cetnost symbolu ve zdroji. Mapovani: souvisi s entropie.
+- Komprese - zmenseni dat pomoci nejkratsich kodu. Mapovani: souvisi s nejkratsi kod.
+- Bezpecnostni kod - kod s redundanci pro detekci chyb. Mapovani: souvisi s linearni kod.
+- Linearni kod - kod uzavreny na soucet mod 2. Mapovani: souvisi s generujici matice.
+- Hammingovy kod - linearni kod pro opravu jedne chyby. Mapovani: souvisi s Hammingova vzdalenost.
+- Hammingova vzdalenost - pocet rozdilnych bitu. Mapovani: souvisi s minimalni vzdalenost kodu.
+- Minimalni vzdalenost kodu - nejmensi vzdalenost mezi kodovymi slovy. Mapovani: urcuje detekce chyb.
+- Detekce chyb - schopnost zjistit chybu v kodu. Mapovani: souvisi s minimalni vzdalenost kodu.
+- Oprava chyb - schopnost obnovit spravny kod. Mapovani: souvisi s Hammingovy kod.
+- Perfektni kod - kod, ktery vyuziva kodovy prostor beze zbytku. Mapovani: souvisi s informacni pomer kodu.
+- Informacni pomer kodu - pomer informacnich bitu k delce kodu. Mapovani: souvisi s kodova rychlost.
+- Kodova rychlost - pomer k/n u blokovych kodu. Mapovani: souvisi s blokova delka.
+- Blokova delka - delka kodoveho slova u blokoveho kodu. Mapovani: souvisi s blokovy kod.
+- Generujici matice - matice G pro tvorbu kodovych slov. Mapovani: souvisi s systematicky kod.
+- Kontrolni matice - matice H pro kontrolu chyb. Mapovani: souvisi s syndrom.
+- Syndrom - vysledek H * v^T pro detekci chyb. Mapovani: souvisi s kontrolni matice.
+- Systematicky kod - kod s prime vlozenymi informacnimi bity. Mapovani: souvisi s paritni bit.
+- Paritni bit - bit pridany pro kontrolu. Mapovani: souvisi s systematicky kod.
+- Kodovy prostor - mnozina vsech kodovych slov. Mapovani: souvisi s perfektni kod.
+- (7,4) kod - Hamminguv kod s delkou 7 a 4 informacnimi bity. Mapovani: souvisi s Hammingovy kod.
+- (15,11) kod - Hamminguv kod s delkou 15 a 11 informacnimi bity. Mapovani: souvisi s Hammingovy kod.
+- Linearni uzavrenost - vlastnost souctu kodovych slov. Mapovani: souvisi s linearni kod.
+- Vlastnosti kodu - parametry n, k, d a prumerna delka. Mapovani: souvisi s kodova rychlost.
+- Kanal - prostredi, ktere prenasi data. Mapovani: souvisi s chybovy kanal.
+- Chybovy kanal - kanal, ktery muze menit bity. Mapovani: souvisi s bit flip.
+- Bit flip - zmena bitu z 0 na 1 nebo naopak. Mapovani: souvisi s detekce chyb.
+- Erasure - ztrata bitu nebo symbolu. Mapovani: souvisi s oprava chyb.
+- Dekoder - algoritmus pro obnovu dat. Mapovani: souvisi s syndrom.
+- Kodovac - algoritmus pro tvorbu kodovych slov. Mapovani: souvisi s generujici matice.
+- Huffman strom - binarni strom pro Huffmanovo kodovani. Mapovani: souvisi s Huffmanovo kodovani.
+- Prefixova vlastnost - vlastnost, ze slovo neni prefixem jineho. Mapovani: souvisi s prefixovy kod.
+- Optimalni kod - kod s minimalni prumernou delkou. Mapovani: souvisi s nejkratsi kod.
+- Redundancni bit - bit pridany pro kontrolu. Mapovani: souvisi s paritni bit.
+- Detekcni schopnost - pocet chyb, ktere lze odhalit. Mapovani: souvisi s minimalni vzdalenost kodu.
+- Opravna schopnost - pocet chyb, ktere lze opravit. Mapovani: souvisi s Hammingova vzdalenost.
+- Informacni bit - bit puvodni informace. Mapovani: souvisi s informacni pomer kodu.

@@ -1,0 +1,57 @@
+# Komplexní životní cyklus vývoje software v souladu s agilními principy - Glossary + Mapping
+
+- Agilní principy: soubor hodnot a zásad, které podporují iterace, spolupráci a adaptaci. Mapování: navazuje na Iterace, Backlog, Retrospektiva.
+- Iterace: časově omezený cyklus práce s konkrétním cílem. Mapování: souvisí s Sprint planning, Inkrement.
+- Inkrement: funkční přírůstek produktu dodaný na konci iterace. Mapování: souvisí s Definition of Done, Release management.
+- Product Owner: role zodpovědná za vizi a prioritizaci backlogu. Mapování: navazuje na Backlog, Stakeholder.
+- Scrum Master: role pečující o proces a odstranění překážek. Mapování: souvisí s Retrospektiva, Sprint planning.
+- Vývojový tým: cross‑funkční skupina, která dodává inkrement. Mapování: souvisí s Continuous Integration, Code review.
+- Stakeholder: osoba nebo skupina ovlivněná produktem. Mapování: navazuje na Produktová vize, Review.
+- Produktová vize: dlouhodobý směr a účel produktu. Mapování: souvisí s Roadmapa, Backlog.
+- Roadmapa: vysokourovňový plán vývoje v čase. Mapování: navazuje na Produktová vize, Release management.
+- Backlog: prioritizovaný seznam práce a potřeb. Mapování: souvisí s Product Owner, Sprint backlog.
+- Sprint backlog: vybrané položky backlogu pro konkrétní iteraci. Mapování: navazuje na Sprint planning, Definition of Ready.
+- Definition of Done: kritéria dokončení práce. Mapování: souvisí s Testovací pyramida, Inkrement.
+- Definition of Ready: kritéria připravenosti položky na sprint. Mapování: navazuje na Backlog, User Story.
+- User Story: krátký popis hodnoty pro uživatele. Mapování: souvisí s Akceptační kritéria, Use Case.
+- Use Case: scénář interakce aktora se systémem. Mapování: souvisí s User Story, Funkční požadavky.
+- Funkční požadavky: popis chování systému a funkcí. Mapování: navazuje na Správná specifikace požadavků, Use Case.
+- Nefunkční požadavky: požadavky na kvalitu, výkon a bezpečnost. Mapování: souvisí s FURPS+, SLO.
+- Správná specifikace požadavků: jasný a testovatelný popis potřeb. Mapování: navazuje na IEEE 830, Akceptační kritéria.
+- IEEE 830: standard struktury specifikace požadavků. Mapování: souvisí se Správná specifikace požadavků, Funkční požadavky.
+- FURPS+: rámec pro kategorizaci kvality a omezení. Mapování: souvisí s Nefunkční požadavky, SLO.
+- Akceptační kritéria: konkrétní podmínky pro ověření User Story. Mapování: navazuje na Testování, User Story.
+- UML: jazyk pro modelování a komunikaci návrhu. Mapování: souvisí se Sekvenční diagram, Diagram tříd.
+- Sekvenční diagram: UML diagram toku zpráv v čase. Mapování: navazuje na Use Case, Diagram komponent.
+- Diagram tříd: UML model datových struktur a vztahů. Mapování: souvisí s Doménové modelování, Architektury.
+- Diagram komponent: UML pohled na modulární členění. Mapování: navazuje na Komponenty, Rozhraní.
+- Deployment diagram: UML pohled na nasazení infrastruktury. Mapování: souvisí s Release management, Monitoring.
+- Architektury: struktura systému a jeho částí. Mapování: souvisí s Globální architektura, Dílčí architektury.
+- Globální architektura: celkový obraz systému a klíčové volby. Mapování: navazuje na Architektury, Komponenty.
+- Dílčí architektury: architektonické řešení podsystémů. Mapování: souvisí s Komponenty, Rozhraní.
+- Komponenty: samostatné jednotky funkcionality. Mapování: navazuje na Konektory, Rozhraní.
+- Konektory: komunikační vazby mezi komponentami. Mapování: souvisí s Komponenty, Rozhraní.
+- Rozhraní: kontrakt mezi komponentami. Mapování: navazuje na Komponenty, Adaptér.
+- Adaptér: vrstva pro propojení nekompatibilních rozhraní. Mapování: souvisí s Rozhraní, Integrace.
+- Continuous Integration: průběžná integrace změn a testů. Mapování: navazuje na Testovací pyramida, Code review.
+- Continuous Delivery: automatizované doručování verzí do prostředí. Mapování: souvisí s Release management, Monitoring.
+- Code review: kontrola změn jiným vývojářem. Mapování: navazuje na Kvalita kódu, Continuous Integration.
+- Testovací pyramida: poměr jednotkových, integračních a akceptačních testů. Mapování: souvisí s Testování, Definition of Done.
+- Akceptační test: ověření požadavku z pohledu uživatele. Mapování: navazuje na Akceptační kritéria, User Story.
+- Retrospektiva: pravidelná reflexe procesu. Mapování: souvisí s Sprint, Zlepšování.
+- Review: prezentace výsledků iterace stakeholderům. Mapování: navazuje na Inkrement, Stakeholder.
+- Sprint planning: plánovací setkání pro iteraci. Mapování: souvisí s Backlog, Sprint backlog.
+- Technický dluh: kompromisy snižující dlouhodobou kvalitu. Mapování: navazuje na Refaktoring, Kvalita.
+- Refaktoring: úprava kódu bez změny chování. Mapování: souvisí s Technický dluh, Kvalita kódu.
+- Monitoring: sledování chování systému v provozu. Mapování: navazuje na Metriky, SLO.
+- Metriky: kvantitativní ukazatele výkonu a kvality. Mapování: souvisí s Monitoring, Retrospektiva.
+- Release management: řízení verzí a nasazování. Mapování: navazuje na Deployment diagram, Continuous Delivery.
+- Feature toggle: přepínání funkcí bez nasazení nového kódu. Mapování: souvisí s Release management, Monitoring.
+- SLA: smluvně garantovaná úroveň služby. Mapování: navazuje na SLO, Nefunkční požadavky.
+- SLO: interní cíle dostupnosti a výkonu. Mapování: souvisí s Monitoring, Nefunkční požadavky.
+- Persona: modelový uživatel reprezentující cílovou skupinu. Mapování: souvisí s UX výzkum, User Story.
+- UX výzkum: sběr poznatků o potřebách uživatelů. Mapování: navazuje na Persona, Prototyp.
+- Prototyp: rychlý model pro ověření návrhu. Mapování: souvisí s UX výzkum, MVP.
+- MVP: minimální životaschopný produkt pro ověření hodnoty. Mapování: navazuje na Produktová vize, Release management.
+- Governance: rámec pravidel a kontrol. Mapování: souvisí s Compliance, Bezpečnost.
+- Compliance: soulad s legislativou a standardy. Mapování: navazuje na Governance, Nefunkční požadavky.

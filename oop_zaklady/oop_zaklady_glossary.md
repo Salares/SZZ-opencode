@@ -1,0 +1,51 @@
+# Zaklady objektove orientovaneho programovani - glossary
+
+- Objektove orientovane paradigma: Zpusob modelovani programu pomoci objektu. Vazby: objekt, trida.
+- Objekt: Instance tridy s vlastnim stavem. Vazby: trida, identita.
+- Trida: Sablona popisujici data a metody. Vazby: objekt, rozhrani.
+- Instance: Konkretni vytvoreni objektu z tridy. Vazby: konstruktor, objekt.
+- Stav: Sada hodnot uvnitr objektu. Vazby: atribut, zapouzdreni.
+- Chovani: Metody, ktere objekt poskytuje. Vazby: metoda, rozhrani.
+- Metoda: Funkce prirazena k objektu. Vazby: rozhrani, polymorfismus.
+- Atribut: Datova polozka tridy nebo objektu. Vazby: stav, zapouzdreni.
+- Identita objektu: Rozliseni dvou objektu se stejnym stavem. Vazby: objekt, reference.
+- Zapouzdreni: Skryti vnitrniho stavu za rozhranim. Vazby: pristupova prava, stabilita navrhu.
+- Abstrakce: Zamer na podstatne vlastnosti. Vazby: rozhrani, implementace.
+- Rozhrani: Kontrakt metod bez detailu implementace. Vazby: implementace, polymorfismus.
+- Implementace: Konkretni kod tridy nebo metody. Vazby: rozhrani, refaktoring.
+- Dedicnost: Vztah IS-A mezi predkem a potomkem. Vazby: potomek, predek.
+- Potomek: Trida, ktera dedi od predka. Vazby: dedicnost, polymorfismus.
+- Predek: Nadrazena trida v hierarchii. Vazby: dedicnost, LSP.
+- Polymorfismus: Schopnost pouzit ruzne implementace pres jedno rozhrani. Vazby: rozhrani, dedicnost.
+- Kompozice: Skladani objektu ve vztahu HAS-A. Vazby: agregace, modularita.
+- Agregace: Slabsi forma kompozice se sdilenym vlastnictvim. Vazby: kompozice, objekt.
+- Vztah IS-A: Typovy vztah mezi tridami. Vazby: dedicnost, polymorfismus.
+- Vztah HAS-A: Vztah zalozeny na vlastnictvi komponent. Vazby: kompozice, skladani objektu.
+- Skladani objektu: Kombinace objektu do vyssiho celku. Vazby: kompozice, flexibilita.
+- Stabilita navrhu: Odolnost systemu vuci zmenam. Vazby: zapouzdreni, modularita.
+- Znovupouzitelnost: Moznost pouzit tridu znovu v jiném kontextu. Vazby: knihovna trid, modularita.
+- Knihovna trid: Soubor hotovych trid a rozhrani. Vazby: znovupouzitelnost, implementace.
+- Modularita: Rozdeleni systemu na nezavisle casti. Vazby: objekt, testovatelnost.
+- Refaktoring: Uprava struktury kodu bez zmeny chovani. Vazby: stabilita navrhu, testy.
+- Konstruktor: Metoda pro vytvoreni objektu. Vazby: instance, zivotni cyklus.
+- Destruktor: Metoda pro uvolneni objektu (C++). Vazby: zivotni cyklus, sprava zdroju.
+- Garbage collector: Automaticke uvolneni pameti. Vazby: zivotni cyklus, pamet.
+- Pristupova prava: Omezovani pristupu k clenům. Vazby: zapouzdreni, public/private.
+- Public: Viditelnost dostupna vsude. Vazby: rozhrani, API.
+- Private: Viditelnost pouze v tride. Vazby: zapouzdreni, invariant.
+- Protected: Viditelnost v potomcich. Vazby: dedicnost, zapouzdreni.
+- Invariant: Podminka, ktera musi platit po kazde operaci. Vazby: zapouzdreni, testovani.
+- LSP (Liskov): Potomek musi byt zamenitelny za predka. Vazby: dedicnost, polymorfismus.
+- SOLID: Sada principu pro stabilni navrh. Vazby: stabilita navrhu, modularita.
+- Koncept: Abstraktni idea v domenovem modelu. Vazby: trida, jev.
+- Jev: Konkretni udalost nebo instance. Vazby: objekt, koncept.
+- Testovatelnost: Snadnost psani testu pro objekty. Vazby: modularita, mock.
+- Mock: Falesna implementace pro testy. Vazby: rozhrani, testovani.
+- Unit test: Test jedne tridy nebo metody. Vazby: testovatelnost, refaktoring.
+- Dependency injection: Vkladani zavislosti zvenku. Vazby: rozhrani, modularita.
+- Design pattern: Opakovane reseni navrhovych problemu. Vazby: OOP paradigma, znovupouzitelnost.
+- API: Verejne rozhrani tridy nebo knihovny. Vazby: rozhrani, public.
+- Kolekce: Standardni struktury jako list nebo mapa. Vazby: knihovna trid, znovupouzitelnost.
+- Objektova identita: Jednoznacne rozliseni instance. Vazby: objekt, reference.
+- Reference: Odkaz na objekt v pameti. Vazby: identita objektu, zapouzdreni.
+- Prakticke pouziti: Realny priklad aplikace OOP. Vazby: knihovna trid, kompozice.

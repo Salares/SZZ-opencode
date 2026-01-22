@@ -1,0 +1,58 @@
+# Glossary + Mapping
+- Analyza rozptylu - metoda pro porovnani prumeru mezi skupinami. Mapovani: souvisi s rozklad souctu ctvercu.
+- Rozklad souctu ctvercu - rozdeleni variability na cast mezi a uvnitr skupin. Mapovani: souvisi s SST.
+- SST - celkovy soucet ctvercu odchylek od prumeru. Mapovani: souvisi s SSB.
+- SSB - soucet ctvercu mezi skupinami. Mapovani: souvisi s MSB.
+- SSW - soucet ctvercu uvnitr skupin. Mapovani: souvisi s MSW.
+- MSB - stredni ctverec mezi skupinami. Mapovani: souvisi s F-test.
+- MSW - stredni ctverec uvnitr skupin. Mapovani: souvisi s F-test.
+- F-test - pomer MSB a MSW pro test rovnosti prumeru. Mapovani: souvisi s F-rozdeleni.
+- F-rozdeleni - rozdeleni testove statistiky F. Mapovani: souvisi s stupne volnosti.
+- Stupne volnosti - pocet nezavislych informaci v datech. Mapovani: souvisi s ANOVA tabulka.
+- ANOVA tabulka - prehled zdroju variability a F-testu. Mapovani: souvisi s analyza rozptylu.
+- Jednoduche trideni - jednofaktorova analyza rozptylu. Mapovani: souvisi s analyza rozptylu.
+- Mnohonasobna porovnani - sada testu mezi skupinami po ANOVA. Mapovani: souvisi s post-hoc test.
+- Post-hoc test - nasledny test po vyznamne ANOVA. Mapovani: souvisi s Tukey HSD.
+- Tukey HSD - test pro parove porovnani prumeru. Mapovani: souvisi s mnohonasobna porovnani.
+- Bonferroni korekce - uprava hladiny vyznamnosti pri vicenasobnem testovani. Mapovani: souvisi s hladina vyznamnosti.
+- Scheffe test - konzervativni post-hoc test. Mapovani: souvisi s mnohonasobna porovnani.
+- Nulova hypoteza - tvrzeni o rovnosti prumeru. Mapovani: souvisi s p-hodnota.
+- Alternativni hypoteza - tvrzeni o rozdilu prumeru. Mapovani: souvisi s nulova hypoteza.
+- Hladina vyznamnosti - prah pro zamitnuti nulove hypotezy. Mapovani: souvisi s chyba I. druhu.
+- Chyba I. druhu - zamitnuti pravdive nulove hypotezy. Mapovani: souvisi s hladina vyznamnosti.
+- Chyba II. druhu - nezamiteni nepravdive nulove hypotezy. Mapovani: souvisi s statisticka sila.
+- Statisticka sila - pravdepodobnost odhaleni efektu. Mapovani: souvisi s velikost vzorku.
+- Velikost vzorku - pocet pozorovani v analyza. Mapovani: souvisi s rozptyl.
+- Rozptyl - mira variability v datech. Mapovani: souvisi s smerodatna odchylka.
+- Smerodatna odchylka - odmocnina z rozptylu. Mapovani: souvisi s rozptyl.
+- Variabilita - obecny pojem pro rozptylenost hodnot. Mapovani: souvisi s analyza rozptylu.
+- Normalita rezidui - predpoklad normalniho rozdeleni chyb. Mapovani: souvisi s predpoklady ANOVA.
+- Homoskedasticita - rovnost rozptylu mezi skupinami. Mapovani: souvisi s predpoklady ANOVA.
+- Nezavislost pozorovani - predpoklad nezavisleho mereneho vzorku. Mapovani: souvisi s predpoklady ANOVA.
+- Efekt velikosti - velikost praktickeho dopadu rozdilu. Mapovani: souvisi s eta na druhou.
+- Eta na druhou - podil vysvetlene variability v ANOVA. Mapovani: souvisi s analyza rozptylu.
+- Kovariance - spolecna variabilita dvou velicin. Mapovani: souvisi s korelace.
+- Korelace - mira vztahu dvou velicin. Mapovani: souvisi s Pearsonuv koeficient.
+- Pearsonuv koeficient - linearni korelace. Mapovani: souvisi s linearni vztah.
+- Spearmanov koeficient - korelace zalozena na poradi. Mapovani: souvisi s poradi.
+- Vztah dvou velicin - souvislost mezi dvema promennymi. Mapovani: souvisi s korelace.
+- Regrese - modelovani vztahu dvou velicin. Mapovani: souvisi s linearni regrese.
+- Linearni regrese - model y = b0 + b1 x + e. Mapovani: souvisi s metoda nejmensich ctvercu.
+- Metoda nejmensich ctvercu - odhad parametru minimalizaci souctu ctvercu. Mapovani: souvisi s reziduum.
+- Reziduum - rozdil mezi pozorovanou a predikovanou hodnotou. Mapovani: souvisi s diagnostika modelu.
+- Koeficient determinace - podil vysvetlene variability. Mapovani: souvisi s R^2.
+- R^2 - oznaceni koeficientu determinace. Mapovani: souvisi s regrese.
+- Intercept - prusecik regresni primky s osou y. Mapovani: souvisi s regresni koeficient.
+- Sklon - smernice regresni primky. Mapovani: souvisi s regresni koeficient.
+- Regresni koeficient - parametr modelu regrese. Mapovani: souvisi s linearni regrese.
+- Predikce - odhad hodnoty y z modelu. Mapovani: souvisi s regrese.
+- Interval spolehlivosti - rozsah nejistoty odhadu. Mapovani: souvisi s odhad parametru.
+- Odhad parametru - vypocet b0 a b1 z dat. Mapovani: souvisi s metoda nejmensich ctvercu.
+- Outlier - odlehla hodnota ovlivnujici model. Mapovani: souvisi s leverage.
+- Leverage - mira vlivu bodu na regresi. Mapovani: souvisi s diagnostika modelu.
+- Diagnostika modelu - kontrola predpokladu a rezidui. Mapovani: souvisi s reziduum.
+- Dvoufaktorova ANOVA - analyza se dvema faktory. Mapovani: souvisi s interakce.
+- Interakce - zavislost vlivu jednoho faktoru na druhem. Mapovani: souvisi s dvoufaktorova ANOVA.
+- Opakovane mereni - design s vice merenimi stejne jednotky. Mapovani: souvisi s blokove usporadani.
+- Blokove usporadani - kontrola variability pomoci bloku. Mapovani: souvisi s opakovane mereni.
+- Transformace dat - uprava dat pro splneni predpokladu. Mapovani: souvisi s normalita rezidui.

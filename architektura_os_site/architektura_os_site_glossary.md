@@ -1,0 +1,55 @@
+# Architektura operacnich systemu a pocitacovych siti - glossary
+
+- Operacni system (OS): Software spravujici hardware a sluzby. Vazby: kernel, user space.
+- Hierarchicka struktura OS: Vrstvy od hardwaru po aplikace. Vazby: kernel, user space.
+- Typ OS: Klasifikace jako real-time, serverovy, mobilni. Vazby: planovani, dostupnost.
+- Kernel: Jadro OS s privilegovanymi funkcemi. Vazby: system call, ovladace.
+- User space: Prostor pro aplikace mimo kernel. Vazby: system call, izolace.
+- System call: Rozhrani pro zadani sluzeb kernelu. Vazby: API, prechod do kernelu.
+- Monoliticky kernel: Kernel s vetsinou sluzeb uvnitr. Vazby: vykon, modularita.
+- Mikrokernel: Minimalni kernel se sluzbami v user space. Vazby: izolace, IPC.
+- HAL: Vrstva abstrakce hardwaru. Vazby: ovladace, kernel.
+- Scheduler: Planovac procesu nebo vlaken. Vazby: multitasking, priority.
+- Proces: Spusteny program s adresnim prostorem. Vazby: PCB, pamet.
+- Vlakno (thread): Lehci jednotka uvnitr procesu. Vazby: multithreading, synchronizace.
+- PCB: Process Control Block s kontextem procesu. Vazby: scheduler, kontext switch.
+- Kontextovy prepinac: Ulozeni a nacteni stavu procesu. Vazby: multitasking, PCB.
+- Multitasking: Sdileni CPU mezi procesy. Vazby: scheduler, kontext switch.
+- Multithreading: Paralelni beh vlaken. Vazby: synchronizace, thread.
+- Synchronizace: Mechanismy pro soubezny pristup. Vazby: mutex, semafor.
+- Mutex: Zamek pro kritickou sekci. Vazby: synchronizace, deadlock.
+- Semafor: Pocitadlovy synchronizacni mechanismus. Vazby: synchronizace, vlakno.
+- Deadlock: Zacykleni vlaken cekajicich na zdroje. Vazby: mutex, synchronizace.
+- Sprava pameti: Alokace a ochrana pameti. Vazby: paging, virtualni pamet.
+- Souvisla alokace: Prirazeni kontinuálního bloku pameti. Vazby: fragmentace, segmentace.
+- Segmentace: Rozdeleni pameti na logicke segmenty. Vazby: adresni prostor, ochrana.
+- Strankovani (paging): Rozdeleni pameti na stranky. Vazby: page table, TLB.
+- Virtualni pamet: Abstrakce vlastniho adresniho prostoru. Vazby: page fault, paging.
+- Page table: Tabulka prekladu virtualnich adres. Vazby: MMU, TLB.
+- TLB: Cache prekladu adres. Vazby: page table, vykon.
+- Page fault: Chyba pri pristupu k nenačtené strance. Vazby: virtualni pamet, swap.
+- Adresni prostor procesu: Rozdeleni na code, data, heap, stack. Vazby: heap, stack.
+- Heap: Oblast pro dynamickou alokaci. Vazby: malloc, dynamicke promenne.
+- Stack: Oblast pro volani funkci. Vazby: lokální promenne, frame.
+- Dynamicka promenna: Promenna alokovana na heapu. Vazby: malloc/new, zivotnost.
+- Fragmentace: Neefektivni vyuziti pameti. Vazby: souvisla alokace, buddy allocator.
+- Ochrana pameti: Izolace procesu a kernelu. Vazby: MMU, privilege levels.
+- Souborovy system: Struktura ulozeni souboru na disku. Vazby: inode, journaling.
+- Inode: Metadata souboru v Unixu. Vazby: ext4, adresar.
+- NTFS: Souborovy system Windows. Vazby: ACL, journaling.
+- FAT32: Jednoduchy souborovy system. Vazby: kompatibilita, omezeni velikosti.
+- ext4: Bezny souborovy system v Linuxu. Vazby: inode, journaling.
+- XFS: Souborovy system optimalizovany pro velke soubory. Vazby: Linux, výkon.
+- Journaling: Zaznam zmen pro obnovu po padu. Vazby: NTFS, ext4.
+- ACL: Access Control List pro prava. Vazby: bezpecnost, NTFS.
+- Prava souboru: R/W/X oprávnění. Vazby: uzivatel, skupina.
+- Shell: Textove rozhrani pro uzivatele. Vazby: user space, proces.
+- Ovladac (driver): Kod pro komunikaci s hardwarem. Vazby: kernel, HAL.
+- IPC: Meziprocesova komunikace. Vazby: mikrokernel, synchronizace.
+- Socket API: Rozhrani pro sitovou komunikaci. Vazby: OS, sitove sluzby.
+- Pocitacove site: Infrastruktura pro komunikaci uzlu. Vazby: socket API, klient-server.
+- Klient-server: Sitovy model sdileni sluzeb. Vazby: OS, site.
+- Dostupnost: Schopnost systemu byt online. Vazby: serverovy OS, spolehlivost.
+- Real-time OS: OS s garantovanou odezvou. Vazby: determinismus, scheduler.
+- Time-sharing OS: OS sdilejici CPU mezi uzivateli. Vazby: multitasking, scheduler.
+- Serverovy OS: OS optimalizovany pro site. Vazby: dostupnost, sitove sluzby.

@@ -1,0 +1,56 @@
+# Glossary + Mapping
+- Chytry dum - integrovany system, ktery vyuziva data a automatizaci pro komfort, energii a bezpecnost. Mapovani: navazuje na filozofie chytrych domu.
+- Filozofie chytrych domu - pohled, ze dum ma slouzit uzivateli a byt adaptivni. Mapovani: souvisi s oblasti chytrosti domu.
+- Co je chytry dum - definice integrovaneho systemu se scenari a meritelny prinos. Mapovani: souvisi s co neni chytry dum.
+- Co neni chytry dum - izolovane prvky bez integrace a bez rizeni. Mapovani: kontrastuje s chytry dum.
+- Oblasti chytrosti domu - seznam oblasti, kde dum pomaha (komfort, energie, bezpecnost). Mapovani: rozviji komfort a energeticke hospodareni.
+- Komfort - zlepseni pohody, napr. osvetleni a stineni podle pritomnosti. Mapovani: souvisi s scenar.
+- Energeticke hospodareni - optimalizace spotreby a prace s energii. Mapovani: souvisi s energeticky management.
+- Bezpecnost - ochrana domu pred vstupem, pozarem a vodou. Mapovani: souvisi s detektor dymu.
+- Zdravi a asistence - funkce podporujici kvalitu vzduchu a podporu senioru. Mapovani: souvisi s senzor teploty.
+- Sprava provozu - prehled o spotrebe a udrzbe. Mapovani: souvisi s zivotni cyklus.
+- Rizeni domu - rozhodovaci logika a pravidla. Mapovani: souvisi s ridici prvek.
+- Navrh domu - priprava prostoru pro instalaci prvku. Mapovani: souvisi s konstrukce domu.
+- Konstrukce domu - stavebni vlastnosti ovlivnujici instalaci. Mapovani: souvisi s komunikace v dome.
+- Komunikace v dome - sit a protokoly, ktere propojuji prvky. Mapovani: souvisi s interoperabilita.
+- Kategorie chytrych domu - rozdeleni podle urovne automatizace. Mapovani: zahrnuje Harper klasifikace a Vales klasifikace.
+- Harper klasifikace - kategorie chytrych domu dle Harpera. Mapovani: zahrnuje automatizovany dum.
+- Automatizovany dum - uroven s izolovanou automatizaci. Mapovani: predchazi komunikujici dum.
+- Komunikujici dum - uroven s propojenymi subsystemy a sdilenim dat. Mapovani: predchazi inteligentni dum.
+- Inteligentni dum - uroven s adaptaci a ucenim. Mapovani: souvisi s autonomni dum.
+- Vales klasifikace - kategorie chytrych domu dle Valese. Mapovani: zahrnuje pasivni dum.
+- Pasivni dum - minimalni automatizace a prevaha manualniho ovladani. Mapovani: prechazi k aktivni dum.
+- Aktivni dum - programovatelne scenare a centralni logika. Mapovani: prechazi k autonomni dum.
+- Autonomni dum - adaptivni rizeni s predikci. Mapovani: souvisi s inteligentni dum.
+- Prvky chytreho domu - soubor komponent, ktere tvori system. Mapovani: zahrnuje snimaci prvek, ridici prvek a akcni prvek.
+- Snimaci prvek - komponenta, ktera meri stav prostredi. Mapovani: souvisi s senzor teploty.
+- Ridici prvek - komponenta, ktera vyhodnocuje data a spousti akce. Mapovani: souvisi s logicky kontroler.
+- Akcni prvek - komponenta, ktera provadi fyzickou zmenu. Mapovani: souvisi s akcni rele.
+- Dalsi kategorie prvku - komunikacni prvky, uzivatelske rozhrani, energeticke prvky. Mapovani: souvisi s kriterium klasifikace.
+- Kriterium klasifikace - pravidla, podle kterych se prvky deli. Mapovani: souvisi s prislusnost prvku do vice kategorii.
+- Prislusnost prvku do vice kategorii - situace, kdy prvek plni vice roli. Mapovani: priklad je termostat.
+- Senzor teploty - snimaci prvek pro regulaci vytapeni. Mapovani: souvisi s termostat.
+- Senzor pohybu - snimaci prvek pro detekci pritomnosti. Mapovani: souvisi s scenar osvetleni.
+- Detektor dymu - snimaci prvek pro bezpecnost. Mapovani: souvisi s bezpecnost.
+- Kamera - prvek pro vizualni dohled. Mapovani: souvisi s bezpecnost dat.
+- Termostat - prvek, ktery meri i ridi teplotu. Mapovani: priklad prislusnost prvku do vice kategorii.
+- Centralni jednotka - hlavni ridici uzel systemu. Mapovani: souvisi s rizeni domu.
+- Logicky kontroler - prvek, ktery spousti pravidla. Mapovani: souvisi s automatizacni pravidlo.
+- Akcni rele - prvek, ktery spina elektricke obvody. Mapovani: souvisi s osvetleni.
+- Ventil - akcni prvek pro vodu nebo topeni. Mapovani: souvisi s HVAC.
+- Motoricka roleta - akcni prvek pro stineni. Mapovani: souvisi s komfort.
+- Osvetleni - akcni prvek ovladany scenari. Mapovani: souvisi s scenar.
+- HVAC - system vytapeni, vetrani a klimatizace. Mapovani: souvisi s energeticke hospodareni.
+- Energeticky management - vyhodnoceni spotreby a optimalizace. Mapovani: souvisi s energeticke hospodareni.
+- Komunikacni brana - prvek, ktery propojuje ruzne protokoly. Mapovani: souvisi s komunikace v dome.
+- Zigbee - bezdratovy protokol pro senzory. Mapovani: souvisi s interoperabilita.
+- Z-Wave - bezdratovy protokol pro domacnosti. Mapovani: souvisi s interoperabilita.
+- Wi-Fi - sitovy protokol pro prenos dat. Mapovani: souvisi s komunikace v dome.
+- KNX - standard pro kabelove instalace budov. Mapovani: souvisi s komunikace v dome.
+- Uzivatelske rozhrani - aplikace, displej nebo hlasovy asistent. Mapovani: souvisi s komfort.
+- Scenar - souhrn pravidel, ktere spousti akce. Mapovani: souvisi s automatizacni pravidlo.
+- Automatizacni pravidlo - podminka, ktera spousti akci. Mapovani: souvisi s ridici prvek.
+- Interoperabilita - schopnost prvku spolupracovat napric vyrobci. Mapovani: souvisi s komunikace v dome.
+- Bezpecnost dat - ochrana dat v systemu. Mapovani: souvisi s soukromi.
+- Soukromi - kontrola nad tim, kdo data vidi. Mapovani: souvisi s bezpecnost dat.
+- Zivotni cyklus - dlouhodoba sprava, udrzba a obmena prvku. Mapovani: souvisi s sprava provozu.

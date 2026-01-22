@@ -1,0 +1,52 @@
+# Charakteristika konceptuálního modelu a metodika modelování rolí objektů - Glossary + Mapping
+
+- Konceptuální model: významový popis domény nezávislý na databázi. Mapování: souvisí se Schéma, Datový model.
+- Schéma: strukturovaný popis pojmů a vztahů v modelu. Mapování: navazuje na Konceptuální model, Dokumentace modelu.
+- Doména: oblast reality, kterou model popisuje. Mapování: souvisí s Pojem, Kontext.
+- Objekt: konkrétní věc v doméně, která hraje roli ve faktu. Mapování: navazuje na Role, Typ objektu.
+- Typ objektu: kategorie objektů se stejnými vlastnostmi. Mapování: souvisí s Objekt, Entita.
+- Entita: objekt popsaný z pohledu datového modelu. Mapování: navazuje na Typ objektu, Vazba.
+- Role: pozice objektu v rámci faktu. Mapování: souvisí s Fakt, Predikát.
+- Fakt: tvrzení o objektech v doméně. Mapování: navazuje na Faktový typ, Verbalizace.
+- Faktový typ: obecný vzor faktu s určenými rolemi. Mapování: souvisí s Fakt, Arita faktu.
+- Predikát: slovní formulace faktu v přirozeném jazyce. Mapování: navazuje na Verbalizace, Fakt.
+- Metodika modelování rolí objektů: přístup k modelování založený na faktech a rolích. Mapování: souvisí s ORM diagram, Sémantická stabilita.
+- ORM diagram: grafické znázornění faktů, rolí a omezení. Mapování: navazuje na Metodika modelování rolí objektů, Dokumentace modelu.
+- Sémantická stabilita: odolnost modelu vůči změnám implementace. Mapování: souvisí s Konceptuální model, Model bez atributů (attribute free model).
+- Validace pomocí vzorku dat: ověření modelu na instančních datech. Mapování: navazuje na Vzorek dat, Instanční data.
+- Vzorek dat: sada příkladových hodnot pro kontrolu modelu. Mapování: souvisí s Validace pomocí vzorku dat, Zpětná vazba uživatele.
+- Instanční data: konkrétní příklady hodnot v modelu. Mapování: navazuje na Vzorek dat, Validace s uživatelem.
+- Validace pomocí verbalizace: ověření modelu přepisem faktů do vět. Mapování: souvisí s Verbalizace, Přirozený jazyk.
+- Verbalizace: převod faktu na srozumitelnou větu. Mapování: navazuje na Predikát, Validace pomocí verbalizace.
+- Přirozený jazyk: jazyk domény používaný k ověření významu. Mapování: souvisí s Verbalizace, Srozumitelnost.
+- Unární fakt: fakt s jednou rolí, např. „Kurz je povinný“. Mapování: navazuje na Arita faktu, Fakt.
+- Binární fakt: fakt se dvěma rolemi, např. „Student navštěvuje kurz“. Mapování: souvisí s Arita faktu, Vazba.
+- Ternární fakt: fakt se třemi rolemi, např. „Učitel vyučuje kurz v semestru“. Mapování: navazuje na Arita faktu, Sémantická stabilita.
+- Arita faktu: počet rolí ve faktu. Mapování: souvisí s Unární fakt, Ternární fakt.
+- Vazba: vztah mezi objekty nebo rolemi. Mapování: navazuje na Binární fakt, Kardinalita.
+- Kardinalita: počet možných výskytů rolí ve faktu. Mapování: souvisí s Vazba, Unikátní omezení.
+- Unikátní omezení: pravidlo zajišťující jedinečnost. Mapování: navazuje na Identifikátor, Kardinalita.
+- Povinná role: role, která musí být vyplněna. Mapování: souvisí s Omezení, Sémantická stabilita.
+- Omezení: pravidla, která zužují platné kombinace faktů. Mapování: navazuje na Unikátní omezení, Povinná role.
+- Identifikátor: kombinace rolí, která jednoznačně určuje objekt. Mapování: souvisí s Unikátní omezení, Entita.
+- Atribut: vlastnost objektu v tradičním modelu. Mapování: navazuje na Model bez atributů (attribute free model), Fakt.
+- Model bez atributů (attribute free model): přístup, který popisuje informace jako fakta. Mapování: souvisí s Atribut, Sémantická stabilita.
+- Výhody modelu bez atributů: vyšší flexibilita a přesnost významu. Mapování: navazuje na Model bez atributů (attribute free model), Verbalizace.
+- Nevýhody modelu bez atributů: vyšší komplexita a náročnost na čitelnost. Mapování: souvisí s Model bez atributů (attribute free model), Dokumentace modelu.
+- Normalizace: proces odstraňování redundance v datech. Mapování: navazuje na Datový model, Konzistence.
+- Datový model: struktura dat pro konkrétní implementaci. Mapování: souvisí s Konceptuální model, Logický model.
+- Logický model: model přizpůsobený datovému paradigmatu (např. relačnímu). Mapování: navazuje na Datový model, Fyzický model.
+- Fyzický model: implementační popis databáze. Mapování: souvisí s Logický model, Datový model.
+- Iterace modelu: opakované zpřesňování a opravování modelu. Mapování: navazuje na Validace s uživatelem, Sémantická stabilita.
+- Konzistence: vnitřní bezrozpornost modelu. Mapování: souvisí s Omezení, Validace pomocí vzorku dat.
+- Srozumitelnost: míra, jak snadno lidé modelu rozumí. Mapování: navazuje na Verbalizace, Dokumentace modelu.
+- Dokumentace modelu: popis modelu a jeho pravidel. Mapování: souvisí se Schéma, Srozumitelnost.
+- Kontext: rámec, ve kterém pojmy dávají smysl. Mapování: souvisí s Doména, Pojem.
+- Pojem: základní doménový termín. Mapování: navazuje na Doména, Objekt.
+- Zpětná vazba uživatele: reakce doménového odborníka na model. Mapování: souvisí s Validace pomocí verbalizace, Iterace modelu.
+- Validace s uživatelem: ověřování modelu s doménovými experty. Mapování: navazuje na Zpětná vazba uživatele, Verbalizace.
+- Diagram omezení: grafické zobrazení pravidel a kardinalit. Mapování: souvisí s Omezení, ORM diagram.
+- Granularita: úroveň detailu v modelu. Mapování: navazuje na Fakt, Arita faktu.
+- Abstrakce: zjednodušení reality do modelu. Mapování: souvisí s Konceptuální model, Granularita.
+- Mapování na relační model: převod faktů do tabulek. Mapování: navazuje na Logický model, Normalizace.
+- Business pravidlo: doménové omezení chování systému. Mapování: souvisí s Omezení, Verbalizace.

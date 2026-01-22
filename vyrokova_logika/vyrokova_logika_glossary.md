@@ -1,0 +1,49 @@
+# Vyrokova logika - glossary
+
+- Vyrok: Tvrzeni s pravdivostni hodnotou. Vazby: propozicni promenna, pravda.
+- Propozicni promenna: Symbol zastupujici vyrok. Vazby: vyrok, ohodnoceni.
+- Formula: Dobre utvoreny vyraz v logice. Vazby: syntaxe, semantika.
+- Syntaxe: Pravidla tvorby formuli. Vazby: formula, abeceda.
+- Semantika: Vyklad formuli v ohodnoceni. Vazby: ohodnoceni, pravdivostni tabulka.
+- Ohodnoceni: Prirazeni pravda/nepravda promennym. Vazby: semantika, model.
+- Pravdivostni tabulka: Tabulka hodnot formule pro vsechna ohodnoceni. Vazby: semantika, platnost.
+- Negace (NOT): Logicka spojka pro opak. Vazby: literal, De Morgan.
+- Konjunkce (AND): Logicka spojka "a". Vazby: DNF, CNF.
+- Disjunkce (OR): Logicka spojka "nebo". Vazby: DNF, CNF.
+- Implikace (->): Spojka "kdyz, tak". Vazby: ekvivalence, prepis.
+- Ekvivalence (<->): Spojka "prave kdyz". Vazby: implikace, ekvivalence formuli.
+- Priorita spojek: Pravidla vaznosti spojek. Vazby: syntaxe, zavorky.
+- Literal: Promenna nebo jeji negace. Vazby: klauzule, CNF.
+- Klauzule: Disjunkce literalu. Vazby: CNF, rezoluce.
+- CNF: Konjunktivni normalni forma. Vazby: klauzule, SAT.
+- DNF: Disjunktivni normalni forma. Vazby: konjunkce, modely.
+- NNF: Negacni normalni forma. Vazby: De Morgan, normalizace.
+- Splnitelnost: Existuje ohodnoceni s pravdou. Vazby: SAT, kontradikce.
+- Platnost: Pravda pro vsechna ohodnoceni. Vazby: tautologie, dedukce.
+- Kontradikce: Nepravda pro vsechna ohodnoceni. Vazby: splnitelnost, rezoluce.
+- Tautologie: Formula pravdiva vzdy. Vazby: platnost, pravdivostni tabulka.
+- Kontingence: Formula pravdiva nekdy a nekdy ne. Vazby: splnitelnost, platnost.
+- Logicky dusledek: Semanticky vztah A |= B. Vazby: semantika, dedukce.
+- Dedukce: Syntakticke odvozovani formuli. Vazby: modus ponens, soundness.
+- Modus ponens: Z p a (p -> q) plyne q. Vazby: dedukce, implikace.
+- Modus tollens: Z NOT q a (p -> q) plyne NOT p. Vazby: dedukce, implikace.
+- Rezoluce: Pravidlo pro klauzule. Vazby: CNF, nesplnitelnost.
+- SAT: Problem splnitelnosti. Vazby: CNF, DPLL.
+- Model: Ohodnoceni splnujici formuli. Vazby: splnitelnost, semantika.
+- Soundness: Co lze dokazat, je platne. Vazby: dedukce, semantika.
+- Completeness: Co je platne, je dokazatelne. Vazby: dedukce, semantika.
+- Ekvivalence formuli: Stejna pravdivostni tabulka. Vazby: pravdivostni tabulka, prepis.
+- De Morganovy zakony: Negace AND/OR. Vazby: NNF, negace.
+- Distributivita: Roznaseni AND pres OR a naopak. Vazby: CNF, DNF.
+- Dualita: Symetrie mezi AND a OR. Vazby: CNF, DNF.
+- Tseitinova transformace: Prevod do CNF s pomocnymi promennymi. Vazby: CNF, SAT.
+- DPLL: Algoritmus pro SAT. Vazby: SAT, rezoluce.
+- Karnaughova mapa: Graficka minimalizace. Vazby: minimalizace, DNF.
+- Minimalizace: Zjednoduseni formule. Vazby: ekvivalence, obvody.
+- Pravda: Hodnota True. Vazby: ohodnoceni, semantika.
+- Nepravda: Hodnota False. Vazby: ohodnoceni, semantika.
+- Model checking: Overeni vlastnosti systemu logikou. Vazby: logicky dusledek, SAT.
+- Constraint solving: Reseni omezeni pomoci logiky. Vazby: SAT, model.
+- Absorpce: Zakon zjednoduseni (p OR (p AND q)). Vazby: minimalizace, ekvivalence.
+- Idempotence: Zakon p OR p = p. Vazby: minimalizace, ekvivalence.
+- Asociativita: Zakon pro seskupeni spojek. Vazby: syntaxe, ekvivalence.

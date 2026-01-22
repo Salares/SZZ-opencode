@@ -1,0 +1,56 @@
+# Glossary + Mapping
+- Neparametricke metody - testy bez predpokladu konkretniho rozdeleni dat. Mapovani: souvisi s ordinalni data.
+- Kontingencni tabulka - tabulka cetnosti pro dve nebo vice kategoriich. Mapovani: souvisi s test nezavislosti.
+- Ocekavana cetnost - teoreticka cetnost pri nezavislosti. Mapovani: souvisi s chi-square statistika.
+- Pozorovana cetnost - skutecna cetnost v bunce tabulky. Mapovani: souvisi s ocekavana cetnost.
+- Marginalni cetnost - soucet cetnosti v radku nebo sloupci. Mapovani: souvisi s kontingencni tabulka.
+- Test nezavislosti - chi-square test pro zavislost kategorickych promennych. Mapovani: souvisi s kontingencni tabulka.
+- Chi-square statistika - soucet (O - E)^2 / E. Mapovani: souvisi s test nezavislosti.
+- Cramerovo V - mira velikosti efektu v kontingencnich tabulkach. Mapovani: souvisi s chi-square statistika.
+- Phi koeficient - efekt velikosti pro 2x2 tabulku. Mapovani: souvisi s Cramerovo V.
+- Znamenkovy test - parovy test medianu rozdilu. Mapovani: souvisi s parova data.
+- Parova data - dvojice mereni na stejnem subjektu. Mapovani: souvisi s znamenkovy test.
+- Median rozdilu - stredni hodnota rozdilu v paru. Mapovani: souvisi s znamenkovy test.
+- Wilcoxonuv dvouvyberovy test - porovnani dvou nezavislych skupin podle poradi. Mapovani: souvisi s rank.
+- Mann-Whitney U - alternativa oznaceni Wilcoxonova testu. Mapovani: souvisi s Wilcoxonuv dvouvyberovy test.
+- Rank - poradi hodnot po serazeni. Mapovani: souvisi s Wilcoxonuv dvouvyberovy test.
+- Vazby v poradich - shodne hodnoty v ranku. Mapovani: souvisi s rank.
+- Kruskaluv-Walisuv test - neparametricka alternativa jednofaktorove ANOVA. Mapovani: souvisi s H statistika.
+- H statistika - testova statistika Kruskalova testu. Mapovani: souvisi s Kruskaluv-Walisuv test.
+- Post-hoc porovnani - parove testy po vyznamnem globalnim testu. Mapovani: souvisi s Kruskaluv-Walisuv test.
+- Bonferroni korekce - uprava hladiny vyznamnosti pri vice testech. Mapovani: souvisi s post-hoc porovnani.
+- P-hodnota - pravdepodobnost ziskani stejne nebo vyraznejsi statistiky. Mapovani: souvisi s hladina vyznamnosti.
+- Hladina vyznamnosti - prah pro zamitnuti nulove hypotezy. Mapovani: souvisi s chyba I. druhu.
+- Chyba I. druhu - zamitnuti pravdive nulove hypotezy. Mapovani: souvisi s hladina vyznamnosti.
+- Chyba II. druhu - nezamiteni nepravdive nulove hypotezy. Mapovani: souvisi s statisticka sila.
+- Statisticka sila - pravdepodobnost odhaleni skutecneho efektu. Mapovani: souvisi s velikost vzorku.
+- Ordinalni data - data s poradim, ale bez jednotneho rozdilu. Mapovani: souvisi s poradi.
+- Kategoricka data - data rozdelena do kategorii bez poradi. Mapovani: souvisi s kontingencni tabulka.
+- Nezavislost pozorovani - podminka pro validni testy. Mapovani: souvisi s test nezavislosti.
+- Presny test - test zalozeny na presnem rozdeleni. Mapovani: souvisi s Fisheruv test.
+- Fisheruv test - presny test pro 2x2 tabulky. Mapovani: souvisi s kontingencni tabulka.
+- Spearmanova korelace - neparametricka korelace podle poradi. Mapovani: souvisi s ordinalni data.
+- Kendallovo tau - alternativa Spearmanovy korelace. Mapovani: souvisi s Spearmanova korelace.
+- Efekt r - velikost efektu pro Wilcoxonuv test. Mapovani: souvisi s Wilcoxonuv dvouvyberovy test.
+- Eta na druhou - velikost efektu u Kruskalova testu. Mapovani: souvisi s Kruskaluv-Walisuv test.
+- Median - robustni stredni hodnota. Mapovani: souvisi s kvartil.
+- Kvartil - hranice ctvrtin dat. Mapovani: souvisi s interkvartilove rozpati.
+- Interkvartilove rozpati - rozdil mezi Q3 a Q1. Mapovani: souvisi s median.
+- Boxplot - graf medianu a kvartilu. Mapovani: souvisi s interkvartilove rozpati.
+- Mozaikovy graf - vizualizace kontingencni tabulky. Mapovani: souvisi s kontingencni tabulka.
+- Randomizace - nahodne prirazeni jednotek. Mapovani: souvisi s nezavislost pozorovani.
+- Permutacni test - test zalozeny na prehazovani prirazeni. Mapovani: souvisi s neparametricke metody.
+- Bootstrap - opakovane vzorkovani s navratem. Mapovani: souvisi s permutacni test.
+- Poradi - serazeni hodnot podle velikosti. Mapovani: souvisi s rank.
+- Velikost vzorku - pocet pozorovani v testu. Mapovani: souvisi s statisticka sila.
+- Asymptoticka aproximace - priblizny vypocet p-hodnoty pro velke vzorky. Mapovani: souvisi s presny test.
+- Loglinearni model - model pro vicestranne kontingencni tabulky. Mapovani: souvisi s vicestranna tabulka.
+- Vicestranna tabulka - kontingencni tabulka s vice kategoriemi. Mapovani: souvisi s loglinearni model.
+- Parovy Wilcoxonuv test - test pro parova data s poradim. Mapovani: souvisi s znamenkovy test.
+- T-test alternativy - neparametricke testy jako Wilcoxonuv. Mapovani: souvisi s Wilcoxonuv dvouvyberovy test.
+- Robustnost - odolnost vuci odlehlostem a poruseni predpokladu. Mapovani: souvisi s neparametricke metody.
+- Transformace dat - uprava hodnot pred analyzou. Mapovani: souvisi s robustnost.
+- Spojovani kategorii - redukce poctu bunek v tabulce. Mapovani: souvisi s ocekavana cetnost.
+- Reportovani vysledku - popis testu, p-hodnoty a efektu. Mapovani: souvisi s prakticky vyznam.
+- Prakticky vyznam - realny dopad statistickeho vysledku. Mapovani: souvisi s Cramerovo V.
+- Vizualizace - grafy pro interpretaci dat. Mapovani: souvisi s boxplot.

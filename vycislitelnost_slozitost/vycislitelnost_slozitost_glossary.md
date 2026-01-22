@@ -1,0 +1,58 @@
+# Vycislitelnost a slozitost - glossary
+
+- Vycislitelnost: Vlastnost problemu nebo funkce, ze existuje algoritmus, ktery ji vypocita. Vazby: rozhodnutelnost, Turinguv stroj (TS).
+- Slozitost: Mira narocnosti algoritmu na cas nebo pamet. Vazby: casova slozitost, prostorova slozitost.
+- Problem: Formalni zadani s instancemi a pozadovanou odpovedi. Vazby: rozhodovaci problem, instance.
+- Rozhodovaci problem: Problem s odpovedi ano/ne. Vazby: jazyk, rozhodnutelnost.
+- Instance: Konkretni vstup problemu. Vazby: problem, algoritmus.
+- Jazyk: Mnozina retezcu nad abecedou. Vazby: rozhodovaci problem, Turinguv stroj (TS).
+- Abeceda: Mnozina symbolu, ze kterych se skladaji retezce jazyka. Vazby: jazyk, retezec.
+- Retezec: Konecna posloupnost symbolu z abecedy. Vazby: jazyk, instance.
+- Algoritmus: Konecny postup reseni problemu. Vazby: vycislitelnost, RAM model.
+- Rozhodnutelnost: Existence algoritmu, ktery pro kazdou instanci zastavi. Vazby: vycislitelnost, castecna rozhodnutelnost.
+- Castecna rozhodnutelnost: Algoritmus zastavi jen pro ano-instance. Vazby: rekurzivne spocitatelny jazyk, problem zastaveni.
+- Nerozhodnutelny problem: Problem, ktery nelze rozhodnout pro vsechny instance. Vazby: problem zastaveni, redukce.
+- Rekurzivne spocitatelny jazyk: Jazyk, ktery TS prijima, ale nemusi zastavit na ne-instanci. Vazby: castecna rozhodnutelnost, enumerator.
+- Rekurzivni jazyk: Jazyk, ktery TS rozhoduje a vzdy zastavi. Vazby: rozhodnutelnost, vycislitelnost.
+- Turinguv stroj (TS): Formalni model vypoctu s paskou, hlavou a stavy. Vazby: vypocetni model, rozhodnutelnost.
+- Konfigurace TS: Popis stavu, pozice hlavy a obsahu pasky. Vazby: Turinguv stroj (TS), prechodova funkce.
+- Prechodova funkce: Pravidla, jak TS meni stav a paska. Vazby: Turinguv stroj (TS), deterministicky TS.
+- Universalni Turinguv stroj: TS, ktery simuluje jine TS. Vazby: kod programu, problem zastaveni.
+- Kod programu: Reprezentace stroje jako dat. Vazby: universalni Turinguv stroj, diagonalizace.
+- Problem zastaveni: Otazka, zda se program zastavi na vstupu. Vazby: nerozhodnutelny problem, diagonalizace.
+- Diagonalizace: Dukazova technika pro spory o vycislitelnosti. Vazby: problem zastaveni, nerozhodnutelny problem.
+- Riceovo tvrzeni: Tvrzeni, ze netrivialni vlastnosti programu jsou nerozhodnutelne. Vazby: nerozhodnutelny problem, vycislitelnost.
+- Vypocetni model: Formalni model algoritmu (TS, RAM). Vazby: Turinguv stroj (TS), RAM model.
+- RAM model: Model s nahodnym pristupem k pameti a instrukcemi. Vazby: vypocetni model, casova slozitost.
+- Deterministicky TS: TS s jedinou volbou kroku v kazde konfiguraci. Vazby: determinismus, trida P.
+- Nedeterministicky TS: TS s vice moznostmi kroku, akceptuje pri existenci cesty. Vazby: nedeterminismus, trida NP.
+- Determinismus: Jednoznacne chovani algoritmu. Vazby: deterministicky TS, trida P.
+- Nedeterminismus: Rozvetvovani vypoctu do vice vetvi. Vazby: nedeterministicky TS, certifikat.
+- Redukce: Prevzeti problemu A na problem B se zachovanim odpovedi. Vazby: nerozhodnutelny problem, NP-uplny problem.
+- Polynomialni redukce: Redukce proveditelna v polynomialnim case. Vazby: NP-uplny problem, trida NP.
+- Many-one redukce: Redukce jednou funkcí f(x). Vazby: redukce, rozhodovaci problem.
+- Turingova redukce: Redukce s oracle volanim. Vazby: redukce, slozitost.
+- Casova slozitost: Pocet kroku v zavislosti na velikosti vstupu. Vazby: Big-O, trida P.
+- Prostorova slozitost: Potrebna pamet v zavislosti na velikosti vstupu. Vazby: PSPACE, L.
+- Asymptoticka notace: Zpusob vyjadreni rustu funkci. Vazby: Big-O, Big-Theta.
+- Big-O: Horni odhad rustu funkce. Vazby: casova slozitost, asymptoticka notace.
+- Big-Theta: Tesne ohraniceni rustu. Vazby: asymptoticka notace, Big-O.
+- Big-Omega: Dolni odhad rustu funkce. Vazby: asymptoticka notace, slozitost.
+- Trida P: Problemy resitelne deterministicky v polynomialnim case. Vazby: deterministicky TS, P-NP problem.
+- Trida NP: Problemy overitelne v polynomialnim case. Vazby: nedeterministicky TS, certifikat.
+- co-NP: Negace problemu z NP. Vazby: trida NP, P-NP problem.
+- NP-uplny problem: Problem v NP, na ktery se redukuji vsechny NP problemy. Vazby: trida NP, SAT.
+- NP-tazky problem: Problem alespon tak tezky jako NP-uplny. Vazby: NP-uplny problem, redukce.
+- SAT: Problematika splnitelnosti booleovskych formuli. Vazby: NP-uplny problem, 3-SAT.
+- 3-SAT: SAT s klauzulemi delky 3. Vazby: SAT, polynomialni redukce.
+- Certifikat: Dolozitelne reseni, ktere lze rychle overit. Vazby: verifikator, trida NP.
+- Verifikator: Algoritmus overujici certifikat v polynomialnim case. Vazby: certifikat, trida NP.
+- P-NP problem: Otazka, zda P = NP. Vazby: trida P, trida NP.
+- Polynomialni cas: Cas O(n^k) pro nejake k. Vazby: trida P, verifikator.
+- Exponencialni cas: Cas O(2^n) nebo podobny. Vazby: NP-tazky problem, slozitost.
+- PSPACE: Problemy resitelne v polynomialnim prostoru. Vazby: prostorova slozitost, L.
+- L: Problemy resitelne v logaritmickem prostoru. Vazby: prostorova slozitost, PSPACE.
+- Hierarchie casu: Teorem o striktne rostoucich casovych tridach. Vazby: casova slozitost, diagonalizace.
+- Hierarchie prostoru: Teorem o striktne rostoucich prostorovych tridach. Vazby: prostorova slozitost, diagonalizace.
+- Heuristika: Prakticky postup bez garance optimality. Vazby: NP-uplny problem, aproximace.
+- Aproximace: Algoritmus s garantovanou blizkosti optimalniho reseni. Vazby: heuristika, NP-tazky problem.

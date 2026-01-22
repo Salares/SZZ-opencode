@@ -1,0 +1,53 @@
+# Zaklady kombinatoriky - glossary
+
+- Kombinatorika: Obor pocitani poctu moznosti. Vazby: souctove pravidlo, soucinove pravidlo.
+- Souctove pravidlo: Pocet moznosti, ktere se vylucuji, se scita. Vazby: kombinatorika, princip holubniku.
+- Soucinove pravidlo: Pocet moznosti pri postupnem vyberu se nasobi. Vazby: faktorial, variace.
+- Faktorial: n! = 1 * 2 * ... * n. Vazby: permutace, variace.
+- Permutace: Usporadani vsech n prvku. Vazby: faktorial, permutace s opakovanim.
+- Permutace s opakovanim: Usporadani s opakovanymi prvky. Vazby: faktorial, multiset.
+- Variace: Usporadany vyber k prvku. Vazby: kombinace, poradi.
+- Variace bez opakovani: V(n, k) = n! / (n - k)!. Vazby: faktorial, permutace.
+- Variace s opakovanim: n^k. Vazby: retezec, heslo.
+- Kombinace: Neusporadany vyber k prvku. Vazby: binomicke cislo, poradi.
+- Kombinace bez opakovani: C(n, k). Vazby: binomicke cislo, podmnozina.
+- Kombinace s opakovanim: C(n + k - 1, k). Vazby: kuli a prepacek, multiset.
+- Binomicke cislo: C(n, k) jako pocet kombinaci. Vazby: Pascaluv trojuhelnik, binomicka veta.
+- Pascaluv trojuhelnik: Tabulka binomickych cisel. Vazby: rekurence, binomicke cislo.
+- Binomicka veta: (a + b)^n = sum C(n, k) a^{n-k} b^k. Vazby: binomicke cislo, algebra.
+- C(n, k): Znaceni binomickych cisel. Vazby: kombinace, binomicka veta.
+- n^k: Pocet variaci s opakovanim. Vazby: variace s opakovanim, heslo.
+- Podmnozina: Vyber prvku z mnoziny. Vazby: kombinace, 2^n.
+- 2^n: Pocet vsech podmnozin n prvku. Vazby: podmnozina, binarni maska.
+- Binarni maska: Kod podmnoziny pomoci bitu. Vazby: 2^n, algoritmy.
+- Poradi: Informace, zda zalezi na usporadani. Vazby: permutace, kombinace.
+- Opakovani: Moznost pouzit prvek vicekrat. Vazby: variace s opakovanim, kombinace s opakovanim.
+- Kuli a prepacek: Model pro kombinace s opakovanim. Vazby: kombinace s opakovanim, multiset.
+- Multiset: Mnozina s opakovanim prvku. Vazby: permutace s opakovanim, kombinace s opakovanim.
+- Princip holubniku: Pokud je objektu vice nez prihradek, nektera ma vic objektu. Vazby: souctove pravidlo, dokaz.
+- Inkluzni-exkluzni princip: Oprava souctu pri prekryvu mnozin. Vazby: sjednoceni, omezeni.
+- Rozdeleni do skupin: Uloha deleni prvku do skupin bez poradi. Vazby: Stirlingova cisla, partition.
+- Stirlingova cisla: Pocet rozdeleni do skupin. Vazby: rozdeleni do skupin, rekurence.
+- Rekurence: Vzorec vyjadrensjici hodnotu pres predchozi. Vazby: Pascaluv trojuhelnik, dynamicke programovani.
+- Stromovy diagram: Vizualni pocitani postupnych voleb. Vazby: soucinove pravidlo, variace.
+- Cyklus: Permutacni struktura v teorii permutaci. Vazby: permutace, Stirlingova cisla.
+- Symetrie: Vlastnost C(n, k) = C(n, n-k). Vazby: binomicke cislo, identita.
+- Identita: Rovnost mezi kombinatorickymi vyrazy. Vazby: binomicka veta, rekurence.
+- Generujici funkce: Mocninna rada kodujici pocty objektu. Vazby: rekurence, kombinatorika.
+- Binomicke rozdeleni: Pravdepodobnostni model s C(n, k). Vazby: binomicke cislo, pravdepodobnost.
+- Hypergeometricke rozdeleni: Model vyberu bez opakovani. Vazby: kombinace, pravdepodobnost.
+- Heslo: Prakticka aplikace variaci s opakovanim. Vazby: n^k, bezpecnost.
+- Brute-force: Prohledani vsech moznosti. Vazby: faktorial, slozitost.
+- Slozitost: Casovy odhad podle poctu moznosti. Vazby: kombinatorika, n!.
+- Omezeni: Podminky na usporadani nebo vyber. Vazby: inkluzni-exkluzni princip, permutace.
+- Kruhovi usporadani: Permutace do kruhu s rotacni symetrii. Vazby: permutace, symetrie.
+- Rozptyl moznosti: Intuitivni oznaceni velikosti prostoru reseni. Vazby: soucinove pravidlo, variace.
+- Partition: Rozdeleni n prvku do skupin. Vazby: Stirlingova cisla, rozdeleni do skupin.
+- Pigeonhole argument: Dukaz zalozeny na principu holubniku. Vazby: princip holubniku, dokaz.
+- Dvojite pocitani: Technika dokazovani identit. Vazby: identita, kombinatoricke dokazovani.
+- Kombinatoricke dokazovani: Dukaz pomoci pocitani objektu dvema zpusoby. Vazby: dvojite pocitani, identita.
+- Porovnavani modelu: Rozhodovani mezi permutaci, variaci a kombinaci. Vazby: poradi, opakovani.
+- Binarni retezec: Retezec z 0 a 1 pro podmnoziny. Vazby: binarni maska, 2^n.
+- Prvek: Zakladni objekt pocitani. Vazby: mnozina, vyber.
+- Mnozina: Kolekce prvku bez opakovani. Vazby: podmnozina, vyber.
+- Vyber: Proces volby prvku nebo usporadani. Vazby: kombinace, variace.

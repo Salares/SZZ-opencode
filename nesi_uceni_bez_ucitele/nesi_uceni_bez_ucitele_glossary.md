@@ -1,0 +1,53 @@
+# Glossary + Mapping
+- Uceni bez ucitele - uceni bez cilovych vystupu, hledani struktury v datech. Mapovani: souvisi s shlukovani.
+- Shlukovani - tvorba skupin podobnych objektu. Mapovani: souvisi s clustering.
+- Clustering - anglicke oznaceni pro shlukovani. Mapovani: souvisi s shlukovani.
+- Metrika vzdalenosti - funkce pro mereni podobnosti. Mapovani: souvisi s eukleidovska vzdalenost.
+- Eukleidovska vzdalenost - standardni metrika pro numericka data. Mapovani: souvisi s BMU.
+- Kohonenovy samoorganizacni mapy - topologicke mapy pro vizualizaci dat. Mapovani: souvisi s SOM.
+- SOM - zkratka pro Kohonenovu mapu. Mapovani: souvisi s mrizka neuronu.
+- Mrizka neuronu - usporadani neuronu v SOM. Mapovani: souvisi s topologie.
+- Vektor vah - reprezentace neuronu v SOM. Mapovani: souvisi s aktualizace vah.
+- BMU - best matching unit, nejblizsi neuron. Mapovani: souvisi s winner-takes-all.
+- Winner-takes-all - pravidlo vyberu vitezneho neuronu. Mapovani: souvisi s BMU.
+- Aktualizace vah - posun vah smerem ke vstupu. Mapovani: souvisi s funkce sousedstvi.
+- Funkce sousedstvi - urcuje vliv na sousedni neurony. Mapovani: souvisi s learning rate.
+- Learning rate - krok uceni pri adaptaci vah. Mapovani: souvisi s aktualizace vah.
+- Topologie - zachovani sousednosti na mape. Mapovani: souvisi s U-matrix.
+- U-matrix - mapa vzdalenosti mezi neurony. Mapovani: souvisi s topologie.
+- Komponentni mapa - zobrazeni hodnot jedne promenne na mrizce. Mapovani: souvisi s SOM.
+- Inicializace vah - pocatecni nastaveni vah neuronu. Mapovani: souvisi s konvergence.
+- Konvergence - stabilizace mapy po uceni. Mapovani: souvisi s learning rate.
+- Normalizace vstupu - uprava skaly vstupu pred ucenim. Mapovani: souvisi s metrika vzdalenosti.
+- PCA - linearni redukce dimenze pouzivana pred SOM. Mapovani: souvisi s redukce dimenze.
+- Redukce dimenze - zjednoduseni dat pri zachovani informace. Mapovani: souvisi s PCA.
+- K-means - shlukovaci metoda bez topologie. Mapovani: souvisi s shlukovani.
+- Topologicka chyba - mira, jak mapa zachovava sousednost. Mapovani: souvisi s topologie.
+- Adaptivni rezonancni teorie - ART system pro tvorbu kategorii. Mapovani: souvisi s stability-plasticity.
+- ART - zkratka pro adaptivni rezonancni teorii. Mapovani: souvisi s vigilance parameter.
+- Stability-plasticity - kompromis mezi ucenim noveho a zachovanim stareho. Mapovani: souvisi s ART.
+- Vigilance parameter - prah podobnosti v ART. Mapovani: souvisi s rezonance.
+- Rezonance - stav, kdy vstup odpovida kategorii. Mapovani: souvisi s reset.
+- Reset - zruseni vybrane kategorie pri nizke podobnosti. Mapovani: souvisi s ART.
+- F1 vrstva - vstupni reprezentace v ART. Mapovani: souvisi s F2 vrstva.
+- F2 vrstva - vrstva kategorii v ART. Mapovani: souvisi s kategorie.
+- Orientacni subsystem - cast ART, ktera ridi reset. Mapovani: souvisi s vigilance parameter.
+- Kategorie - shluk reprezentovany neuronem v ART. Mapovani: souvisi s ART.
+- ART1 - varianta ART pro binarni data. Mapovani: souvisi s ART.
+- ART2 - varianta ART pro realna data. Mapovani: souvisi s ART.
+- Fuzzy ART - varianta ART s fuzzy AND. Mapovani: souvisi s ART2.
+- Online uceni - prubezne uceni z datoveho toku. Mapovani: souvisi s stability-plasticity.
+- Data stream - postupne prichazejici data. Mapovani: souvisi s online uceni.
+- Silhouette - metrika kvality shluku. Mapovani: souvisi s shlukovani.
+- Davies-Bouldin - metrika separace shluku. Mapovani: souvisi s silhouette.
+- Calinski-Harabasz - metrika kompaktnosti shluku. Mapovani: souvisi s silhouette.
+- Interpretace shluku - prirazeni vyznamu shlukum. Mapovani: souvisi s vizualizace.
+- Vizualizace - graficke zobrazeni shluku. Mapovani: souvisi s U-matrix.
+- Anomalie - odlehle vzory v datech. Mapovani: souvisi s detekce anomalii.
+- Detekce anomalii - vyhledani neobvyklych vzoru. Mapovani: souvisi s uceni bez ucitele.
+- Poradi podobnosti - pravidlo pro volbu nejblizsiho neuronu. Mapovani: souvisi s BMU.
+- Granularita - jemnost rozdeleni shluku. Mapovani: souvisi s vigilance parameter.
+- Hybridni pristup - kombinace unsupervised a supervised metod. Mapovani: souvisi s uceni bez ucitele.
+- Feature extraction - tvorba priznaku z dat. Mapovani: souvisi s redukce dimenze.
+- Segmentace trhu - aplikace shlukovani v marketingu. Mapovani: souvisi s SOM.
+- Vizualni mapa - interpretacni vystup Kohonenovy mapy. Mapovani: souvisi s Kohonenovy samoorganizacni mapy.

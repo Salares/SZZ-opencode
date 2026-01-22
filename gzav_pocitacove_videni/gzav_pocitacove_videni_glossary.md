@@ -1,0 +1,56 @@
+# Glossary + Mapping
+- Pocitacove videni - obor zpracovani obrazu a videa pro zisk informaci. Mapovani: souvisi s zpracovani obrazu.
+- Zpracovani obrazu - operace jako filtrovani a detekce hran. Mapovani: souvisi s filtrovani obrazu.
+- Pixel - zakladni jednotka obrazu s hodnotou intenzity. Mapovani: souvisi s sedotonovy obraz.
+- Sedotonovy obraz - obraz s jednim kanalem intenzity. Mapovani: souvisi s pixel.
+- RGB - barevny prostor se tremi kanaly. Mapovani: souvisi s HSV.
+- HSV - barevny prostor s odstinem a jasem. Mapovani: souvisi s RGB.
+- Konvoluce - zakladni operace filtrovani obrazu. Mapovani: souvisi s kernel.
+- Kernel - mala matice aplikovana pri konvoluci. Mapovani: souvisi s konvoluce.
+- Filtrovani obrazu - vyhlazeni nebo ostreni obrazu. Mapovani: souvisi s low-pass filtr.
+- Low-pass filtr - filtr pro potlaceni sumu. Mapovani: souvisi s Gaussuv filtr.
+- High-pass filtr - filtr pro zvyrazneni detailu. Mapovani: souvisi s ostreni.
+- Gaussuv filtr - vyhlazujici filtr pro redukci sumu. Mapovani: souvisi s low-pass filtr.
+- Medianovy filtr - filtr pro impulsni sum. Mapovani: souvisi s filtrovani obrazu.
+- Ostreni - zvyseni kontrastu hran. Mapovani: souvisi s high-pass filtr.
+- Detekce hran - hledani prudkych zmen intenzity. Mapovani: souvisi s Sobel.
+- Sobel operator - gradientni operator pro detekci hran. Mapovani: souvisi s gradient.
+- Canny - algoritmus detekce hran s hysteresi. Mapovani: souvisi s detekce hran.
+- Gradient - vektor zmeny intenzity. Mapovani: souvisi s magnitude.
+- Magnitude - velikost gradientu. Mapovani: souvisi s gradient.
+- Matematicka morfologie - operace s tvarem objektu. Mapovani: souvisi s eroze.
+- Eroze - zmenseni objektu v binarnim obraze. Mapovani: souvisi s dilatace.
+- Dilatace - zvetseni objektu v binarnim obraze. Mapovani: souvisi s eroze.
+- Otevirani - eroze nasledovana dilataci. Mapovani: souvisi s eroze.
+- Zavirani - dilatace nasledovana erozi. Mapovani: souvisi s dilatace.
+- Strukturni prvek - tvar pro morfologicke operace. Mapovani: souvisi s matematicka morfologie.
+- Segmentace - rozdeleni obrazu na regiony. Mapovani: souvisi s prahovani.
+- Prahovani - segmentace podle intenzity. Mapovani: souvisi s adaptivni prah.
+- Adaptivni prah - lokalni prahovani podle okolí. Mapovani: souvisi s prahovani.
+- Region growing - segmentace postupnym rustem regionu. Mapovani: souvisi s segmentace.
+- K-means - shlukovani pixelu podle podobnosti. Mapovani: souvisi s segmentace.
+- Feature extraction - tvorba rysu pro klasifikaci. Mapovani: souvisi s SIFT.
+- SIFT - deskriptor lokalnich rysu. Mapovani: souvisi s keypoint.
+- HOG - histogram orientaci gradientu. Mapovani: souvisi s gradient.
+- Keypoint - vybrany bod pro porovnani obrazku. Mapovani: souvisi s detekce rohu.
+- Detekce rohu - identifikace bodu s dvousmernou zmenou. Mapovani: souvisi s Harris.
+- Harris - detektor rohu. Mapovani: souvisi s detekce rohu.
+- Textura - opakujici se vzory v obraze. Mapovani: souvisi s Gabor filtr.
+- Gabor filtr - filtr citlivy na frekvenci a orientaci. Mapovani: souvisi s textura.
+- Geometricka transformace - rotace, translace a skala. Mapovani: souvisi s registrace obrazu.
+- Registrace obrazu - zarovnani obrazku. Mapovani: souvisi s geometricka transformace.
+- Kalibrace kamery - urceni parametru kamery. Mapovani: souvisi s 3D videni.
+- 3D videni - rekonstrukce hloubky ze 2D obrazu. Mapovani: souvisi s kalibrace kamery.
+- Optical flow - odhad pohybu mezi snimky. Mapovani: souvisi s sledovani objektu.
+- Sledovani objektu - sledovani polohy v case. Mapovani: souvisi s optical flow.
+- Strojove uceni - modely pro rozpoznavani objektu. Mapovani: souvisi s CNN.
+- CNN - konvolucni neuronova sit pro obrazy. Mapovani: souvisi s strojove uceni.
+- Transfer learning - vyuziti predtrenovaneho modelu. Mapovani: souvisi s CNN.
+- Augmentace dat - umele zvetseni datasetu. Mapovani: souvisi s generalizace.
+- Generalizace - schopnost modelu fungovat na novych datech. Mapovani: souvisi s augmentace dat.
+- IoU - Intersection over Union pro segmentaci. Mapovani: souvisi s vyhodnoceni.
+- mAP - mean average precision pro detekci. Mapovani: souvisi s vyhodnoceni.
+- Vyhodnoceni - metriky pro posouzeni modelu. Mapovani: souvisi s IoU.
+- Moderni aplikace - autonomni rizeni, medicina, bezpecnost. Mapovani: souvisi s pocitacove videni.
+- Detekce hran v praxi - hranice objektu pro segmentaci. Mapovani: souvisi s segmentace.
+- Filtrovani obrazu v praxi - potlaceni sumu pred detekci hran. Mapovani: souvisi s detekce hran.

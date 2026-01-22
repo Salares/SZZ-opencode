@@ -1,0 +1,57 @@
+# Sitovy model TCP/IP, sitova architektura, aplikacni a transportni vrstva - glossary
+
+- Sitova architektura: Soubor pravidel pro navrh a provoz siti. Vazby: modularita, spolehlivost.
+- Interoperabilita: Schopnost ruznych systemu spolu komunikovat. Vazby: standardy, TCP/IP.
+- Modularita: Rozdeleni na vrstvy a rozhrani. Vazby: vrstva, zapouzdreni.
+- Skalovatelnost: Schopnost site rust bez kolapsu. Vazby: adresace, smerovani.
+- Spolehlivost: Jistota doruceni a poradi dat. Vazby: TCP, potvrzovani.
+- Dostupnost: Pravdepodobnost, ze sluzba funguje. Vazby: redundance, monitoring.
+- Latence: Doba prenosu paketu. Vazby: jitter, propustnost.
+- Propustnost: Mnozstvi dat za cas. Vazby: latence, QoS.
+- Jitter: Kolísani latence. Vazby: VoIP, QoS.
+- TCP/IP: Prakticky sitovy model se 4 vrstvami. Vazby: OSI, vrstvy.
+- ISO/OSI: Referencni model se 7 vrstvami. Vazby: TCP/IP, vrstva.
+- Vrstva: Oddelena uroven komunikace. Vazby: modularita, zapouzdreni.
+- Zapouzdreni: Pridani hlavicky kazdou vrstvou. Vazby: segment, paket.
+- Paket: Data na internet vrstve. Vazby: IP, ramec.
+- Ramec: Data na linkove vrstve. Vazby: Ethernet, paket.
+- Segment: Data na transportni vrstve. Vazby: TCP, UDP.
+- Socket: Rozhrani mezi aplikaci a transportni vrstvou. Vazby: port, aplikacni vrstva.
+- Port: Identifikator aplikace na hostu. Vazby: TCP, UDP.
+- Linkova vrstva: Vrstva pro prenos v ramci lokalni site. Vazby: Ethernet, ARP.
+- Internet vrstva: Vrstva pro smerovani mezi sitemi. Vazby: IP, ICMP.
+- Transportni vrstva: Vrstva pro komunikaci mezi procesy. Vazby: TCP, UDP.
+- Aplikacni vrstva: Vrstva s protokoly sluzeb. Vazby: HTTP, DNS.
+- IP: Protokol adresace a smerovani. Vazby: paket, internet vrstva.
+- ICMP: Diagnosticky protokol v internet vrstve. Vazby: ping, IP.
+- ARP: Prevod IP na MAC v lokalni siti. Vazby: linkova vrstva, IP.
+- TCP: Spolehlivy spojovany protokol. Vazby: ACK, flow control.
+- UDP: Nespolehlivy bezspojovy protokol. Vazby: DNS, VoIP.
+- QUIC: Moderni transport nad UDP. Vazby: HTTP/3, TLS.
+- Handshake: Navazani spojeni pred prenosem. Vazby: TCP, QUIC.
+- ACK (potvrzovani): Potvrzeni prijmu segmentu. Vazby: TCP, spolehlivost.
+- Flow control: Rizeni toku dat mezi hosty. Vazby: TCP, sliding window.
+- Congestion control: Omezovani zatizeni site. Vazby: TCP, throughput.
+- HTTP: Webovy protokol request/response. Vazby: aplikacni vrstva, HTTPS.
+- HTTPS: HTTP s TLS sifrovanim. Vazby: HTTP, TLS.
+- SSH: Bezpecny vzdaleny pristup. Vazby: aplikacni vrstva, autentizace.
+- DHCP: Dynamicka konfigurace IP. Vazby: UDP, broadcast.
+- DNS: Preklad domen na IP. Vazby: RR zaznam, resolver.
+- Resolver: Klient DNS, ktery dela dotazy. Vazby: DNS, cache.
+- RR zaznam: Resource record v DNS. Vazby: A zaznam, MX zaznam.
+- TTL: Cas zivota DNS zaznamu. Vazby: cache, DNS.
+- DNSSEC: Kryptograficka ochrana DNS zaznamu. Vazby: DNS, autentizace.
+- SMTP: Protokol pro odesilani emailu. Vazby: email, MX zaznam.
+- POP3: Protokol pro vyzvednuti posty. Vazby: email, IMAP.
+- IMAP: Protokol pro praci s postou na serveru. Vazby: email, POP3.
+- MIME: Format pro prilohy a typy obsahu. Vazby: email, S/MIME.
+- S/MIME: Sifrovani a podpis emailu. Vazby: MIME, bezpecnost.
+- MX zaznam: DNS zaznam pro mail server. Vazby: SMTP, DNS.
+- CNAME: DNS alias pro jmeno. Vazby: RR zaznam, DNS.
+- A zaznam: DNS zaznam pro IPv4 adresu. Vazby: RR zaznam, DNS.
+- AAAA zaznam: DNS zaznam pro IPv6 adresu. Vazby: RR zaznam, DNS.
+- TLS: Bezpecnostni protokol pro sifrovani. Vazby: HTTPS, QUIC.
+- QoS: Mechanismy pro rizeni kvality prenosu. Vazby: latence, jitter.
+- Cache poisoning: Utok na DNS cache. Vazby: DNSSEC, bezpecnost.
+- Packet capture: Zachyt paketu pro diagnostiku. Vazby: Wireshark, zapouzdreni.
+- Traceroute: Nastroj pro zobrazeni cesty paketu. Vazby: ICMP, diagnostika.

@@ -1,0 +1,61 @@
+# Datove struktury a jejich aplikace - glossary
+
+- Datova struktura: Zpusob organizace dat v pameti pro rychle operace. Vazby: abstraktni datovy typ, slozitost.
+- Abstraktni datovy typ (ADT): Definuje operace nad daty bez detailu implementace. Vazby: rozhrani, objektove orientovany pristup.
+- Pole: Souvisle ulozena sekvence prvku s pristupem pres index. Vazby: lokalita pameti, dynamicke pole.
+- Dynamicke pole: Pole s menici se kapacitou a amortizovanym vkladanim. Vazby: amortizovana slozitost, realokace.
+- Index: Pozice prvku v poli nebo klice v tabulce. Vazby: pole, vyhledavani.
+- Lokalita pameti: Vlastnost, kdy jsou data ulozena blizko sebe v cache. Vazby: pole, cache.
+- Spojovy seznam: Sekvence uzlu propojenych pointery. Vazby: uzel, vkladani.
+- Jednosmerny seznam: Spojovy seznam s pointerem pouze na naslednika. Vazby: spojovy seznam, prohledavani.
+- Obousmerny seznam: Spojovy seznam s pointerem na predchudce i naslednika. Vazby: spojovy seznam, mazani.
+- Uzel: Zakladni prvek seznamu nebo stromu, obsahuje data a pointery. Vazby: spojovy seznam, strom.
+- Pointer/reference: Odkaz na prvek v pameti. Vazby: uzel, pametova slozitost.
+- Tabulka (hash tabulka): Struktura pro mapovani klicu na hodnoty pomoci hash funkce. Vazby: hash funkce, konflikt hash.
+- Hash funkce: Funkce prevadejici klic na index. Vazby: hash tabulka, konflikt hash.
+- Konflikt hash: Situace, kdy dva klice spadnou na stejny index. Vazby: chaining, otevrene adresovani.
+- Rehashing: Prestavba hash tabulky pri zvyseni kapacity. Vazby: faktor zaplneni, hash tabulka.
+- Faktor zaplneni: Poměr poctu prvku k velikosti tabulky. Vazby: rehashing, vykon.
+- Strom: Hierarchicka struktura uzlu s korenem a listy. Vazby: koren, list.
+- Koren: Nejvyssi uzel stromu. Vazby: strom, podstrom.
+- List: Uzel stromu bez potomku. Vazby: strom, traversal.
+- Binarni vyhledavaci strom: Strom s invariantem usporadani klicu. Vazby: vyhledavani, vyvazeny strom.
+- Vyvazeny strom: Strom, ktery drzi vysku O(log n). Vazby: AVL strom, Red-Black strom.
+- AVL strom: Prvne vyvazeny BST s prisnymi rotacemi. Vazby: vyvazeny strom, rotace.
+- Red-Black strom: Vyvazeny strom s mene prisnymi pravidly. Vazby: vyvazeny strom, knihovna trid.
+- B+ strom: Strom optimalizovany pro diskove bloky a databazove indexy. Vazby: index v databazi, databaze.
+- Halda (heap): Strom s vlastnosti minima nebo maxima na koreni. Vazby: prioritni fronta, vkladani.
+- Prioritni fronta: Fronta, ktera vydava prvek s nejvyssi prioritou. Vazby: halda, planovani procesu.
+- Fronta: FIFO struktura pro zpracovani v poradi. Vazby: BFS, ready queue.
+- Zasobnik: LIFO struktura pro rekurzi a DFS. Vazby: DFS, prace s daty.
+- DFS: Prochazeni do hloubky. Vazby: strom, zasobnik.
+- BFS: Prochazeni do sirky. Vazby: strom, fronta.
+- Prohledavani: Hledani prvku podle hodnoty nebo klice. Vazby: vyhledavani, algoritmy.
+- Vyhledavani: Operace lookup nad strukturou. Vazby: prohledavani, tabulka.
+- Vkladani: Operace pridani prvku do struktury. Vazby: mazani, slozitost.
+- Mazani: Operace odstraneni prvku ze struktury. Vazby: vkladani, invariant.
+- Traversal (pruchod): Systematicky pruchod prvku struktury. Vazby: DFS, BFS.
+- Big-O notace: Formalni zapis asymptoticke slozitosti. Vazby: casova slozitost, pametova slozitost.
+- Amortizovana slozitost: Prumerna cena operaci pri sekvenci volani. Vazby: dynamicke pole, realokace.
+- Pametova slozitost: Velikost pameti potrebne pro strukturu a operace. Vazby: fragmentace pameti, pointer.
+- Fragmentace pameti: Rozptyleni volnych bloku v pameti. Vazby: dynamicka alokace, buddy allocator.
+- LRU cache: Cache, ktera odstraní nejmene pouzity prvek. Vazby: hash tabulka, spojovy seznam.
+- LRU politika: Pravidlo pro vyber obeti v cache. Vazby: LRU cache, pametova hierarchie.
+- Iterator: Objekt pro jednotny pruchod strukturou. Vazby: knihovna trid, OOP.
+- Generika/sablony: Mechanismus pro typovou obecnost. Vazby: objektove orientovany pristup, knihovna trid.
+- Knihovna trid: Standardni kolekce struktur v jazyce. Vazby: STL vector, Java Collections.
+- STL vector: C++ implementace dynamickeho pole. Vazby: dynamicke pole, knihovna trid.
+- Java Collections: Java kolekce s ArrayList, HashMap, TreeMap. Vazby: knihovna trid, OOP.
+- Scene graph: Stromova reprezentace sceny v grafice. Vazby: strom, grafika.
+- Octree: Prostorovy strom pro 3D data. Vazby: grafika, prohledavani.
+- Quadtree: Prostorovy strom pro 2D data. Vazby: grafika, prohledavani.
+- BVH: Bounding Volume Hierarchy pro urychleni kolizi. Vazby: grafika, strom.
+- Index v databazi: Struktura pro rychle dotazy nad tabulkami. Vazby: B+ strom, hash tabulka.
+- Hash join: Databazovy algoritmus joinu pouzivajici hash tabulku. Vazby: tabulka, databaze.
+- Process table: Datova struktura OS pro procesy. Vazby: operacni systemy, pole.
+- Ready queue: Fronta procesu cekajicich na CPU. Vazby: fronta, planovani.
+- Buddy allocator: Algoritmus spravy pameti zalozeny na blocich mocnin dvou. Vazby: fragmentace pameti, operacni systemy.
+- Invariant: Podminka, ktera musi v strukture platit po kazde operaci. Vazby: vyvazeny strom, testovani.
+- Prace s daty: Souhrn operaci nad strukturou (vlozeni, mazani, vyhledani). Vazby: vkladani, mazani.
+- Objektove orientovany pristup: Pristup se tridami a zapouzdrenim. Vazby: knihovna trid, abstraktni datovy typ.
+- Prakticky priklad: Konkretni scenar vyuziti struktury v systemu. Vazby: LRU cache, aplikace.

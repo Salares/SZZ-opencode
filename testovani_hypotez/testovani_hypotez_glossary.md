@@ -1,0 +1,54 @@
+# Testovani statistickych hypotez - glossary
+
+- Statisticka hypoteza: Tvrzeni o parametru nebo rozdeleni populace. Vazby: nulova hypoteza, alternativni hypoteza.
+- Nulova hypoteza (H0): Vychozi tvrzeni, ktere testujeme. Vazby: alternativni hypoteza, chyba I. typu.
+- Alternativni hypoteza (H1): Tvrzeni proti H0. Vazby: nulova hypoteza, jednostranny test.
+- Testovaci statistika: Vypocet z dat pro rozhodnuti o H0. Vazby: kriticky obor, p-hodnota.
+- Hladina vyznamnosti (alpha): Maximalni pripustne riziko chyby I. typu. Vazby: chyba I. typu, kriticky obor.
+- p-hodnota: Pravdepodobnost extremniho vysledku za platnosti H0. Vazby: hladina vyznamnosti, testovaci statistika.
+- Kriticky obor: Oblast hodnot statistiky vedouci k zamitnuti H0. Vazby: kriticka hodnota, hladina vyznamnosti.
+- Kriticka hodnota: Hranice kritickeho oboru. Vazby: testovaci statistika, kriticky obor.
+- Chyba I. typu: Zamitnuti pravdive H0. Vazby: hladina vyznamnosti, riziko.
+- Chyba II. typu: Nezamitnuti nepravdive H0. Vazby: beta, sila testu.
+- Beta: Pravdepodobnost chyby II. typu. Vazby: chyba II. typu, sila testu.
+- Sila testu: Pravdepodobnost spravneho zamitnuti H0 (1 - beta). Vazby: beta, velikost vzorku.
+- Parametricky test: Test s predpokladem konkretniho rozdeleni. Vazby: normalita, t-test.
+- Neparametricky test: Test bez silnych predpokladu o rozdeleni. Vazby: Mann-Whitney test, Wilcoxon test.
+- Jednostranny test: Test odchylky jen v jednom smeru. Vazby: alternativni hypoteza, kriticky obor.
+- Dvoustranny test: Test odchylky v obou smerech. Vazby: alternativni hypoteza, hladina vyznamnosti.
+- z-test: Parametricky test pro prumer pri znamem rozptylu. Vazby: parametricky test, normalita.
+- t-test: Parametricky test pro prumer pri neznamem rozptylu. Vazby: parametricky test, interval spolehlivosti.
+- Parovany t-test: t-test pro zavisle dvojice. Vazby: t-test, parovane vzorky.
+- ANOVA: Test rozdilu prumeru u vice skupin. Vazby: F-test, parametricky test.
+- F-test: Test pomeru rozptylu. Vazby: ANOVA, rozptyl.
+- Chi-kvadrat test: Test pro cetnosti a shodu rozdeleni. Vazby: test shody, kontingencni tabulka.
+- Test shody: Overeni, zda data odpovidaji ocekavanemu rozdeleni. Vazby: chi-kvadrat test, Kolmogorov-Smirnov test.
+- Test nezavislosti: Overeni vztahu dvou kategorii. Vazby: chi-kvadrat test, kontingencni tabulka.
+- Interval spolehlivosti: Rozsah odhadu parametru s danou spolehlivosti. Vazby: p-hodnota, velikost efektu.
+- Velikost efektu: Mira prakticke velikosti rozdilu. Vazby: Cohenovo d, interpretace.
+- Cohenovo d: Standardizovana velikost efektu pro prumer. Vazby: velikost efektu, smerodatna odchylka.
+- Power analysis: Vypocet potrebneho vzorku pro danou silu. Vazby: sila testu, minimalni efekt.
+- Minimalni efekt: Nejmensi prakticky relevantni rozdil. Vazby: power analysis, velikost efektu.
+- Normalita: Predpoklad normalniho rozdeleni. Vazby: parametricky test, test normality.
+- Test normality: Overeni normalniho rozdeleni (napr. Shapiro-Wilk). Vazby: normalita, Q-Q plot.
+- Q-Q plot: Graficka kontrola normality. Vazby: test normality, normalita.
+- Homogenita rozptylu: Predpoklad stejne variability ve skupinach. Vazby: ANOVA, F-test.
+- Mann-Whitney test: Neparametricky test pro dva nezavisle vzorky. Vazby: neparametricky test, poradi.
+- Wilcoxon test: Neparametricky test pro parovane vzorky. Vazby: neparametricky test, parovane vzorky.
+- Kruskal-Wallis test: Neparametricky test pro vice skupin. Vazby: neparametricky test, ANOVA.
+- Znamenkovy test: Jednoduchy neparametricky test medianu. Vazby: neparametricky test, median.
+- Test medianu: Test, zda se median lisi od hodnoty. Vazby: median, znamenkovy test.
+- Test podilu: Test pro podil uspesnych pripadu. Vazby: binomicky test, podil.
+- Binomicky test: Presny test pro podil. Vazby: test podilu, binomicke rozdeleni.
+- Mnohonasobne testovani: Situace s vice testy a rostoucim rizikem omylu. Vazby: Bonferroni korekce, chyba I. typu.
+- Bonferroni korekce: Upravuje alpha pri vice testech. Vazby: mnohonasobne testovani, hladina vyznamnosti.
+- A/B test: Prakticky test dvou variant v experimentech. Vazby: p-hodnota, sila testu.
+- Sekvencni testovani: Opakovane vyhodnocovani dat v case. Vazby: p-hacking, kontrola rizika.
+- P-hacking: Manipulace s testy pro vyznamny vysledek. Vazby: sekvencni testovani, etika.
+- Parametr: Cislo popisujici populaci (prumer, rozptyl). Vazby: statisticka hypoteza, odhad.
+- Populace: Celek jednotek, o kterem tvrzeni plati. Vazby: parametr, vyberovy soubor.
+- Vyberovy soubor: Vzorek dat pouzity pro test. Vazby: populace, sila testu.
+- Replikace: Opakovani testu na novych datech. Vazby: spolehlivost, etika.
+- Kontingencni tabulka: Tabulka cetnosti pro kategorie. Vazby: test nezavislosti, chi-kvadrat test.
+- Riziko: Pravdepodobnost omylu v testu. Vazby: chyba I. typu, chyba II. typu.
+- Interpretace: Vyklad vysledku s ohledem na kontext. Vazby: velikost efektu, prakticka vyznamnost.

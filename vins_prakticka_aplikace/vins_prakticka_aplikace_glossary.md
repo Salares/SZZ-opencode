@@ -1,0 +1,56 @@
+# Glossary + Mapping
+- Inteligentni system - system, ktery kombinuje snimani, uceni a rozhodovani pro podporu akce. Mapovani: navazuje na prediktivni udrzba a datovy tok.
+- Vybrana prakticka aplikace - konkretni priklad vyvoje inteligentnich systemu v provozu. Mapovani: souvisi s tema projektu a semestralni prace.
+- Tema projektu - definice, co presne se resi a v jakem kontextu. Mapovani: vede k cil projektu a motivace.
+- Semestralni prace - akademicky projekt, ktery dokumentuje cely postup reseni. Mapovani: obsahuje vystup projektu a dokumentace.
+- Cil projektu - meritelny zamer, napriklad snizeni odstavek. Mapovani: ovlivnuje KPI a overeni modelu.
+- Motivace - duvody, proc je problem dulezity a proc ma smysl ho resit. Mapovani: souvisi s problem a ROI.
+- Problem - konkretni potiz v provozu, napriklad neplanovane poruchy. Mapovani: urcuje postup reseni a metody.
+- Postup reseni - posloupnost kroku od analyzy po nasazeni. Mapovani: zahrnuje sber dat a predzpracovani dat.
+- Technologie - technicky stack, ve kterem se system realizuje. Mapovani: souvisi s nastroje a MLOps.
+- Techniky - prakticke pristupy jako feature engineering nebo cross-validace. Mapovani: podporuji metody a overeni modelu.
+- Nastroje - konkretni software, napriklad Jupyter nebo Grafana. Mapovani: podporuji dokumentace a dashboard.
+- Metody - algoritmy a formalni pristupy, napr. anomaly detection. Mapovani: souvisi s autoencoder a random forest.
+- Znalosti - teoreticke pozadi potrebne pro projekt. Mapovani: podporuji dovednosti a postup reseni.
+- Dovednosti - prakticke schopnosti, napriklad programovani a komunikace s provozem. Mapovani: souvisi s projektove rizeni.
+- Vystup projektu - vsechny artefakty, ktere projekt produkuje. Mapovani: zahrnuje dokumentace a API integrace.
+- Navazani - moznost rozsirit nebo udrzovat projekt po dokonceni. Mapovani: souvisi s iterace a MLOps.
+- Prediktivni udrzba - pristup, kdy se poruchy predvidaji predem. Mapovani: vyuziva inteligentni system a sber dat.
+- Elektromotor - cilovy objekt monitoringu v provozu. Mapovani: souvisi s senzor vibraci a senzor teploty.
+- Senzor vibraci - meridlo mechanickeho chveni stroje. Mapovani: poskytuje data pro tvorba priznaku.
+- Senzor teploty - meridlo teplotnich zmen, casto signal poruchy. Mapovani: doplnuje senzor vibraci a sber dat.
+- Sber dat - proces ziskavani surovych signalu ze senzoru. Mapovani: zaklad pro datovy tok a predzpracovani dat.
+- Datovy tok - cesta dat od senzoru po rozhodnuti. Mapovani: souvisi s MQTT a databaze casovych rad.
+- Predzpracovani dat - cisteni, filtrace a synchronizace dat. Mapovani: predchazi tvorba priznaku.
+- Normalizace - uprava meritka dat pro stabilnejsi uceni. Mapovani: cast predzpracovani dat.
+- Tvorba priznaku - prevod dat na vstupy pro model. Mapovani: je jadrem techniky feature engineering.
+- Feature engineering - soubor technik pro navrh priznaku. Mapovani: podporuje metody a klasifikator.
+- Anomaly detection - detekce odchylek od normalniho chovani. Mapovani: vyuziva autoencoder a prah rozhodovani.
+- Klasifikator - model, ktery prirazuje data do trid poruch. Mapovani: priklad je random forest.
+- Random forest - ensemble metoda pro klasifikaci. Mapovani: souvisi s overeni modelu.
+- Autoencoder - neuronova sit pro uceni normalniho chovani. Mapovani: cast anomaly detection.
+- Trenovaci mnozina - data pouzita k uceni modelu. Mapovani: doplnena o validacni mnozina.
+- Validacni mnozina - data pro ladeni parametru. Mapovani: souvisi s overeni modelu.
+- Testovaci mnozina - data pro konecne vyhodnoceni. Mapovani: urcuje presnost.
+- Overeni modelu - proces testovani presnosti a stability. Mapovani: vyuziva presnost a falesny poplach.
+- Presnost - mira spravnych predikci. Mapovani: ovlivnuje KPI a ROI.
+- Falesny poplach - alarm, ktery nenastane pri realne poruse. Mapovani: souvisi s prah rozhodovani.
+- Drift modelu - zmena dat v case, ktera snizuje kvalitu. Mapovani: vyzaduje MLOps a zpetna vazba.
+- Edge computing - lokalni vypocet blizko stroje. Mapovani: podporuje datovy tok a API integrace.
+- MQTT - lehky IoT protokol pro prenos dat. Mapovani: cast datovy tok a sber dat.
+- Databaze casovych rad - uloziste pro zaznamy v case. Mapovani: vyuziva sber dat a dashboard.
+- Dashboard - vizualni rozhrani pro udrzbu. Mapovani: navazuje na alarm a zpetna vazba.
+- API integrace - spojeni modelu s ostatnimi systemy. Mapovani: souvisi s CMMS system.
+- CMMS system - system pro spravu udrzby a incidentu. Mapovani: prijima vystup projektu.
+- MLOps - procesy pro provoz a udrzbu modelu. Mapovani: zahrnuje verzionovani modelu.
+- Verzionovani modelu - sledovani verzi a zmen modelu. Mapovani: souvisi s MLOps a dokumentace.
+- Vysvetlitelnost - schopnost vysvetlit rozhodnuti modelu. Mapovani: pomaha uzivatelska adopce.
+- KPI - klicove ukazatele vykonnosti systemu. Mapovani: navazuji na cil projektu.
+- ROI - navratnost investice do systemu. Mapovani: souvisi s ekonomicke zhodnoceni a motivace.
+- Dokumentace - popis reseni, architektury a testu. Mapovani: soucast vystup projektu.
+- Zpetna vazba - informace od udrzby o kvalite alarmu. Mapovani: pomaha drift modelu a iterace.
+- Iterace - opakovany cyklus zlepsovani. Mapovani: souvisi s projektove rizeni.
+- Projektove rizeni - planovani a koordinace praci. Mapovani: podporuje semestralni prace.
+- Bezpecnost dat - ochrana dat pred zneuzitim. Mapovani: souvisi s governance dat.
+- Governance dat - pravidla pro vlastnictvi a spravu dat. Mapovani: ovlivnuje sber dat.
+- Uzivatelska adopce - prijeti systemu lidmi v provozu. Mapovani: souvisi s dashboard a vysvetlitelnost.

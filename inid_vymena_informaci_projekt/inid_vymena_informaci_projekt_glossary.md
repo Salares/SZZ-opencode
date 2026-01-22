@@ -1,0 +1,60 @@
+# Glossary + Mapping
+- Vymena informaci - sdileni dat mezi prvky chytreho domu. Mapovani: souvisi s integrace prvku chytreho domu.
+- Integrace prvku chytreho domu - propojeni snimacich, ridicich a akcnych prvku. Mapovani: vyzaduje komunikacni protokol.
+- Komunikacni protokol - pravidla pro prenos dat mezi zarizenimi. Mapovani: deli se na dratovy protokol a bezdratovy protokol.
+- Dratovy protokol - komunikace po kabelazi. Mapovani: priklady jsou KNX a Ethernet.
+- Bezdratovy protokol - komunikace bez kabelu. Mapovani: priklady jsou Zigbee a Z-Wave.
+- KNX - standard pro dratove instalace budov. Mapovani: souvisi s topologie site.
+- Ethernet - univerzalni dratovy protokol. Mapovani: souvisi s switch.
+- Modbus - jednoduchy prumyslovy protokol. Mapovani: cast dratovy protokol.
+- BACnet - protokol pro automatizaci budov. Mapovani: souvisi s integrace prvku chytreho domu.
+- Wi-Fi - bezdratova sit pro vyssi propustnost. Mapovani: souvisi s router.
+- Zigbee - bezdratovy protokol s mesh siti. Mapovani: souvisi s mesh sit.
+- Z-Wave - bezdratovy protokol pro domacnosti. Mapovani: souvisi s interoperabilita.
+- Thread - moderni bezdratovy protokol pro chytre domy. Mapovani: souvisi s bezdratovy protokol.
+- Bluetooth LE - nizkoenergeticka bezdratova komunikace. Mapovani: souvisi s edge zpracovani.
+- MQTT - lehky publish/subscribe protokol. Mapovani: souvisi s API.
+- CoAP - lehky protokol pro IoT. Mapovani: souvisi s nadstavbove protokoly.
+- HTTP/REST - webove rozhrani pro integraci sluzeb. Mapovani: souvisi s cloud integrace.
+- API - rozhrani pro propojeni aplikaci. Mapovani: souvisi s middleware.
+- Brana (gateway) - HW prvek pro propojeni protokolu. Mapovani: souvisi s integrace prvku chytreho domu.
+- Router - sitovy prvek pro smerovani. Mapovani: souvisi s Wi-Fi.
+- Switch - sitovy prvek pro kabelove rozvody. Mapovani: souvisi s Ethernet.
+- Edge server - lokalni vypocetni prvek. Mapovani: souvisi s edge zpracovani.
+- Middleware - softwarova vrstva pro sjednoceni dat. Mapovani: souvisi s datovy model.
+- Datovy model - struktura a format sdilenych dat. Mapovani: souvisi s semantika zpravy.
+- Semantika zpravy - vyznam udalosti v systemu. Mapovani: souvisi s scenar.
+- Topologie site - usporadani spojeni mezi prvky. Mapovani: souvisi s mesh sit.
+- Mesh sit - sit, kde uzly posilaji data pres sebe. Mapovani: souvisi s Zigbee.
+- Hvezda - topologie s centralnim uzlem. Mapovani: souvisi s centralni jednotka.
+- Centralni jednotka - uzel, ktery koordinuje komunikaci. Mapovani: souvisi s integrace prvku chytreho domu.
+- Scenar - sada pravidel pro chovani domu. Mapovani: souvisi s pokrocily scenar.
+- Pokrocily scenar - kombinace vice prvku pro komplexni akci. Mapovani: priklad je rezim odchod.
+- Rezim odchod - scenar, ktery zapne alarm a snizi vytapeni. Mapovani: souvisi s pokrocily scenar.
+- Energeticky scenar - scenar, ktery optimalizuje spotrebu. Mapovani: souvisi s cloud integrace.
+- Bezpecnost komunikace - ochrana prenosu dat. Mapovani: souvisi s sifrovani.
+- Sifrovani - prevod dat do chranene podoby. Mapovani: souvisi s autentizace.
+- Autentizace - overeni identity zarizeni. Mapovani: souvisi s bezpecnost komunikace.
+- Segmentace site - oddeleni kritickych casti site. Mapovani: souvisi s bezpecnost komunikace.
+- Fallback scenar - nouzovy rezim pri vypadku komunikace. Mapovani: souvisi s edge zpracovani.
+- Navrh projektu - faze pred implementaci. Mapovani: souvisi s technicky pruzkum.
+- Technicky pruzkum - analyza objektu pred instalaci. Mapovani: souvisi s navrh projektu.
+- Rozpocet - plan nakladu na projekt. Mapovani: souvisi s implementace.
+- Implementace - realizace projektu v praxi. Mapovani: souvisi s profese v projektu.
+- Profese v projektu - role, ktere se na projektu podili. Mapovani: zahrnuje projektant a elektroinstalater.
+- Projektant - pripravuje technicky navrh. Mapovani: souvisi s projektova dokumentace.
+- Elektroinstalater - realizuje kabelaz a zapojeni. Mapovani: souvisi s dratovy protokol.
+- Integrator - propojuje protokoly a nastavuje system. Mapovani: souvisi s brana (gateway).
+- Programator - vytvari logiku a automatizacni pravidla. Mapovani: souvisi s scenar.
+- Bezpecnostni specialista - resi ochranu komunikace. Mapovani: souvisi s bezpecnost komunikace.
+- Projektova dokumentace - popis reseni a planu. Mapovani: souvisi s specifikace pozadavku.
+- Specifikace pozadavku - seznam funkcionalit a priorit. Mapovani: souvisi s projektova dokumentace.
+- Seznam prvku - souhrn komponent pro instalaci. Mapovani: souvisi s adresace.
+- Adresace - jednoznacne oznaceni prvku v siti. Mapovani: souvisi s topologie site.
+- Testovaci scenar - sada testu pro overeni funkcnosti. Mapovani: souvisi s uvedeni do provozu.
+- Plan udrzby - dokument s pravidelnou udrzbou. Mapovani: souvisi s provoz a udrzba.
+- Provoz a udrzba - dlouhodoby dohled nad systemem. Mapovani: souvisi s zpetna vazba uzivatele.
+- Zpetna vazba uzivatele - informace o funkci systemu. Mapovani: souvisi s scenar.
+- Interoperabilita - schopnost systemu spolupracovat napric vyrobci. Mapovani: souvisi s komunikacni protokol.
+- Cloud integrace - propojeni s online sluzbami. Mapovani: souvisi s HTTP/REST.
+- Edge zpracovani - lokalni analyza dat bez cloudu. Mapovani: souvisi s edge server.

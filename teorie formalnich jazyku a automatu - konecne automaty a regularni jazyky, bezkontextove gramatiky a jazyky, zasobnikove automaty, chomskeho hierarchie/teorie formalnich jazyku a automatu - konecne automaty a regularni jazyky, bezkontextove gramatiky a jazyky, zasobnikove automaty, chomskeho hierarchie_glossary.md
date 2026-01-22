@@ -1,0 +1,74 @@
+# Slovník pojmů a mapování
+
+Krátké definice klíčových pojmů a jejich propojení s dalšími koncepty.
+
+- Teorie formálních jazyků a automatů: oblast, která propojuje formální jazyky a modely rozpoznávání. Propojeno s: formální jazyk, automat, Chomského hierarchie.
+- Abeceda (Σ): konečná množina symbolů, ze kterých se tvoří slova. Propojeno s: symbol, slovo.
+- Symbol: základní prvek abecedy. Propojeno s: abeceda, slovo.
+- Slovo (řetězec): konečná posloupnost symbolů nad abecedou Σ. Propojeno s: jazyk, prázdné slovo.
+- Prázdné slovo (ε): slovo délky nula. Propojeno s: slovo, ε-přechod.
+- Jazyk: množina slov nad danou abecedou. Propojeno s: formální jazyk, regulární jazyk.
+- Gramatika: systém pravidel generující jazyk. Propojeno s: bezkontextová gramatika, produkční pravidlo.
+- Terminál: symbol, který se v gramatice dále nerozvíjí. Propojeno s: neterminál, produkční pravidlo.
+- Neterminál: symbol, který se rozvíjí pomocí pravidel. Propojeno s: terminál, derivace.
+- Produkční pravidlo: pravidlo přepisu v gramatice. Propojeno s: gramatika, derivace.
+- Derivace: postup aplikace pravidel vedoucí ke slovu. Propojeno s: strom derivace, sentenční forma.
+- Sentenční forma: mezistav derivace obsahující terminály i neterminály. Propojeno s: derivace, levá derivace.
+- Strom derivace: stromová reprezentace struktury slova. Propojeno s: derivace, ambiguita gramatiky.
+- Ambiguita gramatiky: jedno slovo má více stromů derivace. Propojeno s: strom derivace, parser.
+- Regulární jazyk: jazyk rozpoznatelný konečným automatem. Propojeno s: konečný automat, regulární výraz.
+- Konečný automat: stavový model s konečným počtem stavů. Propojeno s: deterministický konečný automat, nedeterministický konečný automat.
+- Deterministický konečný automat (DFA): automat s jednoznačným přechodem pro každý symbol. Propojeno s: přechodová funkce, minimalizace DFA.
+- Nedeterministický konečný automat (NFA): automat s množinou možných přechodů. Propojeno s: ε-přechod, powerset konstrukce.
+- ε-přechod: přechod bez čtení symbolu. Propojeno s: NFA, prázdné slovo.
+- Přechodová funkce: pravidla přechodu mezi stavy. Propojeno s: DFA, NFA.
+- Regulární výraz: algebraický zápis regulárního jazyka. Propojeno s: Kleeneho hvězda, regulární jazyk.
+- Kleeneho hvězda: operace opakování libovolného počtu řetězců. Propojeno s: regulární výraz, uzávěrová vlastnost.
+- Uzávěrová vlastnost: schopnost třídy jazyků uzavírat se na operace. Propojeno s: regulární jazyk, bezkontextový jazyk.
+- Pumping lemma (regulární): důkazní nástroj pro neregularitu. Propojeno s: regulární jazyk, jazyk {a^n b^n}.
+- Minimalizace DFA: proces zmenšení počtu stavů automatu. Propojeno s: Myhill–Nerodeho relace, DFA.
+- Myhill–Nerodeho relace: ekvivalence slov podle nerozlišitelnosti. Propojeno s: minimalizace DFA, regulární jazyk.
+- Bezkontextová gramatika (CFG): gramatika s pravidly A → α. Propojeno s: bezkontextový jazyk, zásobníkový automat.
+- Bezkontextový jazyk (CFL): jazyk generovaný CFG. Propojeno s: zásobníkový automat, jazyk správných závorek.
+- Levá derivace: vždy rozvíjí levý neterminál. Propojeno s: derivace, parser.
+- Pravá derivace: vždy rozvíjí pravý neterminál. Propojeno s: derivace, parser.
+- Chomského normální forma (CNF): pravidla A → BC nebo A → a. Propojeno s: bezkontextová gramatika, algoritmy parsování.
+- Greibachova normální forma (GNF): pravidla začínají terminálem. Propojeno s: bezkontextová gramatika, konstrukce PDA.
+- Zásobníkový automat (PDA): automat s jedním zásobníkem. Propojeno s: bezkontextový jazyk, zásobník.
+- Zásobníková abeceda (Γ): symboly používané na zásobníku. Propojeno s: zásobník, konfigurace PDA.
+- Konfigurace PDA: trojice (stav, vstup, zásobník). Propojeno s: přechodová funkce, běh automatu.
+- Přijímání prázdným zásobníkem: akceptace po vyprázdnění zásobníku. Propojeno s: PDA, zásobník.
+- Přijímání koncovým stavem: akceptace dosažením stavu z F. Propojeno s: PDA, koncový stav.
+- Deterministický PDA (DPDA): PDA bez nedeterminismu. Propojeno s: determinismus, LR gramatika.
+- Nedeterministický PDA (NPDA): PDA s více možnými kroky. Propojeno s: nedeterminismus, bezkontextový jazyk.
+- Chomského hierarchie: čtyři třídy jazyků podle omezení gramatik. Propojeno s: typ 3, typ 2, typ 1, typ 0.
+- Typ 3 (regulární): nejnižší třída, konečné automaty. Propojeno s: regulární jazyk, DFA.
+- Typ 2 (bezkontextové): jazyky generované CFG. Propojeno s: bezkontextový jazyk, PDA.
+- Typ 1 (kontextově závislé): jazyky s pravidly závislými na kontextu. Propojeno s: LBA, kontextově závislá gramatika.
+- Typ 0 (neomezené): rekurzivně vyčíslitelné jazyky. Propojeno s: Turingův stroj, rozhodnutelnost.
+- Lineárně omezený automat (LBA): Turingův stroj s omezenou páskou. Propojeno s: typ 1, kontextově závislý jazyk.
+- Turingův stroj: nejsilnější klasický model výpočtu. Propojeno s: typ 0, rozhodnutelnost.
+- Kontextově závislá gramatika: gramatika s pravidly αAβ → αγβ. Propojeno s: typ 1, LBA.
+- Vnoření: hierarchická struktura zanořených prvků. Propojeno s: zásobník, bezkontextový jazyk.
+- Vyvažování symbolů: kontrola shody počtů a pořadí. Propojeno s: jazyk {a^n b^n}, zásobníkový automat.
+- Parser: algoritmus pro syntaktickou analýzu. Propojeno s: bezkontextová gramatika, LL gramatika.
+- Lexikální analýza: rozpoznávání tokenů regulárními jazyky. Propojeno s: regulární jazyk, konečný automat.
+- Syntaktická analýza: ověření struktury věty podle gramatiky. Propojeno s: parser, strom derivace.
+- FIRST množina: množina možných prvních terminálů pravidla. Propojeno s: LL gramatika, FOLLOW množina.
+- FOLLOW množina: množina terminálů, které mohou následovat neterminál. Propojeno s: LL gramatika, FIRST množina.
+- LL gramatika: gramatika parsovatelná shora dolů. Propojeno s: parser, FIRST množina.
+- LR gramatika: gramatika parsovatelná zdola nahoru. Propojeno s: parser, deterministický PDA.
+- Determinismus: jednoznačné rozhodování v každém kroku. Propojeno s: DFA, DPDA.
+- Nedeterminismus: více možných pokračování výpočtu. Propojeno s: NFA, NPDA.
+- Ekvivalence formalismů: různé zápisy téže třídy jazyků. Propojeno s: regulární výraz, DFA.
+- Redukce důkazu: převod problému na jiný známý problém. Propojeno s: pumping lemma, neregularita.
+- Průnik s regulárním jazykem: operace, která zachovává CFL. Propojeno s: bezkontextový jazyk, uzávěrová vlastnost.
+- Doplňkovost (komplement): jazyk doplňku k Σ*. Propojeno s: regulární jazyk, uzávěrové vlastnosti.
+- Jazyk {a^n b^n}: klasický příklad neregulárního, ale bezkontextového jazyka. Propojeno s: pumping lemma, PDA.
+- Jazyk správných závorek: jazyk vyvážených závorek. Propojeno s: bezkontextový jazyk, zásobník.
+- Homomorfismus: zobrazení symbolů jedné abecedy na řetězce jiné. Propojeno s: regulární jazyk, uzávěrová vlastnost.
+- Koncový stav: stav, ve kterém automat přijímá slovo. Propojeno s: DFA, přijímání koncovým stavem.
+- Počáteční stav: startovní stav automatu. Propojeno s: DFA, stavová množina.
+- Stavová množina: množina všech stavů automatu. Propojeno s: konečný automat, přechodová funkce.
+- Zásobník: LIFO paměť zásobníkového automatu. Propojeno s: zásobníkový automat, operace push/pop.
+- Operace push/pop: vložení a odebrání ze zásobníku. Propojeno s: zásobník, konfigurace PDA.

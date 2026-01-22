@@ -1,0 +1,54 @@
+# Glossary + Mapping
+- Uceni s ucitelem - uceni z trenovacich dat s cilovymi vystupy. Mapovani: souvisi s trenovaci mnozina.
+- Trenovaci mnozina - sada vstupu a cilovych vystupu pro uceni. Mapovani: souvisi s validace.
+- Cilovy vystup - pozadovana hodnota pro uceni. Mapovani: souvisi s ztrata.
+- Ztrata - funkce merici rozdil mezi vystupem a cilovou hodnotou. Mapovani: souvisi s adaptacni algoritmus.
+- Adaptacni algoritmus - postup upravy vah podle chyby. Mapovani: souvisi s gradient descent.
+- Gradient descent - optimalizace smerem k minimu ztraty. Mapovani: souvisi s learning rate.
+- Learning rate - velikost kroku pri uceni. Mapovani: souvisi s konvergence.
+- Perceptron - linearni klasifikator s krokovou aktivaci. Mapovani: souvisi s perceptron learning rule.
+- Perceptron learning rule - aktualizace vah podle chyby klasifikace. Mapovani: souvisi s perceptron.
+- Linearne separabilni data - data delitelna hyperrovinou. Mapovani: souvisi s perceptron.
+- Adaline - linearni neuron s LMS uceni. Mapovani: souvisi s delta rule.
+- Delta rule - gradientni aktualizace vah u adaline. Mapovani: souvisi s LMS.
+- LMS - least mean squares optimalizace. Mapovani: souvisi s adaline.
+- Madaline - sit z vice jednotek adaline. Mapovani: souvisi s majority rule.
+- Majority rule - pravidlo pro kombinaci vystupu v madaline. Mapovani: souvisi s madaline.
+- Vicevrstva neuronova sit - sit se skrytymi vrstvami. Mapovani: souvisi s backpropagation.
+- Backpropagation - propagace chyby zpet pro uceni vah. Mapovani: souvisi s vicevrstva neuronova sit.
+- Aktivacni funkce - prevod vstupu neuronu na vystup. Mapovani: souvisi s sigmoid.
+- Sigmoid - nelinearni aktivace s hladkym prechodem. Mapovani: souvisi s aktivacni funkce.
+- ReLU - aktivace max(0, x) pro hluboke site. Mapovani: souvisi s aktivacni funkce.
+- Vaha - parametr urcujici vliv vstupu. Mapovani: souvisi s bias.
+- Bias - posun neuronu. Mapovani: souvisi s vaha.
+- Neuron - zakladni jednotka site. Mapovani: souvisi s aktivacni funkce.
+- Skryta vrstva - vrstva mezi vstupem a vystupem. Mapovani: souvisi s vicevrstva neuronova sit.
+- Vystupni vrstva - posledni vrstva s vystupy. Mapovani: souvisi s ztrata.
+- Overfitting - preuceni na trenovacich datech. Mapovani: souvisi s regularizace.
+- Regularizace - omezeni vah pro lepsi generalizaci. Mapovani: souvisi s L2 regularizace.
+- L2 regularizace - trest za velke vahy. Mapovani: souvisi s regularizace.
+- Early stopping - zastaveni uceni pri zhorseni validace. Mapovani: souvisi s validace.
+- Batch uceni - aktualizace vah po cele mnozine. Mapovani: souvisi s minibatch.
+- Minibatch - aktualizace vah po casti dat. Mapovani: souvisi s batch uceni.
+- Epocha - jeden pruchod trenovaci mnozinou. Mapovani: souvisi s trenovani.
+- Trenovani - proces uceni vah. Mapovani: souvisi s epocha.
+- Validace - vyhodnoceni na samostatnych datech. Mapovani: souvisi s testovaci sada.
+- Testovaci sada - data pro finalni odhad generalizace. Mapovani: souvisi s validace.
+- MSE - mean squared error pro regresi. Mapovani: souvisi s ztrata.
+- Presnost - podil spravnych predikci. Mapovani: souvisi s klasifikace.
+- Klasifikace - ulohy s diskrentnimi tridy. Mapovani: souvisi s presnost.
+- Regrese - ulohy s kontinualnim vystupem. Mapovani: souvisi s MSE.
+- Normalizace vstupu - uprava skaly vstupnich dat. Mapovani: souvisi s feature engineering.
+- Feature engineering - tvorba vhodne reprezentace vstupu. Mapovani: souvisi s normalizace vstupu.
+- Hyperrovina - geometricka hranice perceptronu. Mapovani: souvisi s linearne separabilni data.
+- Inicializace vah - nastaveni vah pred uceni. Mapovani: souvisi s konvergence.
+- Konvergence - stabilizace uceni v case. Mapovani: souvisi s learning rate.
+- Bias-variance kompromis - rovnovaha mezi jednoduchosti a preucenim. Mapovani: souvisi s overfitting.
+- Learning curve - graf chyby v case uceni. Mapovani: souvisi s diagnostika uceni.
+- Diagnostika uceni - sledovani prubehu uceni. Mapovani: souvisi s learning curve.
+- Interpretace vah - vysvetleni vlivu vstupu na vystup. Mapovani: souvisi s perceptron.
+- Nevyvazena data - data s nerovnym poctem trid. Mapovani: souvisi s citlivost.
+- Citlivost - schopnost odhalit pozitivni pripady. Mapovani: souvisi s specificita.
+- Specificita - schopnost spravne identifikovat negativni pripady. Mapovani: souvisi s citlivost.
+- Oversampling - navyseni mensi tridy v trenovani. Mapovani: souvisi s nevyvazena data.
+- Metoda hodnoceni - volba metriky pro vysledek. Mapovani: souvisi s presnost.

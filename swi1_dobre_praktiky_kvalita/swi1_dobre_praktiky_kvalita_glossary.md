@@ -1,0 +1,62 @@
+# Dobré praktiky při vývoji software a zajištění kvality - Glossary + Mapping
+
+- Kvalita software: míra, jak dobře systém splňuje funkční i nefunkční požadavky. Mapování: souvisí se Zajištění kvality (QA), Metriky kvality.
+- Zajištění kvality (QA): procesní prevence chyb v celém vývoji. Mapování: navazuje na Kontrola kvality (QC), Testovací strategie.
+- Kontrola kvality (QC): ověřování konkrétních výstupů pomocí testů. Mapování: souvisí s Unitové testování, Akceptační testování.
+- Standardy kódu: pravidla pro čitelnost a konzistenci implementace. Mapování: navazuje na Code review, Statická analýza.
+- Technický dluh: nahromaděné kompromisy snižující udržitelnost. Mapování: souvisí s Refaktoring, Metriky kvality.
+- CASE nástroje: nástroje podporující analýzu, návrh, implementaci i testování. Mapování: navazuje na Členění nástrojů, Trasovatelnost.
+- Členění nástrojů: rozdělení CASE na Upper CASE, Lower CASE a Integrated CASE. Mapování: souvisí s CASE nástroje, Příklady použití CASE nástrojů při programování.
+- Upper CASE: nástroje pro analýzu a návrh. Mapování: navazuje na UML, Modelování procesů.
+- Lower CASE: nástroje pro implementaci a testování. Mapování: souvisí s Unitové testování, CI/CD pipeline.
+- Integrated CASE: propojení analýzy, návrhu a kódu. Mapování: navazuje na Trasovatelnost, Správa požadavků.
+- Příklady použití CASE nástrojů při programování: generování kódu, správa požadavků, dokumentace API. Mapování: souvisí s CASE nástroje, Generování kódu.
+- UML: jazyk pro modelování struktury a chování systému. Mapování: souvisí s Upper CASE, Dokumentace.
+- Modelování procesů: popis toků a rolí v systému. Mapování: navazuje na UML, Správa požadavků.
+- Generování kódu: automatický vznik kódu z modelu nebo šablon. Mapování: souvisí s CASE nástroje, Automatizace.
+- Správa požadavků: evidence a změnové řízení požadavků. Mapování: navazuje na Integrated CASE, Trasovatelnost.
+- Trasovatelnost: vazby mezi požadavky, návrhem, testy a kódem. Mapování: souvisí s CASE nástroje, Dokumentace testů.
+- CI/CD pipeline: automatizované ověřování a nasazování změn. Mapování: navazuje na Automatizace testů, Release management.
+- Code review: kontrola změn jiným vývojářem. Mapování: souvisí se Standardy kódu, Statická analýza.
+- Statická analýza: kontrola kódu bez spuštění. Mapování: navazuje na Linting, Code review.
+- Linting: kontrola stylu a základních chyb. Mapování: souvisí se Statická analýza, Standardy kódu.
+- Testovací strategie: plán rozložení testů a rizik. Mapování: navazuje na Testovací pyramida, Testovací prostředí.
+- Testovací pyramida: poměr unit, integračních a UI testů. Mapování: souvisí s Unitové testování, End-to-end test.
+- Unitové testování: izolované testy funkcí a tříd. Mapování: navazuje na Test case, Mockování objektů.
+- Integrační testování: ověření spolupráce modulů a služeb. Mapování: souvisí s Testovací prostředí, API test.
+- Akceptační testování: ověření požadavků zákazníka v reálných scénářích. Mapování: navazuje na Test script, BDD.
+- Test case: popis vstupů, kroků a očekávaného výsledku. Mapování: souvisí s Test script, Unitové testování.
+- Test script: konkrétní sekvence kroků pro provedení testu. Mapování: navazuje na Akceptační testování, Automatizace testů.
+- Testovací prostředí: izolované prostředí pro ověřování změn. Mapování: souvisí s Integrační testování, CI/CD pipeline.
+- Testovací data: připravené datové sady pro testy. Mapování: navazuje na Testovací prostředí, Regression testing.
+- Regression testing: ověřování, že změny nezlomily staré chování. Mapování: souvisí s Testovací strategie, CI/CD pipeline.
+- TDD: vývoj řízený testy psanými před kódem. Mapování: navazuje na Unitové testování, Refaktoring.
+- BDD: scénáře chování ve formě srozumitelných popisů. Mapování: souvisí s Akceptační testování, Test script.
+- Mockování objektů: simulace závislostí v testech. Mapování: navazuje na Unitové testování, Test doubles.
+- Test doubles: zástupné objekty jako stub, fake nebo mock. Mapování: souvisí s Mockování objektů, Unitové testování.
+- Selenium: nástroj pro automatizaci UI testů v prohlížeči. Mapování: navazuje na Headless testování, End-to-end test.
+- Headless testování: spouštění UI testů bez GUI. Mapování: souvisí se Selenium, CI/CD pipeline.
+- Testování SPA aplikací: ověřování stavu, routingu a asynchronních dat. Mapování: navazuje na Selenium, Mockování objektů.
+- Zajištění kvality webových aplikací: praxe pro výkon, bezpečnost, UX a kompatibilitu. Mapování: souvisí s Performance testing, Security testing.
+- UX testování: ověřování použitelnosti a intuitivnosti. Mapování: navazuje na Zajištění kvality webových aplikací, Přístupnost.
+- Přístupnost: dostupnost systému pro uživatele se speciálními potřebami. Mapování: souvisí s UX testování, Kompatibilita prohlížečů.
+- Kompatibilita prohlížečů: ověření chování v různých prohlížečích. Mapování: navazuje na Zajištění kvality webových aplikací, Selenium.
+- Performance testing: měření rychlosti a stability při zátěži. Mapování: souvisí se Load testing, Monitoring.
+- Security testing: ověřování zranitelností a odolnosti. Mapování: navazuje na OWASP, Zajištění kvality webových aplikací.
+- OWASP: seznam nejčastějších webových zranitelností. Mapování: souvisí se Security testing, Code review.
+- Monitoring: průběžné sledování systému v provozu. Mapování: navazuje na Incident management, Performance testing.
+- Incident management: proces řešení výpadků a chyb v provozu. Mapování: souvisí s Monitoring, Release management.
+- Release management: řízení verzí a nasazování. Mapování: navazuje na CI/CD pipeline, Canary release.
+- Feature flag: přepínač umožňující postupné zapnutí funkce. Mapování: souvisí s Release management, Canary release.
+- Definition of Done: kritéria dokončení práce v týmu. Mapování: navazuje na Testovací strategie, Kvalita software.
+- Pokrytí testy: podíl kódu ověřený testy. Mapování: souvisí s Unitové testování, Metriky kvality.
+- Metriky kvality: kvantitativní ukazatele kvality a stability. Mapování: navazuje na Monitoring, Kvalita software.
+- Automatizace testů: spouštění testů bez ručního zásahu. Mapování: souvisí s CI/CD pipeline, Test script.
+- End-to-end test: test celého scénáře od UI po backend. Mapování: navazuje na Selenium, Testovací pyramida.
+- API test: ověření kontraktů a chování API. Mapování: souvisí s Integrační testování, Testovací strategie.
+- Load testing: zátěžové testy při vysokém provozu. Mapování: navazuje na Performance testing, Monitoring.
+- Smoke test: rychlé ověření základní funkčnosti po nasazení. Mapování: souvisí s Release management, Regression testing.
+- Canary release: postupné nasazení nových verzí části uživatelů. Mapování: navazuje na Release management, Monitoring.
+- Versionování: řízení změn v kódu a artefaktech. Mapování: souvisí s CI/CD pipeline, Code review.
+- Dokumentace testů: popis scénářů a výsledků testů. Mapování: navazuje na Test case, Trasovatelnost.
+- Refaktoring: zlepšování struktury kódu bez změny chování. Mapování: souvisí s Unitové testování, Technický dluh.

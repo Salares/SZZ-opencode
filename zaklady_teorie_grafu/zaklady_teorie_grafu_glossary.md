@@ -1,0 +1,53 @@
+# Zaklady teorie grafu - glossary
+
+- Graf: Mnozina vrcholu a hran. Vazby: vrchol, hrana.
+- Vrchol: Zakladni uzel grafu. Vazby: hrana, stupen.
+- Hrana: Spojeni mezi dvema vrcholy. Vazby: graf, cesta.
+- Orientovany graf: Graf s hranami se smerem. Vazby: vstupni stupen, vystupni stupen.
+- Neorientovany graf: Graf bez smeru hran. Vazby: stupen, handshake lemma.
+- Jednoduchy graf: Graf bez smycek a vice hran. Vazby: multigraf, smycka.
+- Multigraf: Graf s vice hranami mezi vrcholy. Vazby: jednoduchy graf, smycka.
+- Smycka: Hrana z vrcholu do sebe. Vazby: pseudograf, stupen.
+- Pseudograf: Graf, kde jsou smycky povoleny. Vazby: smycka, multigraf.
+- Matice sousednosti: n x n matice s hranami. Vazby: seznam sousedu, reprezentace.
+- Seznam sousedu: Pro kazdy vrchol seznam sousedu. Vazby: matice sousednosti, ridky graf.
+- Matice incidence: Matice vrchol-hrana. Vazby: reprezentace, hrana.
+- Souvislost: Existence cesty mezi kazdou dvojici vrcholu. Vazby: komponenta, cesta.
+- Komponenta: Maximalni souvisly podgraf. Vazby: souvislost, podgraf.
+- Cesta: Posloupnost hran spojujici vrcholy. Vazby: vzdalenost, cyklus.
+- Kruh: Cesta z vrcholu do sebe. Vazby: cyklus, strom.
+- Cyklus: Cesta bez opakovani vrcholu, ktera se uzavre. Vazby: kruh, strom.
+- Strom: Souvisly graf bez cyklu. Vazby: les, n-1 hran.
+- Les: Mnozina stromu. Vazby: strom, komponenta.
+- Bipartitni graf: Vrcholy rozdeleny do dvou mnozin. Vazby: parovani, lichy cyklus.
+- Kompletni graf: Hrana mezi kazdou dvojici vrcholu. Vazby: hustota, regularni graf.
+- Regularni graf: Graf se stejnym stupnem vrcholu. Vazby: stupen, symetrie.
+- Stupen: Pocet hran incidentnich s vrcholem. Vazby: skore grafu, handshake lemma.
+- Vstupni stupen: Pocet hran do vrcholu v digrafu. Vazby: vystupni stupen, orientovany graf.
+- Vystupni stupen: Pocet hran z vrcholu v digrafu. Vazby: vstupni stupen, orientovany graf.
+- Skore grafu: Posloupnost stupnu vrcholu. Vazby: stupen, grafovatelnost.
+- Handshake lemma: Soucet stupnu = 2|E|. Vazby: skore grafu, stupen.
+- Stupnova posloupnost: Usporada posloupnost stupnu. Vazby: skore grafu, Havel-Hakimi.
+- Havel-Hakimi: Algoritmus pro test grafovatelnosti. Vazby: stupnova posloupnost, grafovatelnost.
+- Podgraf: Vybrany podmnozina vrcholu a hran. Vazby: indukovany podgraf, komponenta.
+- Indukovany podgraf: Podgraf se vsemi hranami mezi vybranymi vrcholy. Vazby: podgraf, vrchol.
+- Most: Hrana, jejiz odstraneni rozpoji graf. Vazby: souvislost, kloub.
+- Kloub: Vrchol, jehoz odstraneni zvysi pocet komponent. Vazby: most, souvislost.
+- Planarni graf: Graf bez krizeni hran v rovine. Vazby: K_5, hustota.
+- Eulerovska cesta: Cesta pres vsechny hrany. Vazby: Eulerovska kruznice, stupen.
+- Eulerovska kruznice: Uzavrena Eulerovska cesta. Vazby: Eulerovska cesta, sudy stupen.
+- Hamiltonovska cesta: Cesta pres vsechny vrcholy. Vazby: Hamiltonovska kruznice, slozitost.
+- Hamiltonovska kruznice: Uzavrena Hamiltonovska cesta. Vazby: Hamiltonovska cesta, cyklus.
+- Vzdalenost: Delka nejkratsi cesty mezi vrcholy. Vazby: prumer, BFS.
+- Prumer grafu: Maximalni vzdalenost mezi vrcholy. Vazby: vzdalenost, souvislost.
+- BFS: Prochazeni do sirky. Vazby: vzdalenost, prochazeni.
+- DFS: Prochazeni do hloubky. Vazby: cyklus, prochazeni.
+- Parovani: Mnozina hran bez spolecnych vrcholu. Vazby: bipartitni graf, prirazeni.
+- Klika: Podgraf s hranami mezi kazdou dvojici vrcholu. Vazby: kompletni graf, podgraf.
+- Nezavisla mnozina: Mnozina vrcholu bez hran mezi nimi. Vazby: klika, barveni.
+- Barveni grafu: Prirazeni barev vrcholum bez konfliktu. Vazby: chromaticke cislo, bipartitni graf.
+- Chromaticke cislo: Minimalni pocet barev pro barveni grafu. Vazby: barveni grafu, klika.
+- Hustota: Pomer poctu hran k maximu. Vazby: kompletni graf, reprezentace.
+- Vaha hrany: Cislo na hrane reprezentujici cenu nebo vzdalenost. Vazby: graf, algoritmy.
+- Centralita: Mira vyznamu vrcholu v siti. Vazby: stupen, vzdalenost.
+- Grafovatelnost: Moznost realizovat stupnovou posloupnost jako graf. Vazby: Havel-Hakimi, skore grafu.

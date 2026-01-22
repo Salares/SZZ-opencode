@@ -1,0 +1,49 @@
+# Navrh a vyuziti objektove orientovaneho pristupu - glossary
+
+- UML: Standardni jazyk pro modelovani systemu. Vazby: diagram trid, sekvencni diagram.
+- Diagram trid: UML diagram pro strukturu trid. Vazby: asociace, dedicnost.
+- Sekvencni diagram: UML diagram pro komunikaci v case. Vazby: zprava, use case.
+- Use case diagram: Diagram funkci z pohledu aktoru. Vazby: actor, scenar.
+- Diagram komponent: Diagram modulu a zavislosti. Vazby: komponenta, rozhrani.
+- Deployment diagram: Diagram nasazeni na infrastrukturu. Vazby: uzel, komponenta.
+- Trida: Sablona objektu v diagramu trid. Vazby: atribut, metoda.
+- Atribut: Datova vlastnost tridy. Vazby: trida, viditelnost.
+- Metoda: Operace tridy. Vazby: trida, polymorfismus.
+- Asociace: Obecny vztah mezi tridami. Vazby: multiplicita, agregace.
+- Zavisnost: Docasne pouziti jine tridy. Vazby: asociace, rozhrani.
+- Dedicnost: Vztah IS-A v UML. Vazby: polozka predek/potomek, polymorfismus.
+- Agregace: Slabe vlastnictvi (bily diamant). Vazby: kompozice, asociace.
+- Kompozice: Silne vlastnictvi (cerny diamant). Vazby: agregace, zivotni cyklus.
+- Multiplicita: Pocet instanci ve vztahu. Vazby: asociace, diagram trid.
+- Viditelnost: Symboly +, -, # v UML. Vazby: public, private.
+- Objekt: Instance tridy v diagramu objektu. Vazby: trida, polymorfni objekt.
+- Polymorfismus: Zamenitelnost implementaci pres rozhrani. Vazby: rozhrani, dedicnost.
+- Polymorfni objekt: Instance potomka pouzita pres typ predka. Vazby: polymorfismus, rozhrani.
+- Navrhovy vzor: Osvedceny postup reseni problemu. Vazby: singleton, factory.
+- Singleton: Vzor s jedinou instanci. Vazby: globalni stav, anti-pattern.
+- Tovarna (Factory): Vzor pro tvorbu objektu. Vazby: rozhrani, zamenitelnost.
+- Adapter: Vzor pro prevod rozhrani. Vazby: legacy system, integrace.
+- Strategie: Vzor pro vymenitelne algoritmy. Vazby: kompozice, polymorfismus.
+- Observer: Vzor pro notifikace posluchacu. Vazby: udalost, subject.
+- Prepravka (Wrapper/Decorator): Vzor pro obaleni objektu. Vazby: rozsireni chovani, rozhrani.
+- Subject: Objekt, ktery notifikujue observery. Vazby: observer, udalost.
+- Udalost: Spoustec notifikace. Vazby: observer, sekvencni diagram.
+- Rozhrani: Kontrakt metod bez implementace. Vazby: polymorfismus, tovarna.
+- Implementace: Konkretni kod tridy. Vazby: rozhrani, vzor.
+- Komponenta: Modul systemu v diagramu komponent. Vazby: rozhrani, zavislost.
+- Uzivatel/aktor: Entita v use case diagramu. Vazby: scenar, use case.
+- Scenar: Popis prubehu use case. Vazby: sekvencni diagram, aktor.
+- Zivotni cyklus: Doba existence objektu. Vazby: kompozice, agregace.
+- IS-A: Typovy vztah mezi tridami. Vazby: dedicnost, polymorfismus.
+- HAS-A: Vztah vlastnictvi. Vazby: kompozice, agregace.
+- Zamenitelnost: Moznost vymenit implementaci bez zmeny klienta. Vazby: rozhrani, polymorfismus.
+- UML notace: Symboly a pravidla UML. Vazby: diagram trid, diagram komponent.
+- Plug-in architektura: Rozsireni pres rozhrani. Vazby: polymorfismus, tovarna.
+- Anti-pattern: Nevhodny vzor nebo praxe. Vazby: singleton, slozitost.
+- Refaktoring: Uprava struktury bez zmeny chovani. Vazby: navrh, stabilita.
+- Stabilita navrhu: Odolnost vuci zmenam. Vazby: kompozice, rozhrani.
+- Testovatelnost: Snadnost psani testu. Vazby: rozhrani, polymorfismus.
+- DI (Dependency Injection): Vkladani zavislosti zvenku. Vazby: rozhrani, tovarna.
+- Diagram objektu: UML diagram konkretni instance. Vazby: objekt, trida.
+- Komunikace objektu: Posilani zpravy mezi objekty. Vazby: sekvencni diagram, polymorfismus.
+- Prakticke pouziti: Realne nasazeni vzoru nebo UML. Vazby: navrh, implementace.

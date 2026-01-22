@@ -1,0 +1,55 @@
+# Modelování faktů pomocí predikátové logiky - Glossary + Mapping
+
+- Predikátová logika: formální jazyk pro popis vztahů a vlastností. Mapování: souvisí s Predikát, Kvantifikátor.
+- Predikát: výraz popisující vztah mezi rolemi. Mapování: navazuje na Fakt, Argument.
+- Predikátová formule: logický zápis s predikáty a termy. Mapování: souvisí s Predikátová logika, Kvantifikátor.
+- Term: symbol reprezentující objekt v doméně. Mapování: navazuje na Proměnná, Konstanta.
+- Proměnná: term, který může nabývat hodnot v doméně. Mapování: souvisí s Kvantifikátor, Term.
+- Konstanta: term reprezentující konkrétní objekt. Mapování: navazuje na Term, Doména.
+- Kvantifikátor: výraz „pro všechny“ nebo „existuje“. Mapování: souvisí s Predikátová formule, Mandatorní role.
+- Fakt: tvrzení o objektech v doméně. Mapování: navazuje na Predikát, Modelování faktů.
+- Modelování faktů: převod doménových vět do predikátů. Mapování: souvisí s Predikátová logika, Verbalizace.
+- Role: pozice objektu v predikátu. Mapování: navazuje na Argument, Mandatorní role.
+- Argument: konkrétní role v predikátu. Mapování: souvisí s Role, Arita.
+- Arita: počet rolí v predikátu. Mapování: navazuje na Binární fakt, Ternární fakt.
+- Binární fakt: fakt se dvěma rolemi. Mapování: souvisí s Vazba 1:n, Pravidlo n-1.
+- Ternární fakt: fakt se třemi rolemi. Mapování: navazuje na Pravidlo n-1, Kardinalita.
+- Omezení jedinečnosti: pravidlo zajišťující jedinečné kombinace rolí. Mapování: souvisí s Jedinečnost, Identifikátor.
+- Jedinečnost: vlastnost, že kombinace rolí se neopakuje. Mapování: navazuje na Omezení jedinečnosti, Klíč.
+- Kardinalita: počet možných výskytů vztahu. Mapování: souvisí s Vazba 1:1, Vazba m:n.
+- Vazba 1:1: každý objekt souvisí právě s jedním objektem. Mapování: navazuje na Kardinalita, Omezení jedinečnosti.
+- Vazba 1:n: jeden objekt souvisí s více objekty, druhý s jedním. Mapování: souvisí s Kardinalita, Spojovací tabulka.
+- Vazba n:1: opačný pohled na vazbu 1:n. Mapování: navazuje na Kardinalita, Klíč.
+- Vazba m:n: oba objekty mohou mít více vztahů. Mapování: souvisí s Kardinalita, Spojovací tabulka.
+- Mandatorní role (povinná role objektů): role, kterou musí objekt obsadit. Mapování: navazuje na Kvantifikátor, Doménová pravidla.
+- Volitelná role: role, kterou objekt obsadit nemusí. Mapování: souvisí s Mandatorní role, Integritní omezení.
+- Pravidlo n-1: u n-árního faktu musí (n-1) rolí určovat zbytek. Mapování: navazuje na Binární fakt, Ternární fakt.
+- Funkční závislost: závislost jedné role na jiné. Mapování: souvisí s Pravidlo n-1, Jedinečnost.
+- Identifikátor: role nebo role, které jednoznačně určují objekt. Mapování: navazuje na Omezení jedinečnosti, Klíč.
+- Klíč: implementační reprezentace jedinečnosti. Mapování: souvisí s Identifikátor, Primární klíč.
+- Primární klíč: hlavní identifikátor v databázi. Mapování: navazuje na Klíč, Implementační mapování.
+- Relace: množina faktů se stejným predikátem. Mapování: souvisí s Predikát, Model.
+- Integritní omezení: pravidla zajišťující konzistenci dat. Mapování: navazuje na Omezení jedinečnosti, Mandatorní role.
+- Doména: množina hodnot, které mohou role nabývat. Mapování: souvisí s Term, Konstanta.
+- Verbalizace: převod predikátu do přirozeného jazyka. Mapování: navazuje na Modelování faktů, Ověření modelu.
+- Vzorek dat: příkladové hodnoty pro kontrolu pravidel. Mapování: souvisí s Ověření modelu, Negativní scénář.
+- Ověření modelu: kontrola správnosti pravidel s doménou. Mapování: navazuje na Verbalizace, Vzorek dat.
+- Student si zapsal Kurz: příklad binárního faktu. Mapování: souvisí s Binární fakt, Kardinalita.
+- Student navštěvoval Kurz s Hodnocením: příklad ternárního faktu. Mapování: navazuje na Ternární fakt, Pravidlo n-1.
+- Hodnocení: role nebo doménová hodnota ve faktu o kurzu. Mapování: souvisí s Ternární fakt, Doména.
+- Zápis kurzu: proces vyjádřený binárním faktem. Mapování: navazuje na Student si zapsal Kurz, Mandatorní role.
+- Semestr: kontextová role pro rozlišení časových vztahů. Mapování: souvisí s Ternární fakt, Kontext.
+- Objekt: jednotka, která obsazuje roli v predikátu. Mapování: navazuje na Role, Entita.
+- Entita: objekt v konceptuálním modelu. Mapování: souvisí s Objekt, Konceptuální model.
+- Kontext: doplňující informace ovlivňující význam faktu. Mapování: navazuje na Ternární fakt, Semestr.
+- Model: souhrn predikátů a omezení. Mapování: souvisí s Konceptuální model, Logický model.
+- Konceptuální model: významový popis domény nezávislý na implementaci. Mapování: navazuje na Logický model, Predikátová logika.
+- Logický model: struktura přizpůsobená datovému paradigmatu. Mapování: souvisí s Konceptuální model, Fyzický model.
+- Fyzický model: implementační popis databáze. Mapování: navazuje na Logický model, Implementační mapování.
+- Implementační mapování: převod logických pravidel do databáze. Mapování: souvisí s Primární klíč, Spojovací tabulka.
+- Spojovací tabulka: konstrukce pro vazbu m:n. Mapování: navazuje na Vazba m:n, Implementační mapování.
+- Sémantika: význam doménových pojmů a pravidel. Mapování: souvisí s Verbalizace, Doménová pravidla.
+- Doménová pravidla: pravidla, která musí data splňovat. Mapování: navazuje na Mandatorní role, Integritní omezení.
+- Business pravidlo: konkrétní omezení vycházející z praxe. Mapování: souvisí s Doménová pravidla, Ověření modelu.
+- Negativní scénář: případ, který nesmí nastat. Mapování: navazuje na Ověření modelu, Integritní omezení.
+- Konzistence: vnitřní bezrozpornost modelu. Mapování: souvisí s Integritní omezení, Ověření modelu.

@@ -1,0 +1,57 @@
+# Barva v pocitacove grafice - glossary
+
+- Barva: Vjem svetla s urcitou spektralni charakteristikou. Vazby: svetlo, barevny vjem.
+- Svetlo: Elektromagneticke zareni ve viditelnem pasmu. Vazby: spektrum, luminance.
+- Spektrum: Rozlozeni energie podle vlnove delky. Vazby: svetlo, metamerismus.
+- Achromaticke svetlo: Svetlo bez barevneho tonu. Vazby: jas, sedy rozsah.
+- Barevny vjem: Subjektivni vnimani barvy okem a mozkem. Vazby: cipky, perceptualni prostor.
+- Formalizace vnimani barev: Prevod vjemu na matematicke modely. Vazby: CIE XYZ, CIE Lab.
+- Cipky: Fotoreceptory zodpovedne za barevne vnimani. Vazby: RGB, tristimulus.
+- Tristimulus: Popis barvy tremi hodnotami. Vazby: RGB, CIE XYZ.
+- Additivni michani: Skladani barev svetla. Vazby: RGB, displej.
+- Subtraktivni michani: Michani barviv pohlcujicich svetlo. Vazby: CMYK, tisk.
+- RGB: Barevny model s cervenou, zelenou, modrou. Vazby: additivni michani, display.
+- HSV: Model s tonem, sytosti, jasem. Vazby: RGB, editace.
+- HSL: Model s tonem, sytosti, svetlosti. Vazby: RGB, editace.
+- CMYK: Tiskovy model s cyan, magenta, yellow, black. Vazby: subtraktivni michani, tisk.
+- CIE XYZ: Standardni referencni barevny prostor. Vazby: color management, CIE Lab.
+- CIE Lab: Perceptualne rovnomerny prostor. Vazby: Delta E, CIE XYZ.
+- Gamut: Rozsah zobrazitelnych barev. Vazby: color management, gamut mapping.
+- Gamut mapping: Mapovani barev mimo gamut. Vazby: gamut, prevod prostoru.
+- White point: Referencni bila barva. Vazby: white balance, adaptace oka.
+- White balance: Korekce bileho bodu. Vazby: white point, kamera.
+- Gamma korekce: Nelinearni kodovani jasu. Vazby: linearni prostor, sRGB.
+- Linearni barva: Barvy bez gamma nelinearity. Vazby: gamma korekce, michani.
+- sRGB: Standardni barevny prostor pro web. Vazby: gamma, ICC profil.
+- Adobe RGB: Prostor se sirsim gamutem pro tisk. Vazby: gamut, tisk.
+- DCI-P3: Prostor pro kino displeje. Vazby: gamut, display.
+- Luminance: Fyzikalni intenzita svetla. Vazby: jas, Y slozka.
+- Jas: Perceptualni svetlost barvy. Vazby: HSV, HSL.
+- Ton (hue): Barevny odstin. Vazby: HSV, barevny kruh.
+- Sytost (saturation): Mira barevnosti oproti sede. Vazby: HSV, HSL.
+- Chroma: Perceptualni podobny pojem sytosti. Vazby: CIE Lab, sytost.
+- Metamerismus: Ruzna spektra se jevi stejne. Vazby: spektrum, tisk.
+- Delta E: Metrika rozdilu barev v CIE Lab. Vazby: CIE Lab, kvalita.
+- Color management: System pro konzistentni barvy. Vazby: ICC profil, CIE XYZ.
+- ICC profil: Popis chovani zarizeni. Vazby: color management, tisk.
+- YCbCr: Barevny prostor pro video. Vazby: komprese, chrominance.
+- Chrominance: Barevna slozka v YCbCr. Vazby: YCbCr, komprese.
+- Luminance (Y): Jasova slozka v YCbCr. Vazby: YCbCr, komprese.
+- Bitova hloubka: Pocet odstinu na kanal. Vazby: banding, dithering.
+- Banding: Viditelne pruhy pri nizke bitove hloubce. Vazby: bitova hloubka, dithering.
+- Dithering: Pridani sumu pro maskovani bandingu. Vazby: banding, kvantizace.
+- Kvantizace: Omezovani hodnot na diskretni uroven. Vazby: bitova hloubka, clipping.
+- Clipping: Orezani hodnot mimo rozsah. Vazby: HDR, kvantizace.
+- HDR: Vysoky dynamicky rozsah. Vazby: tone mapping, luminance.
+- Tone mapping: Prevody HDR do SDR. Vazby: HDR, kontrast.
+- Kontrast: Rozdil mezi jasnymi a tmavymi oblastmi. Vazby: luminance, citenost.
+- Color grading: Postprodukce pro upravu tonu a sytosti. Vazby: workflow, film.
+- Color constancy: Stabilni vnimani barvy pri ruznem svetle. Vazby: adaptace oka, white point.
+- Adaptace oka: Prizpusobeni na osvetleni. Vazby: white balance, barevny vjem.
+- Barvocit: Schopnost vnimat barvy. Vazby: pristupnost, barevna slepota.
+- Barevna slepota: Porucha vnimani barev. Vazby: pristupnost, design.
+- Barevny kruh: Graficke usporadani tonu. Vazby: ton, harmonie.
+- Harmonicke palety: Skupiny barev s estetickym vztahem. Vazby: barevny kruh, design.
+- Perceptualni uniformita: Stejny rozdil hodnot = stejny vjem. Vazby: CIE Lab, Delta E.
+- Materialovy model: Popis odrazu a barvy povrchu. Vazby: osvetleni, textura.
+- Textura: Mapa barvy na povrch. Vazby: RGB, material.

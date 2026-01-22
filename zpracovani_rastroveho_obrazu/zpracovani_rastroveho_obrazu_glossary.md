@@ -1,0 +1,49 @@
+# Zpracovani rastroveho obrazu - glossary
+
+- Rastrovy obraz: Obraz reprezentovany matici pixelu. Vazby: pixel, rozliseni.
+- Pixel: Nejmensi prvek obrazu s hodnotou barvy. Vazby: rastrovy obraz, rozliseni.
+- Rozliseni: Pocet pixelu v sirce a vysce. Vazby: pixel, detail.
+- Vzorkovani: Prevzeti hodnot ze spojiteho signalu. Vazby: aliasing, Nyquist.
+- Kvantizace: Prevzeti hodnot do diskretnich urovni. Vazby: bitova hloubka, banding.
+- Bitova hloubka: Pocet urovni na kanal. Vazby: kvantizace, banding.
+- Aliasing: Artefakty z nedostatecneho vzorkovani. Vazby: anti-aliasing, Nyquist.
+- Anti-aliasing: Zjemneni hran proti aliasingu. Vazby: supersampling, Wuuv algoritmus.
+- Nyquistovo kriterium: Podminka pro spravne vzorkovani. Vazby: aliasing, vzorkovani.
+- Konvoluce: Lokalni filtrace pomoci jadra. Vazby: kernel, filtr.
+- Kernel: Maska pouzita v konvoluci. Vazby: konvoluce, filtr.
+- Filtr: Operace, ktera meni hodnoty pixelu. Vazby: konvoluce, sum.
+- Sobel: Gradientni filtr pro hrany. Vazby: detekce hran, konvoluce.
+- Prewitt: Jednoduchy gradientni filtr. Vazby: detekce hran, konvoluce.
+- Canny: Pokrocila detekce hran. Vazby: gradient, prahovani.
+- Histogram: Rozdeleni hodnot jasu nebo barvy. Vazby: vyrovnani histogramu, kontrast.
+- Vyrovnani histogramu: Zlepseni kontrastu roztazenim hodnot. Vazby: histogram, kontrast.
+- Prahovani: Oddeleni pixelu podle hranice. Vazby: segmentace, binarni obraz.
+- Segmentace: Rozdeleni obrazu na oblasti. Vazby: prahovani, hranove filtry.
+- Eroze: Morfologicka operace zmenseni objektu. Vazby: dilatace, morfologie.
+- Dilatace: Morfologicka operace zvetseni objektu. Vazby: eroze, morfologie.
+- Morfologie: Operace nad tvarem objektu. Vazby: eroze, dilatace.
+- DDA: Algoritmus rasterizace usecky s realnymi kroky. Vazby: rasterizace usecky, Bresenham.
+- Bresenham: Celociselny algoritmus rasterizace usecky. Vazby: rasterizace usecky, DDA.
+- Rasterizace usecky: Prevzeti usecky do pixelu. Vazby: DDA, Bresenham.
+- Rasterizace elipsy: Prevzeti elipsy do pixelu. Vazby: midpoint algoritmus, symetrie.
+- Midpoint algoritmus: Inkrementalni algoritmus pro elipsu/kruh. Vazby: rasterizace elipsy, rozhodovaci funkce.
+- Rozhodovaci funkce: Hodnota urcujici dalsi pixel. Vazby: Bresenham, midpoint.
+- Scanline fill: Vyplnovani po radcich. Vazby: vyplnovani, paritni pravidlo.
+- Flood fill: Vyplnovani oblasti od seminka. Vazby: vyplnovani, zasobnik.
+- Edge fill: Vypln podle hran polygonu. Vazby: scanline fill, paritni pravidlo.
+- Paritni pravidlo: Prepinani vne/vnitr pri prusecicich. Vazby: scanline fill, edge fill.
+- Anti-aliasing usecky: Zjemneni hran u usecky. Vazby: Wuuv algoritmus, supersampling.
+- Wuuv algoritmus: Anti-aliasing pro usecky. Vazby: anti-aliasing, usecka.
+- Supersampling: Vykresleni ve vyssim rozliseni a zmenseni. Vazby: anti-aliasing, aliasing.
+- Interpolace: Vypocet hodnot mezi pixely. Vazby: resampling, bilinearni.
+- Resampling: Prepocet pixelu pri transformaci. Vazby: interpolace, aliasing.
+- Nearest neighbor: Jednoducha interpolace bez vyhlazeni. Vazby: interpolace, resampling.
+- Bilinearni interpolace: Kombinace ctyr pixelu. Vazby: interpolace, resampling.
+- Bicubic interpolace: Kombinace vice pixelu pro kvalitu. Vazby: interpolace, resampling.
+- Alpha kanal: Hodnota pruhlednosti. Vazby: blending, kompozice.
+- Blending: Kombinace vrstev podle alpha. Vazby: alpha kanal, kompozice.
+- Banding: Pruhy z nedostatku urovni. Vazby: kvantizace, dithering.
+- Dithering: Sum pro maskovani bandingu. Vazby: banding, kvantizace.
+- GPU pipeline: Hardwarovy proces rasterizace. Vazby: rasterizace, fragment.
+- Fragment: Kandidat pixelu v pipeline. Vazby: GPU pipeline, rasterizace.
+- Subpixel precision: Prace s polohou mezi pixely. Vazby: anti-aliasing, rasterizace.

@@ -1,0 +1,62 @@
+# Data a popisna statistika - glossary
+
+- Data: Zaznamy o realnem svete ulozene v tabulce nebo souboru. Vazby: dataset, promenna.
+- Dataset: Soubor dat s radky a sloupci. Vazby: data, jednotka pozorovani.
+- Jednotka pozorovani: Objekt, ktery je zaznamenan v datech (student, produkt). Vazby: pozorovani, vyberovy soubor.
+- Promenna: Vlastnost jednotky, ktera se meri. Vazby: pozorovani, merici skala.
+- Pozorovani: Konkretni hodnota promenne u jednotky. Vazby: promenna, data.
+- Kvalitativni data: Kategorie bez ciselneho vyznamu. Vazby: nominalni skala, ordinalni skala.
+- Kvantitativni data: Ciselne hodnoty s aritmetikou. Vazby: intervalova skala, pomerova skala.
+- Nominalni skala: Kategorie bez poradi. Vazby: kvalitativni data, modus.
+- Ordinalni skala: Kategorie s poradim. Vazby: kvalitativni data, median.
+- Intervalova skala: Ciselna skala bez prirozene nuly. Vazby: kvantitativni data, prumer.
+- Pomerova skala: Ciselna skala s prirozenou nulou. Vazby: kvantitativni data, rozptyl.
+- Zakladni soubor: Vsechny jednotky, o kterych chceme mluvit. Vazby: vyberovy soubor, reprezentativnost.
+- Vyberovy soubor: Podmnozina zakladniho souboru. Vazby: vyber, reprezentativnost.
+- Reprezentativnost: Mira, jak vyber odpovida zakladnimu souboru. Vazby: vyberovy soubor, bias.
+- Vyber: Zpusob ziskani jednotek do vyberoveho souboru. Vazby: nahodny vyber, stratifikovany vyber.
+- Nahodny vyber: Vyber s rovnou sanci pro kazdou jednotku. Vazby: vyber, reprezentativnost.
+- Stratifikovany vyber: Vyber s kontrolou zastoupeni skupin. Vazby: vyber, bias.
+- Bias (zkresleni): Systematicka chyba ve vyberu nebo mereni. Vazby: reprezentativnost, merici chyba.
+- Merici chyba: Nepresnost pri ziskani hodnot. Vazby: bias, cisteni dat.
+- Cisteni dat: Odstraneni chyb, duplicit a nesmyslu. Vazby: data, outlier.
+- Chybejici hodnoty: Prazdna nebo nezname pozorovani. Vazby: imputace, cisteni dat.
+- Imputace: Dosazeni chybejicich hodnot odhadem. Vazby: chybejici hodnoty, prumer.
+- Outlier: Odlehly hodnoty vyrazne mimo vetsinu dat. Vazby: IQR, boxplot.
+- Rozdeleni cetnosti: Popis, jak casto se hodnoty vyskytuji. Vazby: histogram, relativni cetnost.
+- Absolutni cetnost: Pocet vyskytu hodnoty. Vazby: rozdeleni cetnosti, relativni cetnost.
+- Relativni cetnost: Podil vyskytu hodnoty. Vazby: absolutni cetnost, procento.
+- Kumulativni cetnost: Soucet cetnosti do dane hranice. Vazby: percentil, rozdeleni cetnosti.
+- Histogram: Graf rozdeleni cetnosti pro numericka data. Vazby: rozdeleni cetnosti, skosenost.
+- Boxplot: Graf medianu a kvartilu s outliery. Vazby: median, IQR.
+- Prumer: Soucet hodnot deleny poctem pozorovani. Vazby: rozptyl, smerodatna odchylka.
+- Median: Prostredni hodnota serazeneho souboru. Vazby: kvartil, robustni statistika.
+- Modus: Nejcastejsi hodnota. Vazby: nominalni skala, rozdeleni cetnosti.
+- Kvartil: Bod rozdeleni na ctyri casti. Vazby: percentil, IQR.
+- Percentil: Bod rozdeleni na sto casti. Vazby: kumulativni cetnost, kvartil.
+- Rozsah: Max minus min. Vazby: rozptyl, outlier.
+- Rozptyl: Prumerna kvadraticka odchylka od prumeru. Vazby: smerodatna odchylka, variabilita.
+- Smerodatna odchylka: Odmocnina rozptylu. Vazby: rozptyl, normalni rozdeleni.
+- IQR (interkvartilove rozpati): Rozdil Q3 a Q1. Vazby: kvartil, outlier.
+- Variacni koeficient: Relativni mira variability. Vazby: smerodatna odchylka, prumer.
+- Skosenost: Metrika, zda je rozdeleni natazene na jednu stranu. Vazby: histogram, prumer.
+- Spicatost: Metrika soustredenosti kolem stredu. Vazby: rozdeleni cetnosti, normalni rozdeleni.
+- Normalni rozdeleni: Symetricke rozdeleni s pravidlem 68-95-99. Vazby: smerodatna odchylka, prumer.
+- Kovariance: Spolecna variabilita dvou promennych. Vazby: korelace, vztah dvou velicin.
+- Korelace: Normalizovana kovariance v intervalu -1 az 1. Vazby: korelacni koeficient, korelace neznamena kauzalitu.
+- Korelacni koeficient: Cislo vyjadrujici silu korelace. Vazby: korelace, kovariance.
+- Korelace neznamena kauzalitu: Pravidlo interpretace vztahu. Vazby: korelace, interpretace.
+- Regrese: Model vztahu mezi promennymi. Vazby: linearni regrese, reziduum.
+- Linearni regrese: Regrese s primkou jako modelem. Vazby: regrese, diagram rozptylu.
+- Reziduum: Rozdil mezi skutecnou a predikovanou hodnotou. Vazby: regrese, odhad.
+- Diagram rozptylu: Graf dvojic hodnot pro vztah dvou velicin. Vazby: korelace, regrese.
+- Kontingencni tabulka: Tabulka cetnosti pro dve kategorie. Vazby: relativni cetnost, srovnani skupin.
+- Podil/procento: Relativni cetnost vyjadrena v procentech. Vazby: relativni cetnost, vyberovy soubor.
+- Normalizace: Skalovani hodnot do intervalu 0-1. Vazby: standardizace, transformace.
+- Standardizace: Prevody na prumer 0 a smerodatnou odchylku 1. Vazby: normalizace, rozptyl.
+- Transformace: Zmena meritka, napr. logaritmus. Vazby: skosenost, normalizace.
+- Metadata: Popis zdroje, definic a kontextu dat. Vazby: reprodukovatelnost, interpretace.
+- Reprodukovatelnost: Schopnost znovu vypocitat stejne statistiky. Vazby: metadata, cisteni dat.
+- Casova rada: Data usporadana v case. Vazby: trend, klouzavy prumer.
+- Trend: Dlouhodoby smer vyvoje v casove rade. Vazby: casova rada, klouzavy prumer.
+- Klouzavy prumer: Vyhlazena hodnota v casove rade. Vazby: trend, casova rada.
