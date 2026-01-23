@@ -22,7 +22,7 @@ DONE - 8. Základní úlohy zpracování rastrového obrazu, algoritmy rasteriza
 
 DONE - 9. Výroková logika – syntaxe, sémantika, normální formy, splnitelnost a platnost. Dedukce.
 
-10. Predikátová logika – syntaxe, sémantika, splnitelnost, platnost. Dedukce.
+DONE - 10. Predikátová logika – syntaxe, sémantika, splnitelnost, platnost. Dedukce.
 
 11. Syntaktická analýza bezkontextových jazyků – LL a LR gramatiky a jazyky. Metoda rozkladových tabulek. FIRST a FOLLOW množiny. Vlastnosti LL a LR jazyků.
 

@@ -1,0 +1,63 @@
+# Predikatova logika - glossary
+
+- Predikatova logika: Rozsirena logika s predikaty a kvantifikatory. Vazby: vyrokova logika, kvantifikator.
+- Predikat: Symbol vlastnosti nebo vztahu, napr. P(x). Vazby: atomicka formule, interpretace.
+- Term: Vyraz oznacujici objekt (promenna, konstanta, funkce). Vazby: formula, substituce.
+- Promenna: Symbol pro objekt v domeene. Vazby: ohodnoceni, kvantifikator.
+- Konstanta: Symbol oznacujici konkretni objekt. Vazby: interpretace, term.
+- Funkce: Symbol zobrazeni termu na term. Vazby: term, interpretace.
+- Domeny (univerzum): Mnozina objektu, nad kterymi kvantifikujeme. Vazby: interpretace, kvantifikator.
+- Atomicka formule: Predikat aplikovany na termy nebo rovnost. Vazby: formula, predikat.
+- Formula: Dobre utvoreny vyraz. Vazby: syntaxe, semantika.
+- WFF: Dobre utvorena formule. Vazby: syntaxe, formula.
+- Syntaxe: Pravidla tvorby formuli. Vazby: WFF, abeceda.
+- Abeceda: Mnozina symbolu jazyka. Vazby: syntaxe, term.
+- Semantika: Vyklad formuli v interpretaci. Vazby: interpretace, pravdivost.
+- Interpretace: Domeny + prirazeni konstantam, funkcim a predikatum. Vazby: model, semantika.
+- Ohodnoceni: Prirazeni promennych prvkum domeny. Vazby: semantika, volne promenne.
+- Pravdivost: Hodnota True/False formule. Vazby: semantika, model.
+- Model: Interpretace, ve ktere je formule pravdiva. Vazby: splnitelnost, platnost.
+- Kvantifikator FORALL: Tvrdi, ze formula plati pro vsechny prvky. Vazby: vazana promenna, platnost.
+- Kvantifikator EXISTS: Tvrdi, ze formula plati pro alespon jeden prvek. Vazby: splnitelnost, skolemizace.
+- Vazana promenna: Promenna v dosahu kvantifikatoru. Vazby: scope, uzavrena formule.
+- Volna promenna: Promenna mimo dosah kvantifikatoru. Vazby: ohodnoceni, uzavrena formule.
+- Scope (dosah): Cast formule ovladana kvantifikatorem. Vazby: vazana promenna, poradi kvantifikatoru.
+- Uzavrena formule (sentence): Formula bez volnych promennych. Vazby: platnost, splnitelnost.
+- Substituce: Dosazeni termu za volne promenne. Vazby: unifikace, zachyceni promenne.
+- Zachyceni promenne: Nechtene vazani promenne pri substituci. Vazby: substituce, alpha konverze.
+- Alpha konverze: Prejmenovani vazanych promennych. Vazby: substituce, vazana promenna.
+- Logicky dusledek: Vztah A |= B v kazdem modelu. Vazby: semantika, dedukce.
+- Dedukce: Syntakticke odvozovani formuli. Vazby: soundness, completeness.
+- Modus ponens: Z P a (P -> Q) plyne Q. Vazby: dedukce, implikace.
+- Universalni instanciace: Odvozeni P(a) z FORALL x P(x). Vazby: kvantifikator FORALL, dokaz.
+- Universalni generalizace: Odvozeni FORALL x P(x) z P(x) bez predpokladu. Vazby: kvantifikator FORALL, dedukce.
+- Existencni instanciace: Dosazeni s novym symbolem z EXISTS. Vazby: kvantifikator EXISTS, dokaz.
+- Existencni generalizace: Odvozeni EXISTS x P(x) z P(a). Vazby: kvantifikator EXISTS, dedukce.
+- Soundness: Vse dokazatelne je platne. Vazby: dedukce, semantika.
+- Completeness: Vse platne je dokazatelne. Vazby: dedukce, semantika.
+- Prenexni forma: Vsechny kvantifikatory na zacatku. Vazby: skolemizace, CNF.
+- Skolemizace: Nahrazeni EXISTS Skolemovymi funkcemi. Vazby: prenexni forma, splnitelnost.
+- Skolemova konstanta: Nova konstanta pro EXISTS bez FORALL. Vazby: skolemizace, term.
+- Skolemova funkce: Funkce zavisla na FORALL. Vazby: skolemizace, kvantifikator FORALL.
+- CNF: Konjunktivni normalni forma klauzuli. Vazby: rezoluce, prenexni forma.
+- Klauzule: Disjunkce literalu. Vazby: CNF, rezoluce.
+- Literal: Predikat nebo jeho negace. Vazby: klauzule, unifikace.
+- Rezoluce: Pravidlo dokazovani nad klauzulemi. Vazby: CNF, unifikace.
+- Unifikace: Hledani substituce pro sjednoceni literalu. Vazby: rezoluce, substituce.
+- MGU: Nejvseobecnejsi unifikator. Vazby: unifikace, rezoluce.
+- Hornova klauzule: Klauzule s nejvyse jednim kladnym literalem. Vazby: Prolog, rezoluce.
+- Prolog: Logicky jazyk zalozeny na Hornovych klauzulich. Vazby: rezoluce, predikatova logika.
+- Neplatnost: Formula neplati ve vsech interpretacich. Vazby: platnost, protipriklad.
+- Protipriklad: Interpretace, kde formula neplati. Vazby: neplatnost, model.
+- Splnitelnost: Existuje model formule. Vazby: model, platnost.
+- Platnost: Formula pravdiva ve vsech interpretacich. Vazby: logicky dusledek, soundness.
+- Rozhodnutelnost: Existence algoritmu pro rozhodnuti platnosti. Vazby: predikatova logika, vyrokova logika.
+- Nerozhodnutelnost: Neexistuje obecny rozhodovac. Vazby: rozhodnutelnost, prvni rad.
+- Logika prvniho radu: Predikatova logika s kvantifikaci nad objekty. Vazby: predikatova logika, nerozhodnutelnost.
+- Relacni kalkul: Databazovy formalismus zalozeny na predikatech. Vazby: databaze, predikatova logika.
+- Semanticka tabule: Metoda dokazovani rozkladem formuli. Vazby: dokazovani, splnitelnost.
+- Rovnost: Predikat t1 = t2. Vazby: atomicka formule, interpretace.
+- Typovy podpis: Urceni arity predikatu a funkci. Vazby: predikat, funkce.
+- Arity: Pocet argumentu predikatu/funkce. Vazby: predikat, funkce.
+- Poradi kvantifikatoru: Vliv na vyznam formule. Vazby: FORALL, EXISTS.
+- Vycislitelnost (validity): Otazka, zda je formula platna. Vazby: rozhodnutelnost, dedukce.
