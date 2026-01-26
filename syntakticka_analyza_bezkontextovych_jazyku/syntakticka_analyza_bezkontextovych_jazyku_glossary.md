@@ -1,0 +1,70 @@
+# Syntakticka analyza bezkontextovych jazyku - glossary
+
+- Syntakticka analyza: Proces rozpoznavani struktury retezce. Vazby: parser, parse tree.
+- Parser: Program pro syntaktickou analyzu. Vazby: LL, LR.
+- Bezkontextova gramatika (CFG): G = (N, T, P, S). Vazby: bezkontextovy jazyk, derivace.
+- Bezkontextovy jazyk (CFL): Jazyk generovany CFG. Vazby: CFG, syntakticka analyza.
+- Neterminal (N): Symbol pro struktury jazyka. Vazby: produkce, derivace.
+- Terminal (T): Koncovy symbol vstupu. Vazby: lexikalni analyza, derivace.
+- Produkce (P): Pravidlo tvaru A -> alpha. Vazby: derivace, parser.
+- Startovaci symbol (S): Vychozi neterminal gramatiky. Vazby: derivace, parse tree.
+- Derivace: Postupne aplikovani produkci. Vazby: parse tree, leva/prava derivace.
+- Leva derivace: Expanduje nejlevejsi neterminal. Vazby: LL, parse tree.
+- Prava derivace: Expanduje nejpravejsi neterminal. Vazby: LR, parse tree.
+- Parse tree: Stromova struktura derivace. Vazby: derivace, syntakticka analyza.
+- AST: Zjednoduseny syntakticky strom. Vazby: parse tree, semantika.
+- LL parser: Shora dolu parser s nahledem. Vazby: FIRST, FOLLOW.
+- LL(k): Zleva doprava, leva derivace, k symbolu nahledu. Vazby: LL(1), prediktivni analyza.
+- LL(1): LL parser s jednim symbolem nahledu. Vazby: FIRST, FOLLOW.
+- Prediktivni analyza: LL analyza bez backtrackingu. Vazby: rozkladova tabulka, LL(1).
+- Metoda rozkladovych tabulek: Tabulkove rizena LL analyza. Vazby: FIRST, FOLLOW.
+- FIRST: Mnozina terminalu, kterymi muze zacit derivace. Vazby: FOLLOW, LL tabulka.
+- FOLLOW: Mnozina terminalu za neterminalem. Vazby: FIRST, LL tabulka.
+- Epsilon: Prazdny retezec. Vazby: FIRST, produkce.
+- Epsilon pravidlo: Produkce s prazdnou pravou stranou. Vazby: FIRST, FOLLOW.
+- Leva rekurze: Pravidlo A -> A alpha. Vazby: LL analyza, odstraneni rekurze.
+- Odstraneni leve rekurze: Transformace na A -> beta A'. Vazby: LL analyza, gramatika.
+- Leva faktorizace: Vycteni spolecneho prefixu. Vazby: LL analyza, konflikt.
+- LL tabulka: Matice M[A, a] pro volbu pravidla. Vazby: FIRST, FOLLOW.
+- Konflikt v LL tabulce: Vice pravidel v jedne bunce. Vazby: ne-LL(1), faktorizace.
+- LR parser: Zdola nahoru parser. Vazby: ACTION, GOTO.
+- LR(k): Zleva doprava, prava derivace v opacnem poradi. Vazby: LR(1), LR(0).
+- LR(0): LR parser bez nahledu. Vazby: SLR(1), konflikt.
+- SLR(1): LR parser s FOLLOW informaci. Vazby: LR(0), LALR(1).
+- LALR(1): Spojeni LR(1) stavu se shodnym jadrem. Vazby: LR(1), prakticke pouziti.
+- LR(1): Plny LR parser s nahledem. Vazby: LALR(1), nejvyssi presnost.
+- ACTION tabulka: Rozhodnuti shift/reduce/accept. Vazby: LR parser, konflikt.
+- GOTO tabulka: Prechody pro neterminaly. Vazby: LR parser, stavovy automat.
+- Shift: Posun symbolu na zasobnik. Vazby: ACTION tabulka, LR.
+- Reduce: Redukce podle pravidla. Vazby: ACTION tabulka, derivace.
+- Shift/reduce konflikt: Nejasnost posun vs redukce. Vazby: precedence, LR.
+- Reduce/reduce konflikt: Nejasnost mezi dvema redukcemi. Vazby: nejednoznacnost, LR.
+- Stav LR analyzatoru: Mnozina polozek LR. Vazby: automat, ACTION/GOTO.
+- LR polozka: Produkce s teckou (A -> alpha . beta). Vazby: stav, parser.
+- Closure (uzavreni): Rozsireni stavu o dalsi polozky. Vazby: LR polozka, goto.
+- Goto funkce: Prechod mezi stavy LR. Vazby: closure, ACTION/GOTO.
+- Nahled (lookahead): Vstupni symbol pro rozhodnuti. Vazby: LL(k), LR(1).
+- Precedencni pravidla: Urceni priority operatoru. Vazby: konflikty, LR.
+- Asociativita: Pravidlo seskupovani operatoru. Vazby: precedence, konflikty.
+- Ambiguity (nejednoznacnost): Vice stromu pro stejny retezec. Vazby: konflikty, CFG.
+- Jazyk LL: Jazyk popisatelny LL gramatikou. Vazby: LR, podmnozina.
+- Jazyk LR: Jazyk popisatelny LR gramatikou. Vazby: LL, nadmnozina.
+- Jednoznacna gramatika: Gramatika s jednim parse tree. Vazby: ambiguity, konflikty.
+- Rekurzivni sestup: Rucni LL parser. Vazby: LL, implementace.
+- Prediktivni tabulka: Tabulka pro LL analyzu. Vazby: FIRST, FOLLOW.
+- Panic mode: Chybova obnova pres skoky. Vazby: FOLLOW, chybova obnova.
+- Error token: Specialni symbol pro obnovu. Vazby: LR, chybova obnova.
+- Prevod do CNF: Transformace gramatiky. Vazby: CYK, normalizace.
+- Chomskyho normalni tvar: Produkce A -> BC nebo A -> a. Vazby: CNF, CYK.
+- CYK algoritmus: Parsovani libovolne CFG. Vazby: CNF, slozitost.
+- Earley parser: Obecny parser pro CFG. Vazby: slozitost, CFG.
+- LL(*) parser: LL s vice tokeny nahledu. Vazby: ANTLR, prediktivni analyza.
+- ANTLR: Generator LL parseru. Vazby: LL(*), AST.
+- Yacc: Generator LALR(1) parseru. Vazby: LALR, tabulky.
+- Bison: GNU varianta yacc. Vazby: LALR, precedence.
+- Prekladac: System pro preklad jazyka. Vazby: lexer, parser.
+- Lexer: Lexikalni analyza tokenu. Vazby: parser, token.
+- Token: Symbol vstupu pro parser. Vazby: lexer, terminal.
+- Synchronizacni mnozina: Mnozina tokenu pro obnovu. Vazby: FOLLOW, panic mode.
+- Slozitost parsovani: Casova narocnost. Vazby: LL, LR.
+- Linearni slozitost: O(n) pro deterministicke parsery. Vazby: LL, LR.

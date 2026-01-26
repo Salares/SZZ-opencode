@@ -24,11 +24,11 @@ DONE - 9. Výroková logika – syntaxe, sémantika, normální formy, splniteln
 
 DONE - 10. Predikátová logika – syntaxe, sémantika, splnitelnost, platnost. Dedukce.
 
-11. Syntaktická analýza bezkontextových jazyků – LL a LR gramatiky a jazyky. Metoda rozkladových tabulek. FIRST a FOLLOW množiny. Vlastnosti LL a LR jazyků.
+DONE - 11. Syntaktická analýza bezkontextových jazyků – LL a LR gramatiky a jazyky. Metoda rozkladových tabulek. FIRST a FOLLOW množiny. Vlastnosti LL a LR jazyků.
 
-12. Fuzzy logika: základní pojmy fuzzy logiky (fuzzy množiny, jazykové proměnné, operace s fuzzy množinami, fuzzy pravidla, Mamdaniho metoda, defuzzifikace).
+DONE - 12. Fuzzy logika: základní pojmy fuzzy logiky (fuzzy množiny, jazykové proměnné, operace s fuzzy množinami, fuzzy pravidla, Mamdaniho metoda, defuzzifikace).
 
-13. Přírodou inspirované metody strojového učení. Vysvětlete vybranou technologii a ukažte její použití při řešení problémů: - Evoluční algoritmy: základní pojmy (genotyp, fenotyp, fitness - kvalita jedince, křížení, mutace), princip řešení úloh evolučními algoritmy. - Neuronové sítě: základní pojmy (formální neuron, vnitřní potenciál, bias, přenosové funkce), topologie neuronových sítí principy adaptačních algoritmů (trénovací množina, učení s učitelem, učení bez učitele).
+DONE - 13. Přírodou inspirované metody strojového učení. Vysvětlete vybranou technologii a ukažte její použití při řešení problémů: - Evoluční algoritmy: základní pojmy (genotyp, fenotyp, fitness - kvalita jedince, křížení, mutace), princip řešení úloh evolučními algoritmy. - Neuronové sítě: základní pojmy (formální neuron, vnitřní potenciál, bias, přenosové funkce), topologie neuronových sítí principy adaptačních algoritmů (trénovací množina, učení s učitelem, učení bez učitele).
 
 7ZBA2 – Programování a počítačové systémy
 
@@ -104,7 +104,7 @@ d. Metody přidělování paměti procesům. Struktura paměťového prostoru pr
 
 e. Souborové systémy (MS Windows, Linux).
 
-6. Algoritmy
+DONE - 6. Algoritmy
 
 a. Charakterizujte základní vlastnosti algoritmů, jejich návrhu a zápis.
 
@@ -114,7 +114,7 @@ c. Rekurzivní algoritmy a jejich použití.
 
 d. Implementace algoritmů v knihovnách (instanční a třídní metody).
 
-7. Základní návrh sítě, síťová vrstva a vrstva síťového rozhraní modelu TCP/IP
+DONE - 7. Základní návrh sítě, síťová vrstva a vrstva síťového rozhraní modelu TCP/IP
 
 a. Dostali jste za úkol navrhnout malou LAN se 6 počítači a připojit je k internetu.
 
@@ -136,7 +136,7 @@ e. Jak vyřešíte základní zabezpečení a dostupnost vaší sítě?
 
 i. Popište technologie jako NAT, firewall, směrovač, přepínač apod.
 
-8. Bezpečnost IT infrastruktury
+DONE - 8. Bezpečnost IT infrastruktury
 
 a. Základy bezpečné práce s informačními a komunikačními technologiemi
 
@@ -150,7 +150,7 @@ c. Zabezpečení síťové infrastruktury.
 
 i. Možné oblasti diskuse: Firewall, IDS/IPS, SNMP, NetFlow, SIEM, sniffing,
 
-9. Databázové modelování
+DONE - 9. Databázové modelování
 
 a. Úrovně abstrakce při databázovém modelování (konceptuální model, datový model: relační, objektově-relační, objektový).ß
 
@@ -260,7 +260,7 @@ f. Hammingové kódy
 
 i. Vysvětlete výhody a smysl použití Hammingových kódů oproti ostatním lineárním kódům.
 
-9. %KKDT – Komprese a identifikátory.
+DONE - 9. %KKDT – Komprese a identifikátory.
 
 a. Bezztrátova a ztrátova komprese
 

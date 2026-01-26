@@ -1,0 +1,92 @@
+# Prirodou inspirovane metody strojoveho uceni - glossary
+
+- Prirodou inspirovane metody: Algoritmy inspirovane biologii. Vazby: evolucni algoritmy, neuronove site.
+- Evolucni algoritmus (EA): Optimalizace pomoci evoluce. Vazby: populace, fitness.
+- Genotyp: Kodovana reprezentace reseni. Vazby: fenotyp, chromozom.
+- Fenotyp: Dekodovane reseni. Vazby: genotyp, fitness.
+- Chromozom: Struktura genotypu. Vazby: genotyp, krizeni.
+- Populace: Mnozina jedincu. Vazby: selekce, evolucni algoritmus.
+- Fitness: Kvalita jedince podle cilove funkce. Vazby: selekce, optimalizace.
+- Fitness funkce: Funkce hodnotici reseni. Vazby: fitness, cilova funkce.
+- Selekce: Vyber jedincu pro reprodukci. Vazby: populace, krizeni.
+- Krizeni: Kombinace geneticke informace. Vazby: genotyp, mutace.
+- Mutace: Nahodna zmena genu. Vazby: diversita, krizeni.
+- Diversita: Rozmanitost populace. Vazby: mutace, lokalni minimum.
+- Geneticky algoritmus (GA): EA s bitovymi retezci. Vazby: krizeni, mutace.
+- Evolucni strategie (ES): EA s realnymi parametry. Vazby: mutace, optimalizace.
+- Geneticke programovani (GP): Evoluce programovych stromu. Vazby: strom, evoluce.
+- Inicializace: Vytvoreni pocatecni populace. Vazby: evolucni algoritmus, populace.
+- Elitismus: Zachovani nejlepsich jedincu. Vazby: selekce, konvergence.
+- Konvergence: Stabilizace populace. Vazby: fitness, lokalni minimum.
+- Lokalni minimum: Suboptimalni reseni. Vazby: globalni optimum, diversita.
+- Globalni optimum: Nejlepsi mozne reseni. Vazby: optimalizace, fitness.
+- Optimalizace: Hledani nejlepsiho reseni. Vazby: fitness, cilova funkce.
+- Formalni neuron: Zpracovava vstupy s vahami. Vazby: neuronova sit, prenosova funkce.
+- Vnitrni potencial: Vazeny soucet vstupu. Vazby: bias, prenosova funkce.
+- Bias: Posun prahu aktivace. Vazby: neuron, prenosova funkce.
+- Vahy: Parametry spoju mezi neurony. Vazby: neuron, uceni.
+- Prenosova funkce: Nelinearni aktivace (sigmoid, ReLU). Vazby: neuron, nelinearita.
+- Sigmoid: Prenosova funkce s S tvarem. Vazby: prenosova funkce, pravdepodobnost.
+- Tanh: Prenosova funkce s rozsahom <-1,1>. Vazby: prenosova funkce, normalizace.
+- ReLU: Prenosova funkce max(0,x). Vazby: prenosova funkce, hluboke site.
+- Neuronova sit: Propojene neurony ve vrstvach. Vazby: topologie, uceni.
+- Topologie: Usporadani vrstvy a spoju. Vazby: neuronova sit, kapacita.
+- Vstupni vrstva: Prijima vstupy. Vazby: neuronova sit, data.
+- Skryta vrstva: Mezivrstva pro nelinearitu. Vazby: neuronova sit, reprezentace.
+- Vystupni vrstva: Produkuje vystupy. Vazby: neuronova sit, predikce.
+- Feedforward sit: Smer toku od vstupu k vystupu. Vazby: backpropagation, uceni.
+- Rekurentni sit (RNN): Sit se zpetnou vazbou. Vazby: sekvence, casove rady.
+- Konvolucni sit (CNN): Sit s konvolucnimi vrstvami. Vazby: obraz, feature map.
+- Trenovaci mnozina: Data pro uceni. Vazby: uceni s ucitelem, validace.
+- Uceni s ucitelem: Uceni s oznacenymi daty. Vazby: trenovaci mnozina, zpetne sireni.
+- Uceni bez ucitele: Hledani struktury bez labelu. Vazby: shlukovani, samoorganizace.
+- Zpetne sireni chyby: Algoritmus pro gradientni uceni. Vazby: uceni s ucitelem, gradient.
+- Ztrata (loss): Funkce chyby. Vazby: optimalizace, zpetne sireni.
+- Gradientni sestup: Metoda optimalizace vah. Vazby: zpetne sireni, uceni.
+- Overfitting: Preuceni na trenovaci data. Vazby: generalizace, regularizace.
+- Generalizace: Schopnost fungovat na novych datech. Vazby: trenovaci/test, regularizace.
+- Regularizace: Metody proti overfittingu. Vazby: generalizace, vahy.
+- Neuroevoluce: Evolucni optimalizace neuronu nebo topologie. Vazby: EA, neuronove site.
+- Klasifikace: Uloha prirazeni tridy. Vazby: uceni s ucitelem, neuronova sit.
+- Regrese: Predikce spojite hodnoty. Vazby: uceni s ucitelem, loss.
+- Shlukovani: Skupinovani bez labelu. Vazby: uceni bez ucitele, clustering.
+- Predikce: Odhad vystupu z modelu. Vazby: neuronova sit, generalizace.
+- Feature: Vstupni charakteristika. Vazby: trenovaci data, model.
+- Softcomputing: Pristup s robustnimi metodami. Vazby: EA, neuronove site.
+- Reprezentace: Zpusob kodovani reseni. Vazby: genotyp, krizeni.
+- Kodovani: Prevod fenotypu do genotypu. Vazby: genotyp, fenotyp.
+- Dekodovani: Prevod genotypu na fenotyp. Vazby: fenotyp, kodovani.
+- Turnajova selekce: Vyber nejlepsiho z nahodne skupiny. Vazby: selekce, tlak.
+- Ruleta: Proporcionalni selekce podle fitness. Vazby: selekce, fitness.
+- Rank selekce: Selekce podle poradi. Vazby: selekce, konvergence.
+- Selekcni tlak: Intenzita vyberu. Vazby: konvergence, diversita.
+- Krizeni jednobodove: Krizeni s jednim bodem. Vazby: krizeni, genotyp.
+- Krizeni uniformni: Krizeni po genech. Vazby: krizeni, diversita.
+- Mutacni pravdepodobnost: Mira nahodnych zmen. Vazby: mutace, parametry.
+- Elitni strategie: Zachovani nejlepsich jedincu. Vazby: elitismus, konvergence.
+- Steady-state: Postupna obmena populace. Vazby: nahrazovani, EA.
+- Generacni obmena: Vymena cele populace. Vazby: nahrazovani, EA.
+- Penalizace: Zhorseni fitness pri poruseni omezeni. Vazby: fitness funkce, omezeni.
+- Omezeni (constraints): Podminky pro reseni. Vazby: penalizace, fitness.
+- CMA-ES: Evolucni strategie s kovarianci. Vazby: ES, optimalizace.
+- NEAT: Evoluce topologie a vah. Vazby: neuroevoluce, neuronova sit.
+- NAS: Neural architecture search. Vazby: neuroevoluce, topologie.
+- LSTM: Rekurentni sit s pameti. Vazby: RNN, sekvence.
+- GRU: Jednodussi rekurentni jednotka. Vazby: RNN, sekvence.
+- Dropout: Regularizace nuli v sitich. Vazby: overfitting, regularizace.
+- Batch normalizace: Stabilizace uceni. Vazby: optimalizace, uceni.
+- Xavier inicializace: Inicializace vah. Vazby: vahy, stabilita.
+- He inicializace: Inicializace vah pro ReLU. Vazby: vahy, ReLU.
+- SGD: Stochasticky gradientni sestup. Vazby: gradientni sestup, optimalizace.
+- Adam: Adaptivni optimalizator. Vazby: optimalizace, uceni.
+- Learning rate: Krok uceni. Vazby: optimalizace, uceni.
+- Validace: Mnozina pro ladeni. Vazby: trenovaci/test, generalizace.
+- Testovaci mnozina: Data pro overeni. Vazby: validace, generalizace.
+- Accuracy: Podil spravnych predikci. Vazby: klasifikace, metriky.
+- Precision: Presnost pozitivnich predikci. Vazby: klasifikace, metriky.
+- Recall: Zachyt pozitivnich pripadu. Vazby: klasifikace, metriky.
+- F1: Harmonicky prumer precision a recall. Vazby: metriky, klasifikace.
+- Data augmentation: Rozsireni dat. Vazby: generalizace, uceni.
+- Hyperparametr: Parametr algoritmu mimo model. Vazby: ladeni, optimalizace.
+- Interpretovatelnost: Schopnost vysvetlit model. Vazby: neuronove site, etika.
+- Robustnost: Odolnost na sum. Vazby: generalizace, EA.

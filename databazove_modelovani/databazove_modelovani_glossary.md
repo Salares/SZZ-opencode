@@ -1,0 +1,37 @@
+# Databazove modelovani - glossary
+
+- Databazove modelovani: Navrh struktury dat. Vazby: konceptualni model, schema.
+- Konceptualni model: Business popis dat (ER). Vazby: ER diagram, nezavislost.
+- Logicky model: Popis v datovem modelu. Vazby: relacni schema, tabulka.
+- Fyzicky model: Implementacni pohled na ulozeni. Vazby: index, storage.
+- ER diagram: Diagram entit a vazeb. Vazby: konceptualni model, cardinalita.
+- Entita: Objekt realneho sveta. Vazby: atribut, relace.
+- Atribut: Vlastnost entity. Vazby: tabulka, sloupec.
+- Relace (tabulka): Mnozina radku a sloupcu. Vazby: relacni model, SQL.
+- N-tice (radek): Jeden zaznam v tabulce. Vazby: relace, primarni klic.
+- Primarni klic (PK): Jednoznacny identifikator. Vazby: integrita, unikatni.
+- Cizi klic (FK): Odkaz na PK jine tabulky. Vazby: referencni integrita, vazba.
+- Cardinalita: 1:1, 1:N, M:N. Vazby: ER diagram, vazba.
+- Normalizace: Odstraneni redundance. Vazby: 1NF, 2NF, 3NF.
+- 1NF: Atomicke hodnoty. Vazby: normalizace, tabulka.
+- 2NF: Zavislost na celem PK. Vazby: normalizace, zavislosti.
+- 3NF: Bez tranzitivnich zavislosti. Vazby: normalizace, integrita.
+- Denormalizace: Zamerne pridani redundance. Vazby: vykon, optimalizace.
+- Relacni model: Datovy model s tabulkami. Vazby: SQL, relace.
+- Objektove-relacni model: Relacni model s objekty. Vazby: typy, kolekce.
+- Objektovy model: Data jako objekty. Vazby: tridy, dedeni.
+- Schema: Struktura databaze. Vazby: DDL, tabulka.
+- DDL: Jazyk pro definici struktury. Vazby: CREATE, ALTER.
+- DML: Jazyk pro manipulaci s daty. Vazby: SELECT, INSERT.
+- DCL: Jazyk pro prava. Vazby: GRANT, REVOKE.
+- Index: Datova struktura pro rychle dotazy. Vazby: optimalizace, vyhledavani.
+- Pohled (view): Virtuální tabulka. Vazby: SQL, dotaz.
+- Materializovany pohled: Ulozeny vysledek dotazu. Vazby: optimalizace, vykon.
+- Trigger: Procedura spoustena udalosti. Vazby: integrita, logika.
+- Stored procedure: Ulozena procedura v DB. Vazby: SQL, aplikacni logika.
+- CHECK: Omezeni hodnot. Vazby: integrita, validace.
+- UNIQUE: Omezeni jedinecnosti. Vazby: integrita, klic.
+- NOT NULL: Omezeni nenulovosti. Vazby: integrita, atribut.
+- Referencni integrita: Konzistence vazeb FK. Vazby: cizi klic, kaskada.
+- Kaskada: Akce pri mazani/aktualizaci. Vazby: FK, integrita.
+- Reverse engineering: Generovani modelu z DB. Vazby: nastroje, schema.

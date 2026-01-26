@@ -61,3 +61,42 @@
 - Arity: Pocet argumentu predikatu/funkce. Vazby: predikat, funkce.
 - Poradi kvantifikatoru: Vliv na vyznam formule. Vazby: FORALL, EXISTS.
 - Vycislitelnost (validity): Otazka, zda je formula platna. Vazby: rozhodnutelnost, dedukce.
+- Signatura: Mnozina nelogickych symbolu. Vazby: jazyk, arita.
+- Jazyk logiky: Soubor symbolu a pravidel. Vazby: signatura, syntaxe.
+- Ground term: Term bez promennych. Vazby: term, Herbrand.
+- Ground formula: Formula bez promennych. Vazby: uzavrena formule, Herbrand.
+- Struktur a: Interpretace domeny a symbolu. Vazby: model, semantika.
+- Satisfaction: Relace M, s |= F. Vazby: semantika, model.
+- Tautologie: Formula platna ve vsech modelech. Vazby: platnost, logicky dusledek.
+- Kontradikce: Formula bez modelu. Vazby: splnitelnost, neplatnost.
+- Teorie: Mnozina axiomatu. Vazby: model, konzistence.
+- Axiom: Zakladni pravdiva formule. Vazby: teorie, dedukce.
+- Konzistence: Teorie bez sporu. Vazby: kontradikce, model.
+- Proof system: Formalni dokazovaci system. Vazby: dedukce, soundness.
+- Hilbertuv system: Axiomatiky dokaz. Vazby: dedukce, soundness.
+- Natural deduction: Dokazovani s pravidly. Vazby: dedukce, eliminace.
+- Sekventni kalkul: Dokazovani pomoci sekventu. Vazby: dedukce, cut.
+- Cut pravidlo: Pravidlo sekventniho kalkulu. Vazby: sekventni kalkul, dokaz.
+- NNF: Negacni normalni forma. Vazby: prenex, negace.
+- Skolemova transformace: Postup odstraneni EXISTS. Vazby: skolemizace, prenex.
+- Standardizace promenych: Prejmenovani vazanych promennych. Vazby: prenex, substituce.
+- Herbrandovo univerzum: Mnozina uzavrenych termu. Vazby: Herbrand, unifikace.
+- Herbrandova baza: Mnozina uzavrenych atomu. Vazby: Herbrand, rezoluce.
+- Herbrandova veta: Spojeni splnitelnosti a instanci. Vazby: Herbrand, rezoluce.
+- SLD rezoluce: Rezoluce pro Hornovy klauzule. Vazby: Prolog, Hornova klauzule.
+- Datalog: Jazyk na Hornovych klauzulich bez funkci. Vazby: rozhodnutelnost, Prolog.
+- Monadicka logika: Predikaty s aritou 1. Vazby: rozhodnutelnost, fragment.
+- Fragment logiky: Omezeny podsoubor. Vazby: rozhodnutelnost, predikatova logika.
+- Metamodel: Formalni popis struktury. Vazby: teorie, model.
+- Reference: Odkaz na objekt v domene. Vazby: term, rovnost.
+- Identita: Rovnost objektu. Vazby: rovnost, substituce.
+- Scope pravidla: Omezeni dosahu kvantifikatoru. Vazby: scope, vazana promenna.
+- Binding: Vazba promenne kvantifikatorem. Vazby: kvantifikator, vazana promenna.
+- Ekvivalence: Stejne modely. Vazby: logicky dusledek, platnost.
+- Impikace: Spojka A -> B. Vazby: dedukce, ekvivalence.
+- De Morganovy zakony: Negace kvantifikatoru a spojek. Vazby: NNF, negace.
+- Instanciace: Dosazeni termu za promennou. Vazby: substituce, dedukce.
+- Generalizace: Zaveden i FORALL. Vazby: dedukce, kvantifikator.
+- Semirozhodnutelnost: Algoritmus skonci jen pro platne formule. Vazby: rozhodnutelnost, dokaz.
+- Model checking: Overeni modelu proti formule. Vazby: semantika, verifikace.
+- Verifikace: Kontrola spravnosti systemu. Vazby: specifikace, logika.

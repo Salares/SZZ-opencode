@@ -1,0 +1,72 @@
+# Fuzzy logika - glossary
+
+- Fuzzy logika: Logika se stupnem pravdivosti v <0,1>. Vazby: fuzzy mnozina, stupen pravdivosti.
+- Fuzzy mnozina: Mnozina s funkcni prislusnosti mu. Vazby: funkce prislusnosti, univerzum.
+- Funkce prislusnosti: Zobrazeni U -> <0,1>. Vazby: fuzzy mnozina, tvar funkce.
+- Stupen prislusnosti: Hodnota mu(x). Vazby: fuzzy mnozina, fuzzifikace.
+- Univerzum diskurzu: Rozsah hodnot promenne. Vazby: jazykova promenna, funkce prislusnosti.
+- Jazykova promenna: Promenna s lingvistickymi termy. Vazby: lingvisticky term, fuzzifikace.
+- Lingvisticky term: Slovni hodnota promenne (napr. teply). Vazby: jazykova promenna, funkce prislusnosti.
+- Modifikator (hedge): Operator jako "velmi" nebo "malo". Vazby: lingvisticky term, funkce prislusnosti.
+- Alfa-rez: Mnozina prvku s mu >= alfa. Vazby: fuzzy mnozina, klasicka mnozina.
+- Normalizace: Nastaveni max(mu) = 1. Vazby: funkce prislusnosti, fuzzy mnozina.
+- T-norma: Operace fuzzy AND (min, soucin). Vazby: konjunkce, operace s fuzzy mnozinami.
+- T-konorma: Operace fuzzy OR (max, algebraicky soucet). Vazby: disjunkce, operace s fuzzy mnozinami.
+- Fuzzy negace: Operace NOT (1 - a). Vazby: komplement, operace s fuzzy mnozinami.
+- Fuzzy pravidlo: IF-THEN pravidlo. Vazby: inference, znalostni baza.
+- Antecedent: Predpoklad pravidla. Vazby: fuzzy pravidlo, t-norma.
+- Konsequent: Zaver pravidla. Vazby: fuzzy pravidlo, vystupni fuzzy mnozina.
+- Znalostni baza: Soubor fuzzy pravidel. Vazby: inference, expertni znalost.
+- Fuzzifikace: Prevod crisp vstupu na fuzzy hodnoty. Vazby: stupen prislusnosti, inference.
+- Crisp hodnota: Ostra numericka hodnota. Vazby: fuzzifikace, defuzzifikace.
+- Fuzzy inference: Vyhodnoceni pravidel a agregace. Vazby: Mamdani, fuzzy pravidlo.
+- Impikace (fuzzy): Aplikace pravidla na vystup. Vazby: Mamdani, orezani.
+- Agregace: Spojeni vystupu pravidel. Vazby: fuzzy inference, t-konorma.
+- Mamdaniho metoda: Standardni fuzzy inference. Vazby: fuzzifikace, defuzzifikace.
+- Sugeno metoda: Inference s funkcemi ve vystupu. Vazby: Mamdani, defuzzifikace.
+- Defuzzifikace: Prevod fuzzy vystupu na crisp hodnotu. Vazby: centroid, bisektor.
+- Centroid: Metoda teziste plochy. Vazby: defuzzifikace, fuzzy vystup.
+- Bisektor: Bod delici plochu na poloviny. Vazby: defuzzifikace, fuzzy vystup.
+- Mean of maxima: Prumer hodnot s max mu. Vazby: defuzzifikace, maxima.
+- Largest of maxima: Nejvetsi hodnota s max mu. Vazby: defuzzifikace, maxima.
+- Fuzzy vystup: Agregovana vystupni mnozina. Vazby: defuzzifikace, inference.
+- Orezani (clipping): Omezeni vystupu pravidla. Vazby: Mamdani, impikace.
+- Prunik fuzzy mnozin: AND operace fuzzy logiky. Vazby: t-norma, konjunkce.
+- Sjednoceni fuzzy mnozin: OR operace fuzzy logiky. Vazby: t-konorma, disjunkce.
+- Komplement: Negace fuzzy mnoziny. Vazby: fuzzy negace, operace.
+- Neostrost: Plynuly prechod mezi pojmy. Vazby: fuzzy logika, fuzzy mnozina.
+- Nejistota: Nedostatek znalosti o stavu. Vazby: pravdepodobnost, neostrost.
+- Fuzzy regulace: Regulace systemu pomoci fuzzy pravidel. Vazby: Mamdani, aplikace.
+- Adaptivni fuzzy system: System s laditelnych pravidel. Vazby: fuzzy inference, uceni.
+- Uceni fuzzy pravidel: Nastaveni parametru z dat. Vazby: adaptivni fuzzy system, optimalizace.
+- Jadro fuzzy mnoziny: Prvky s mu = 1. Vazby: fuzzy mnozina, support.
+- Support: Prvky s mu > 0. Vazby: fuzzy mnozina, alfa-rez.
+- Hranice fuzzy mnoziny: Prvky s 0 < mu < 1. Vazby: fuzzy mnozina, neostrost.
+- Fuzzy relace: Relace s prislusnosti mu(x,y). Vazby: kompozice, inference.
+- Kompozice relaci: Max-min nebo max-prod. Vazby: fuzzy relace, inference.
+- Fuzzy implikace: Zpusob prevodu antecedentu na konsekvent. Vazby: Mamdani, Larsen.
+- Larsenova implikace: Impikace se soucinem. Vazby: fuzzy implikace, t-norma.
+- Mamdaniho implikace: Impikace s minimem. Vazby: fuzzy implikace, Mamdani.
+- Sugeno vystup: Funkce vstupu jako zaver. Vazby: Sugeno metoda, defuzzifikace.
+- Tsukamoto metoda: Inference s monotonni funkci. Vazby: defuzzifikace, Sugeno.
+- Vahovane pravidlo: Pravidlo s vahou vlivu. Vazby: fuzzy pravidlo, agregace.
+- Agregace max: Spojeni pravidel pomoci maxima. Vazby: agregace, Mamdani.
+- Agregace sum: Spojeni pravidel pomoci souctu. Vazby: agregace, inference.
+- T-norma minimum: Nejbeznejsi konjunkce. Vazby: t-norma, Mamdani.
+- T-norma soucin: Konjunkce soucinem. Vazby: t-norma, Larsen.
+- T-konorma maximum: Nejbeznejsi disjunkce. Vazby: t-konorma, agregace.
+- Algebraicky soucet: T-konorma a+b-a*b. Vazby: t-konorma, agregace.
+- Fuzzy regulator: Rizeni pomoci fuzzy pravidel. Vazby: fuzzy regulace, Mamdani.
+- Fuzzy rozhodovani: Multikriterialni hodnoceni. Vazby: fuzzy pravidla, agregace.
+- Neuro-fuzzy system: Kombinace NS a fuzzy. Vazby: ANFIS, uceni.
+- ANFIS: Adaptivni neuro-fuzzy inference system. Vazby: neuro-fuzzy, uceni.
+- Intervalova fuzzy mnozina: Prislusnost jako interval. Vazby: typ-2 fuzzy, nejistota.
+- Typ-2 fuzzy: Fuzzy mnoziny s nejistou prislusnosti. Vazby: intervalova fuzzy, robustnost.
+- Robustnost: Odolnost na sum a zmeny. Vazby: fuzzy regulator, stabilita.
+- Stabilita: Hladke chovani bez oscilaci. Vazby: defuzzifikace, pravidla.
+- Prekryv termu: Sdileni oblasti prislusnosti. Vazby: funkce prislusnosti, inference.
+- Parametr funkce: Sirka a pozice termu. Vazby: funkce prislusnosti, ladeni.
+- Ladeni: Upravovani parametru pravidel. Vazby: fuzzy regulator, testovani.
+- Validace: Overeni chovani systemu. Vazby: testovani, robustnost.
+- Softcomputing: Pragmaticke AI metody. Vazby: fuzzy logika, neuronove site.
+- Vysvetlitelnost: Snadna interpretace pravidel. Vazby: fuzzy pravidla, interpretace.

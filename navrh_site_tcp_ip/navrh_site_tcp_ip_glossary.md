@@ -1,0 +1,33 @@
+# Navrh site a TCP/IP - glossary
+
+- LAN: Lokalni sit pro hosty. Vazby: switch, router.
+- SOHO: Mala kancelar/domaci sit. Vazby: LAN, router.
+- IPv4: 32bitova adresace. Vazby: NAT, DHCP.
+- IPv6: 128bitova adresace. Vazby: SLAAC, dual stack.
+- Subnet: Podsit definovana maskou. Vazby: /28, adresni plan.
+- /28: Maska s 16 adresami. Vazby: IPv4, adresni plan.
+- Adresni plan: Rozdeleni adres v siti. Vazby: subnet, gateway.
+- Default gateway: Router do internetu. Vazby: router, NAT.
+- NAT: Preklad adres pro pripojeni na internet. Vazby: IPv4, firewall.
+- SLAAC: IPv6 autokonfigurace. Vazby: IPv6, RA.
+- DHCP: Dynamicke prirazeni IPv4 adres. Vazby: IPv4, adresni plan.
+- Dual stack: Paralelni provoz IPv4 a IPv6. Vazby: migrace, IPv6.
+- IPv4 hlavicka: 20 B s checksum. Vazby: fragmentace, MTU.
+- IPv6 hlavicka: 40 B bez checksum. Vazby: extension headers, jednoducha hlavicka.
+- Fragmentace: Deleni paketu pri velke MTU. Vazby: IPv4, IPv6.
+- Path MTU Discovery: Zjisteni maximalni MTU. Vazby: IPv6, fragmentace.
+- Ethernet (802.3): Dratovy linkovy protokol. Vazby: switch, full duplex.
+- WLAN (802.11): Bezdratova linkova vrstva. Vazby: access point, sdilene medium.
+- Switch: L2 prepinac. Vazby: Ethernet, VLAN.
+- Router: L3 smerovac mezi sitemi. Vazby: gateway, NAT.
+- Firewall: Filtrace provozu. Vazby: zabezpeceni, NAT.
+- VLAN: Logicke rozdeleni site. Vazby: switch, segmentace.
+- Kroucena dvojlinka: UTP/STP kabel. Vazby: Cat6, Ethernet.
+- Opticke vlakno: Prenosove medium na dlouhe trasy. Vazby: backbone, rychlost.
+- Access point: Bezdratovy prvek pro WLAN. Vazby: WLAN, switch.
+- MTU: Maximalni velikost paketu. Vazby: fragmentace, Path MTU.
+- Broadcast: Vysilani pro vsechny uzly. Vazby: IPv4, switch.
+- Multicast: Skupinove vysilani. Vazby: IPv6, efektivita.
+- UPS: Zalozni zdroj napajeni. Vazby: dostupnost, infrastruktura.
+- Dostupnost: Schopnost site fungovat. Vazby: UPS, redundance.
+- Bezpecnost site: Opatreni proti utokum. Vazby: firewall, NAT.

@@ -1,0 +1,64 @@
+# KKDT - komprese a identifikatory - glossary
+
+- Komprese: Zmenseni velikosti dat. Vazby: bezztatova, ztratova.
+- Bezztatova komprese: Komprese s presnou obnovou. Vazby: RLE, LZW, Huffman.
+- Ztratova komprese: Komprese se ztratou informace. Vazby: JPEG, kvantizace.
+- Kompresni pomer: Puvodni/komprimovana velikost. Vazby: kompresni faktor, komprese.
+- Kompresni faktor: Komprimovana/puvodni velikost. Vazby: kompresni pomer, komprese.
+- RLE: Run-Length Encoding pro opakovane symboly. Vazby: PCX, bezztatova.
+- LZW: Slovnikova komprese s dynamickym slovnikem. Vazby: bezztatova, slovnik.
+- Slovnikova komprese: Kodovani retezcu pomoci slovniku. Vazby: LZW, opakovani.
+- Huffmanovo kodovani: Optimalni prefixovy kod. Vazby: prefixovy kod, pravdepodobnost.
+- Shannon-Fanovo kodovani: Prefixovy kod s heuristikou. Vazby: Huffman, pravdepodobnost.
+- Prefixovy kod: Zadny kod neni prefixem jineho. Vazby: Huffman, jednoznacnost.
+- Aritmeticka komprese: Kodovani retezce jako interval. Vazby: pravdepodobnost, bezztatova.
+- Pravdepodobnost symbolu: Vaha symbolu pri kodovani. Vazby: Huffman, aritmeticka.
+- JPEG: Ztratova komprese obrazu s DCT. Vazby: DCT, kvantizace.
+- DCT: Diskretni kosinova transformace. Vazby: JPEG, frekvence.
+- Kvantizace: Ztrata detailu pri zmenseni presnosti. Vazby: JPEG, ztratova.
+- PCX: Obrazovy format s RLE. Vazby: RLE, bezztatova.
+- Transformacni kodovani: Komprese v transformacni oblasti. Vazby: JPEG, DCT.
+- Identifikator: Unikatni oznaceni objektu. Vazby: kontrolni cislice, IBAN.
+- Kontrolni cislice: Cislice pro overeni spravnosti. Vazby: Luhn, Mod 11.
+- Luhnuv algoritmus: Kontrola cisel karty. Vazby: kontrolni cislice, identifikator.
+- Mod 11: Modulo kontrola identifikatoru. Vazby: kontrolni cislice, ISBN.
+- IBAN: Mezinarodni identifikator uctu. Vazby: kontrolni cislice, banka.
+- ISBN: Identifikator knih. Vazby: kontrolni cislice, Mod 11.
+- Kompresni artefakt: Vada zpusobena ztratovou kompresi. Vazby: JPEG, kvantizace.
+- Entropie: Mira nejistoty zdroje. Vazby: Huffman, komprese.
+- Redundance: Nadbytecna informace. Vazby: komprese, kodovani.
+- Dekodovani: Obnova dat z kodu. Vazby: komprese, prefixovy kod.
+- Kodove slovo: Bitovy kod symbolu. Vazby: Huffman, prefixovy kod.
+- Zdroje dat: Text, obraz, zvuk. Vazby: bezztatova, ztratova.
+- Kontrola chyb: Detekce preklepu v identifikatoru. Vazby: kontrolni cislice, Luhn.
+- Kompresni algoritmus: Metoda zmenseni dat. Vazby: RLE, LZW, Huffman.
+- Komprese obrazu: Specificka komprese pro obraz. Vazby: JPEG, PCX.
+- Komprese textu: Komprese pro symbolova data. Vazby: Huffman, LZW.
+- Bezztratove kodovani: Kodovani bez zmeny dat. Vazby: bezztatova, prefixovy kod.
+- Entropicke kodovani: Kodovani podle statistiky. Vazby: Huffman, aritmeticka.
+- Aritmeticky interval: Rozsah <0,1> pro retezec. Vazby: aritmeticka komprese, pravdepodobnost.
+- LZ77: Slovnikova metoda s oknem. Vazby: slovnikova komprese, LZW.
+- LZ78: Slovnikova metoda se slovnikem. Vazby: slovnikova komprese, LZW.
+- BWT: Burrows-Wheelerova transformace. Vazby: kompresni pipeline, RLE.
+- Kompresni pipeline: Kombinace metod. Vazby: Huffman, BWT.
+- PSNR: Metrika kvality obrazu. Vazby: ztratova komprese, JPEG.
+- SSIM: Strukturalni podobnost. Vazby: ztratova komprese, kvalita.
+- MP3: Ztratova komprese zvuku. Vazby: psychoakustika, MDCT.
+- MDCT: Modifikovana DCT pro zvuk. Vazby: MP3, transformace.
+- H.264: Video kodek. Vazby: komprese videa, transformace.
+- Komprese videa: Casova redundance. Vazby: H.264, predikce.
+- Predikce bloku: Odhad mezi snimky. Vazby: komprese videa, H.264.
+- Bitrate: Bity za sekundu. Vazby: komprese videa, kvalita.
+- PNG: Bezztratovy obrazovy format. Vazby: komprese obrazu, bezztatova.
+- FLAC: Bezztratovy kodek zvuku. Vazby: bezztatova komprese, zvuk.
+- Psychoakustika: Model vnimani zvuku. Vazby: MP3, ztratova komprese.
+- Artefakt: Viditelne chyby po kompresi. Vazby: JPEG, kvalita.
+- Kontrolni soucet: Soucet pro detekci chyb. Vazby: kontrolni cislice, identifikator.
+- Mod 97: Kontrola IBAN. Vazby: IBAN, kontrolni cislice.
+- ISBN-13: Identifikator knih s vahami 1/3. Vazby: ISBN, EAN.
+- EAN: Identifikacni kod zbozi. Vazby: ISBN-13, kontrolni cislice.
+- Transpozice: Prohozeni cislic. Vazby: kontrolni cislice, detekce.
+- Jednocislicova chyba: Chyba v jedne pozici. Vazby: kontrolni cislice, Luhn.
+- Detekcni kod: Kod pro zachyt chyb. Vazby: kontrolni cislice, identifikator.
+- Opravny kod: Kod pro opravu chyb. Vazby: Hamming, detekce.
+- Hamminguv kod: Priklad opravneho kodu. Vazby: opravny kod, detekce.

@@ -1,0 +1,43 @@
+# Bezpecnost IT infrastruktury - glossary
+
+- Bezpecnost IT: Ochrana dat a infrastruktury. Vazby: CIA, rizika.
+- CIA: Důvernost, integrita, dostupnost. Vazby: bezpecnost, politika.
+- Důvernost: Pristup jen opravnenym. Vazby: sifrovani, pristupy.
+- Integrita: Data nejsou zmenena. Vazby: podpis, hash.
+- Dostupnost: Sluzby jsou dostupne. Vazby: redundance, UPS.
+- AAA: Autentizace, autorizace, audit. Vazby: pristupy, logy.
+- Autentizace: Overeni identity. Vazby: MFA, heslo.
+- Autorizace: Prideleni prav. Vazby: role, RBAC.
+- Audit (accounting): Zaznam cinnosti. Vazby: logy, SIEM.
+- Hardening: Zabezpeceni konfigurace. Vazby: zranitelnosti, patch.
+- Patch management: Sprava aktualizaci. Vazby: CVE, zranitelnost.
+- CVE: Databaze zranitelnosti. Vazby: patch management, incident.
+- Symetricka kryptografie: Sifrovani jednim klicem. Vazby: AES, rychlost.
+- Asymetricka kryptografie: Verejny/soukromy klic. Vazby: RSA, ECC.
+- Hybridni kryptosystem: Kombinace symetricke a asymetricke. Vazby: TLS, klic.
+- AES: Symetricka sifra. Vazby: symetricka kryptografie, VPN.
+- RSA: Asymetricka sifra. Vazby: certifikat, TLS.
+- ECC: Asymetricka sifra na eliptickych krivkach. Vazby: certifikat, TLS.
+- TLS: Zabezpeceni transportu. Vazby: HTTPS, certifikat.
+- PKI: Infrastruktura pro certifikaty. Vazby: CA, certifikat.
+- Certifikacni autorita (CA): Vydava certifikaty. Vazby: PKI, duvera.
+- Certifikat: Verejny klic + identita. Vazby: CA, TLS.
+- Digitalni podpis: Overeni integrity a autenticity. Vazby: PKI, hash.
+- Hash: Jednosmerna funkce. Vazby: integrita, podpis.
+- S/MIME: Sifrovani a podpis emailu. Vazby: PKI, certifikat.
+- PGP: Sifrovani emailu s web of trust. Vazby: OpenPGP, klice.
+- Web of trust: Důvera mezi uzivateli. Vazby: PGP, klice.
+- Firewall: Filtrace provozu. Vazby: NAT, segmentace.
+- IDS: Detekce utoku. Vazby: monitoring, logy.
+- IPS: Prevence utoku. Vazby: IDS, blokovani.
+- VLAN: Logicka segmentace. Vazby: switch, bezpecnost.
+- SNMP: Sprava sitovych zarizeni. Vazby: monitoring, SNMPv3.
+- SNMPv3: Zabezpecena verze SNMP. Vazby: sifrovani, autentizace.
+- NetFlow: Sber informaci o toku. Vazby: monitoring, anomálie.
+- SIEM: Centralni korelace logu. Vazby: incident, audit.
+- Sniffing: Odposlech provozu. Vazby: sifrovani, MITM.
+- VPN: Sifrovany tunel. Vazby: TLS/IPsec, vzdaleny pristup.
+- MITM: Man-in-the-middle utok. Vazby: TLS, sniffing.
+- MFA: Vicefaktorova autentizace. Vazby: autentizace, heslo.
+- RBAC: Role-based access control. Vazby: autorizace, role.
+- UPS: Zalozni zdroj napajeni. Vazby: dostupnost, infrastruktura.

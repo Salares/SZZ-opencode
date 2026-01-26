@@ -1,0 +1,42 @@
+# Algoritmy - glossary
+
+- Algoritmus: Presny postup reseni problemu. Vazby: konecnost, jednoznacnost.
+- Konecnost: Algoritmus musi skoncit. Vazby: spravnost, vlastnosti.
+- Jednoznacnost: Kazdy krok je definovan. Vazby: zapis algoritmu, spravnost.
+- Vstup: Data, se kterymi algoritmus pracuje. Vazby: vystup, algoritmus.
+- Vystup: Vysledek algoritmu. Vazby: vstup, spravnost.
+- Hromadnost: Algoritmus resi tridu problemu. Vazby: obecnost, algoritmus.
+- Spravnost: Algoritmus dava spravny vysledek. Vazby: invariant, testovani.
+- Invariant: Tvrzeni platne v kazdem kroku. Vazby: dokaz spravnosti, smycka.
+- Slozitost: Casova nebo prostorova narocnost. Vazby: O-notace, efektivita.
+- Casova slozitost: Odhad poctu kroku. Vazby: O-notace, trideni.
+- Prostorova slozitost: Odhad pametove narocnosti. Vazby: slozitost, data.
+- O-notace: Asymptoticky zapis slozitosti. Vazby: casova slozitost, porovnani.
+- Trideni: Uspořadani prvku podle klice. Vazby: stabilita, algoritmus.
+- Stabilita: Zachovani poradi shodnych klicu. Vazby: trideni, merge sort.
+- Bubble sort: Jednoduche O(n^2) trideni. Vazby: trideni, stability.
+- Insertion sort: Trideni vkladanim. Vazby: trideni, mala data.
+- Selection sort: Trideni vyberem. Vazby: trideni, O(n^2).
+- Merge sort: Stabilni O(n log n) trideni. Vazby: rozdel a panuj, stabilita.
+- Quick sort: Rychle trideni s pivotem. Vazby: O(n log n), nestabilni.
+- Heap sort: Trideni s haldou. Vazby: halda, O(n log n).
+- Halda (heap): Datova struktura pro max/min. Vazby: heap sort, priority queue.
+- Vyhledavani: Hledani prvku v datech. Vazby: linearni, binarni.
+- Linearni vyhledavani: O(n) prohledavani. Vazby: mala data, neserazena.
+- Binarni vyhledavani: O(log n) v serazenych datech. Vazby: serazeni, vyhledavani.
+- Hashovani: Mapovani klicu na index. Vazby: hash funkce, kolize.
+- Hash funkce: Funkce pro hashovani. Vazby: hashovani, kolize.
+- Kolize: Dva klice se stejnym hashem. Vazby: hashovani, reseni kolizi.
+- Rekurze: Algoritmus vola sam sebe. Vazby: zakladni pripad, zasobnik.
+- Zakladni pripad: Ukonceni rekurze. Vazby: rekurze, spravnost.
+- Tail rekurze: Rekurze s navratem bez dalsich operaci. Vazby: optimalizace, rekurze.
+- Rozdel a panuj: Deleni problemu na casti. Vazby: merge sort, quick sort.
+- Dynamicke programovani: Ukladani dilcich reseni. Vazby: optimalizace, rekurze.
+- Greedy algoritmus: Lokalni optimalni krok. Vazby: optimalizace, minimalni.
+- Pseudokod: Neformalni zapis algoritmu. Vazby: zapis algoritmu, srozumitelnost.
+- Diagram toku: Graficky zapis algoritmu. Vazby: zapis algoritmu, kroky.
+- Instancni metoda: Algoritmus volany na objektu. Vazby: knihovna, kolekce.
+- Tridni metoda: Staticka metoda v knihovne. Vazby: knihovna, implementace.
+- Comparator: Funkce porovnani prvku. Vazby: trideni, knihovna.
+- Key funkce: Funkce pro ziskani klice. Vazby: trideni, comparator.
+- Externi trideni: Trideni dat mimo pamet. Vazby: merge sort, IO.
